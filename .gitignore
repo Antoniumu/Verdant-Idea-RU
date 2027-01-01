@@ -5,3 +5,5 @@ build-tools/test-out/
 build-tools/final-out/test-out/
 *.log
 __pycache__/
+build-tools/VerdantIdea-RU-READY.zip
+build-tools/VerdantIdea-RU-READY/
