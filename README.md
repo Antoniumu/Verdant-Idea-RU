@@ -41,6 +41,10 @@ python build-tools/validate_ru.py     # SNBT/lang/patchouli/kubejs: структ
 - Лексикон Botania: лендинг («Лексикон Ботании», «Категории») на русском; тексты статей — валидатор токенов 0 ошибок.
 - Eco-Stabilizer: структура собрана и сформирована (`isFormed: 1`), GUI на русском («Задачи этапа подготовки» — пропатченные метки `.mb`). Важно: предикаты кастингов в `.mb` именованы по-старому — реально требуются блоки `immersiveengineering:concrete`, `wasteland:copper_casing`, `immersiveengineering:sheetmetal_iron` (см. `build-tools/mb_dump_predicates.py`).
 - Редактор MBD2, миникарта («Разрушенный лес»), Jade-подсказки блоков, креативный инвентарь — на русском.
+- Тела статей книг проверены в клиенте после выдачи достижений: Botania «Чистая Маргаритка» (`basics/pure_daisy`), Ars Nouveau «Создание Аппарата», PneumaticCraft «Начало работы» — открыты командой `/open-patchouli-book <targets> <book> <botania|ars_nouveau|pneumaticcraft>:<category/entry> 0`.
+
+Готовый архив для установки одним распаковыванием (ресурспак + квесты + kubejs + патч `.mb` + инструкция):
+https://drive.google.com/open?id=14AINkcg5roPPdX9nhxDxtP3Cqv6i40Gh
 
 ## Заметки
 
