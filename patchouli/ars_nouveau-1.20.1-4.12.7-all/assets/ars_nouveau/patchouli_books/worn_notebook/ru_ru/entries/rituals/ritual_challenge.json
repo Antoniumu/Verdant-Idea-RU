@@ -1,0 +1,15 @@
+{
+  "category": "ars_nouveau:rituals",
+  "icon": "ars_nouveau:ritual_challenge",
+  "name": "Челендж",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Призывает рейд жителей при использовании в деревне. Изумруд может быть использован для повышения сложности рейда до максимального уровня, делая Тотемы Бессмертия доступными на более легких сложностях. Дополнение не влияет на Тяжёлую сложность."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:ritual_challenge"
+    }
+  ]
+}

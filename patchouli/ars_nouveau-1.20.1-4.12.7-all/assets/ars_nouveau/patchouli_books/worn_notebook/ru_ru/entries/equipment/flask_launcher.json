@@ -1,0 +1,19 @@
+{
+  "category": "ars_nouveau:equipment",
+  "icon": "ars_nouveau:splash_flask_cannon",
+  "name": "Фляжковая пушка",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Фляжковые пушки могут потреблять зелья из бутылок и фляжек в инвентаря игрока и превращать их во взрывное или туманное зелья. Чтобы выбрать зелье для броска, с помощью радиального меню выберите фляжку или зелье и используйте пусковую установку."
+    },
+    {
+      "type": "ars_nouveau:apparatus_recipe",
+      "recipe": "ars_nouveau:splash_flask_cannon"
+    },
+    {
+      "type": "ars_nouveau:apparatus_recipe",
+      "recipe": "ars_nouveau:lingering_flask_cannon"
+    }
+  ]
+}

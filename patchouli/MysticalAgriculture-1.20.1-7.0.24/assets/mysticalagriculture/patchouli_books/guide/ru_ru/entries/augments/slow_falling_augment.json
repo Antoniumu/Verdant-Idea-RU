@@ -1,0 +1,12 @@
+{
+  "name": "Плавное падение (Расширение)",
+  "category": "mysticalagriculture:augments",
+  "icon": "mysticalagriculture:slow_falling_augment",
+  "sortnum": 324,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Плавное падение — это расширение для поножей, не позволяющее владельцу получить эффект Замедления, пока надета броня. $(br2)Эффект можно отключить, удерживая клавишу Shift."
+    }
+  ]
+}

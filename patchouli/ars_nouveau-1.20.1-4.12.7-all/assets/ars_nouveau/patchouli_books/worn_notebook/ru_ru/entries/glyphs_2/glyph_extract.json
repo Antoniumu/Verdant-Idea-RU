@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_2",
+  "icon": "ars_nouveau:glyph_extract",
+  "name": "Извлечение",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Накладывает эффект шелкового касания на Разрушение и заставляет Взрыв не разрушать выпадающие блоки. Не может быть совмещен с удачей."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_extract"
+    }
+  ],
+  "sortnum": 3
+}

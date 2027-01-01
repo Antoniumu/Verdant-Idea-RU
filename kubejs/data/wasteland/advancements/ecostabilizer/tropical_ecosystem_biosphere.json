@@ -1,0 +1,24 @@
+{
+  "parent": "wasteland:ecostabilizer/biosphere_stage_completed",
+  "criteria": {
+    "impossible": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": "Тропическая экосистема: биосфера",
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "minecraft:jungle_sapling"
+    },
+    "show_toast": false,
+    "title": "Тропическая экосистема: биосфера"
+  },
+  "requirements": [
+    [
+      "impossible"
+    ]
+  ]
+}

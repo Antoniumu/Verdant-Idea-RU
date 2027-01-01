@@ -1,0 +1,17 @@
+{
+  "name": "Кольцо Одина",
+  "category": "botania:alfhomancy",
+  "icon": "botania:odin_ring",
+  "entry_color": "aa00aa",
+  "advancement": "botania:challenge/odin_ring",
+  "flag": "botania:relics",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Одно из трёх мифических колец $(thing)Асов$(0), $(item)Кольцо Одина$(0) наделяет своего носителя жизненной силой и стойкостью Бога Всеотца. Оно предоставляет своему владельцу десять дополнительных сердец здоровья и бесконечную защиту от различных типов элементального урона, включая утопление, удушение, огонь и голод."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "botania:odin_ring": 0
+  }
+}

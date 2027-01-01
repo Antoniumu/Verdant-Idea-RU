@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_1",
+  "icon": "ars_nouveau:glyph_freeze",
+  "name": "Заморозка",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Замораживает воду или лаву на небольшой площади или замедляет цель на короткое время. Замораживание льда превратит его в плотный лед, а плотный лед - в синий. Чувствительность превратит воду в Морозный лед и исчезнет через короткое время."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_freeze"
+    }
+  ],
+  "sortnum": 2
+}

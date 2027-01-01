@@ -1,0 +1,17 @@
+{
+  "name": "Очарование богини",
+  "category": "botania:baubles",
+  "icon": "botania:goddess_charm",
+  "advancement": "botania:main/runic_altar_pickup",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Оберег милосердной Богини$(0) — это защитная $(thing)безделушка$(0), которую носят (как следует из названия) в слоте $(thing)оберега$(0).$(p)Когда она экипирована, она использует $(thing)ману$(0), чтобы взрывы рядом с владельцем не повреждали никакие блоки в мире."
+    },
+    {
+      "type": "crafting",
+      "text": "Скажи \"НЕТ!\" взрывам",
+      "recipe": "botania:goddess_charm"
+    }
+  ]
+}

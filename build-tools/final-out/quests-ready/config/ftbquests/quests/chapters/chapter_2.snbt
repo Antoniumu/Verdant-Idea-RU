@@ -1,0 +1,1996 @@
+{
+	default_hide_dependency_lines: false
+	default_min_width: 250
+	default_quest_shape: ""
+	filename: "chapter_2"
+	group: "588E31E1F63967F1"
+	icon: "wasteland:weak_essence"
+	id: "644EC71EF246C154"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["799AA901A1A9EA90"]
+			description: [
+				"Магия — это больше, чем просто классные цветочки."
+				""
+				"&6Ведьмовство&r — более тёмный вид магии, который тоже опирается на &aприроду&r."
+				""
+				"&aНанесение пасты для помазания на котёл&r превратит его в &6ведьмин котёл&r. Для этого котёл нужно наполнить 3 ведрами воды, а под ним поставить &6костёр&r."
+			]
+			entity_vis_size: 1.0f
+			icon: "enchanted:witch_cauldron"
+			id: "515943DB22086086"
+			rewards: [{
+				id: "0F26221A0FEF8C16"
+				item: {
+					Count: 1
+					id: "patchouli:guide_book"
+					tag: {
+						"patchouli:book": "enchanted:getting_started"
+					}
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "5F0035901D442590"
+					item: "minecraft:cauldron"
+					type: "item"
+				}
+				{
+					id: "4FE6D4B839709FCA"
+					item: "enchanted:anointing_paste"
+					type: "item"
+				}
+				{
+					id: "0A081A51DD7C4D85"
+					item: "minecraft:campfire"
+					type: "item"
+				}
+			]
+			title: "Котёл получше"
+			x: -1.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["515943DB22086086"]
+			description: [
+				"&6Ведьмина печь&r работает почти как обычная печь, но также может &aулавливать пары&r, которые образуются при выплавке некоторых предметов. "
+				""
+				"Чтобы собрать эти пары, понадобится &aглиняный кувшин&r. Сначала в кувшины будет попадать примерно &61/3 паров&r."
+			]
+			entity_vis_size: 1.0f
+			id: "08D256BF0969D5F6"
+			rewards: [
+				{
+					count: 4
+					id: "0DAE19A4E804FF04"
+					item: "enchanted:clay_jar"
+					type: "item"
+				}
+				{
+					id: "1C1CD84C63BD7BE7"
+					item: {
+						Count: 1
+						id: "patchouli:guide_book"
+						tag: {
+							"patchouli:book": "enchanted:extraction"
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "52AB2C5D5147977C"
+				item: "enchanted:witch_oven"
+				type: "item"
+			}]
+			title: "Улавливание углерода"
+			x: -0.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["08D256BF0969D5F6"]
+			description: [
+				"Воронки для паров можно поставить с обеих сторон печи."
+				""
+				"С ними количество улавливаемых паров &aудвоится&r!"
+				""
+				"Кроме того, можно установить фильтры для паров, чтобы улавливать &aВСЕ&r пары! Если бы они были у нас раньше..."
+			]
+			entity_vis_size: 1.0f
+			id: "3691957811B57666"
+			rewards: [{
+				count: 8
+				id: "0A80D178680A8B72"
+				item: "enchanted:clay_jar"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 2L
+					id: "04BE740C446F96B6"
+					item: "enchanted:fume_funnel"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "78365AB0B48EC29B"
+					item: { Count: 2, id: "enchanted:fume_funnel_filtered" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "Воронки для паров"
+			x: 0.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"6CF1983DF3517C40"
+				"11B786AD14122942"
+			]
+			description: [
+				"Многим магическим рецептам нужна &2сила алтаря&r, которую может собирать только алтарь. Если поставить его в виде стола 2x3, он будет &aпассивно собирать энергию от растений&r в радиусе до 24 блоков. Чем больше вокруг растений и чем они разнообразнее, тем больше силы!"
+				""
+				"{image:wasteland:textures/quest/chapter_2/altar.png width:640 height:480 align:center fit:true}"
+			]
+			entity_vis_size: 1.0f
+			id: "3BEDB18AF4386D6C"
+			rewards: [{
+				count: 32
+				id: "30EF76FC56EDD149"
+				item: "minecraft:dirt"
+				type: "item"
+			}]
+			tasks: [{
+				count: 6L
+				id: "21FD87E1A8616FBC"
+				item: "enchanted:altar"
+				type: "item"
+			}]
+			title: "Укрощение флоры"
+			x: 3.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6CF1983DF3517C40"]
+			description: [
+				"&6Дистиллятор&r разделяет некоторые пары на составляющие. Это единственный способ получить более сложные виды паров."
+				""
+				"Он работает, только если находится &6в радиусе действия алтаря&r."
+			]
+			entity_vis_size: 1.0f
+			id: "76E6ADB613585553"
+			rewards: [{
+				count: 8
+				id: "646A070C6C343BB6"
+				item: "enchanted:clay_jar"
+				type: "item"
+			}]
+			tasks: [{
+				id: "68A3051A7B51B686"
+				item: "enchanted:distillery"
+				type: "item"
+			}]
+			title: "Затейливые пары"
+			x: 3.5d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"76E6ADB613585553"
+				"3BEDB18AF4386D6C"
+			]
+			description: [
+				"&6Мелом&r можно &aчертить круги&r, нужные для разных &6обрядов&r."
+				""
+				"Любым мелом можно пользоваться &a40 раз&r, кроме золотого мела — его хватит лишь на &63 применения&r. "
+				""
+				"Нужный узор мелом можно посмотреть в EMI. Глифы — лишь украшение и никак не влияют на обряды."
+				""
+				"{image:wasteland:textures/quest/chapter_2/circle_magic.png width:640 height:480 align:center fit:true}"
+			]
+			entity_vis_size: 1.0f
+			icon: {
+				Count: 1
+				id: "enchanted:ritual_chalk"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "35DAF111740A8579"
+			rewards: [{
+				id: "579E5F5120E4FF13"
+				item: {
+					Count: 1
+					id: "patchouli:guide_book"
+					tag: {
+						"patchouli:book": "enchanted:circle_magic"
+					}
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "441CA43C7FFA3EF8"
+					item: {
+						Count: 1
+						id: "enchanted:ritual_chalk"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1FED294D289DF0C5"
+					item: {
+						Count: 1
+						id: "enchanted:golden_chalk"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Круговая магия"
+			x: 4.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["08D256BF0969D5F6"]
+			description: [
+				"Один из самых простых предметов, которые можно &6сварить&r в ведьмином котле, — &aмутандис&r."
+				""
+				"Мутандис — мощная смесь компоста и нескольких магических предметов, &aспособная превращать растения&r. Кто знает, какие растения она может создать?"
+			]
+			entity_vis_size: 1.0f
+			icon: "enchanted:mutandis"
+			id: "6D85E6821A82CFB5"
+			rewards: [{
+				id: "6F56EC08D9AF5482"
+				item: {
+					Count: 1
+					id: "patchouli:guide_book"
+					tag: {
+						"patchouli:book": "enchanted:herbology"
+					}
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 12L
+				id: "19B98242148E71E4"
+				item: "enchanted:mutandis"
+				type: "item"
+			}]
+			title: "Мутирующие растения"
+			x: 0.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["6D85E6821A82CFB5"]
+			description: ["With the power of &6mutandis&r you should be able to access &aalder&r, &ahawthorn&r and &arowan&r wood, which are essential in many recipes."]
+			entity_vis_size: 1.0f
+			icon: "enchanted:rowan_sapling"
+			id: "6CF1983DF3517C40"
+			rewards: [
+				{
+					count: 3
+					id: "45C223FBCA088B2A"
+					item: "enchanted:alder_sapling"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "13EEE385FA41B9CF"
+					item: "enchanted:hawthorn_sapling"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "18F43F5B098866C8"
+					item: "enchanted:rowan_sapling"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "281FD652D00AE1AA"
+					item: "enchanted:alder_sapling"
+					type: "item"
+				}
+				{
+					id: "7A91FB331C588A18"
+					item: "enchanted:hawthorn_sapling"
+					type: "item"
+				}
+				{
+					id: "2FD615994901A471"
+					item: "enchanted:rowan_sapling"
+					type: "item"
+				}
+			]
+			title: "Потрясающие деревья"
+			x: 2.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["35DAF111740A8579"]
+			description: [
+				"Прокачка &6ресурсных семян&r до максимума — дело утомительное и долгое."
+				""
+				"Поэтому у &aкаждого ресурсного семени есть обряд для прокачки до максимума&r. Для него нужны 2 разных чистых семени 10/10 (максимальными должны быть и доминантные, и рецессивные гены, а вид семян — одним и тем же). Так прокачивать ресурсные семена станет намного проще."
+				""
+				"{image:wasteland:textures/quest/chapter_2/seed_upgrade_rites.png width:640 height:480 align:center fit:true}"
+				""
+				"&7&oСовет: улучшенный круг прокачки семян всё ещё можно использовать для обрядов прокачки более низких уровней!"
+			]
+			entity_vis_size: 1.0f
+			id: "0AAF1EF435A60AFC"
+			optional: true
+			rewards: [{
+				count: 16
+				id: "7A2E5C0D3E50C061"
+				item: "minecraft:bone_meal"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1299E17A69C4FCFB"
+				item: {
+					Count: 1
+					id: "agricraft:seed"
+					tag: {
+						genes: {
+							fertility: {
+								dom: 10
+								rec: 10
+							}
+							gain: {
+								dom: 10
+								rec: 10
+							}
+							growth: {
+								dom: 10
+								rec: 10
+							}
+							mutativity: {
+								dom: 10
+								rec: 10
+							}
+							resistance: {
+								dom: 10
+								rec: 10
+							}
+							species: {
+								dom: "mysticalagriculture:inferium"
+								rec: "mysticalagriculture:inferium"
+							}
+							strength: {
+								dom: 10
+								rec: 10
+							}
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+				weak_nbt_match: true
+			}]
+			title: "Усиленные цветы"
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3BEDB18AF4386D6C"]
+			description: [
+				"Алтарь набирает силу от растений поблизости, но его также можно &6улучшать&r разными украшениями."
+				""
+				"&6Чаша&r увеличивает количество силы, которое может хранить алтарь. Её можно наполнить &cсупом из редстоуна&r — силы станет ещё больше."
+				""
+				"&aФакел&r, &aсвеча&r или &aканделябр&r увеличивают скорость накопления силы алтарём."
+				""
+				"&3Череп скелета&r, &3череп визер-скелета&r и &3череп игрока&r увеличивают и то, и другое. "
+			]
+			entity_vis_size: 1.0f
+			icon: "enchanted:candelabra"
+			id: "6ABF0BAB5C57A880"
+			rewards: [{
+				id: "03D006E9BDE0B4F1"
+				item: "mysticalagriculture:blank_skull"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "1150958F2E38A6CC"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "minecraft:candle"
+								}
+								{
+									Count: 1b
+									id: "enchanted:candelabra"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0F6B13E70F33206B"
+					item: { Count: 64, id: "enchanted:chalice" }
+					type: "item"
+				}
+				{
+					id: "4005256691D51585"
+					item: {
+						Count: 64
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "minecraft:skeleton_skull"
+								}
+								{
+									Count: 1b
+									id: "minecraft:wither_skeleton_skull"
+								}
+								{
+									Count: 1b
+									id: "minecraft:player_head"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Украшение алтаря"
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["76E6ADB613585553"]
+			description: [
+				"&aСеребряные самородки&r получают переработкой &6необработанной меди&r и &6слезы богини&r в дистилляторе."
+				""
+				"Способ довольно медленный, поэтому лучше скрафтить &aсеребряные семена&r или вывести &aсеребряную пчелу&r!"
+			]
+			entity_vis_size: 1.0f
+			icon: "thermal:silver_ingot"
+			id: "4BC94E0D0EAFC8AE"
+			rewards: [{
+				count: 4
+				id: "20509751B1A28571"
+				item: "thermal:raw_silver"
+				type: "item"
+			}]
+			tasks: [{
+				count: 18L
+				id: "5EB45408B22F18FE"
+				item: "thermal:silver_nugget"
+				type: "item"
+			}]
+			title: "Дистилляция меди"
+			x: 5.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["2E4CD118D2EE29B7"]
+			description: [
+				"Неудивительно, что все растения выглядят безжизненными посреди &cпыли и загрязнений&r, но что, если эти изменения можно обратить вспять — хотя бы частично?"
+				""
+				"&aСлабую эссенцию&r можно положить во вкладку автоматизации усовершенствованного экостабилизатора, и окрестные биомы медленно превратятся из разрушенных в &3восстанавливающиеся варианты&r."
+				""
+				"&3Восстанавливающиеся биомы&r чуть более &2зелёные&r: в них может расти &6больше растений&r и &6больше животных&r."
+			]
+			entity_vis_size: 1.0f
+			icon: "wasteland:weak_essence"
+			id: "67DAC5B9A54DF15A"
+			rewards: [{
+				count: 32
+				id: "338E4ACD6C2982ED"
+				item: "wasteland:weak_essence"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 32L
+					id: "227ABD164E5A4A8A"
+					item: "wasteland:weak_essence"
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					biome: "#wasteland:recovering_biomes"
+					icon: "minecraft:grass_block"
+					id: "230F5649D60D380A"
+					title: "Посетить восстанавливающийся биом"
+					type: "biome"
+				}
+			]
+			title: "Очиститель воздуха...?"
+			x: 12.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["76E6ADB613585553"]
+			description: [
+				"Странно, что пчёлы пережили катастрофу. Может, их спасает &6нектар&r с какой-то защитной силой?"
+				""
+				"Стоит попробовать собрать много нектара. Для этого приготовь &aцветочный ужин&r в &6варочном котле&r."
+				""
+				"Варочный котёл можно нагревать &6костром&r."
+			]
+			entity_vis_size: 1.0f
+			icon: "kubejs:floral_dinner"
+			id: "4D5D4A855E2852DA"
+			rewards: [{
+				count: 4
+				id: "298BEE673A029470"
+				item: "kubejs:floral_dinner"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "260CA9E8157E5828"
+					item: "farmersdelight:cooking_pot"
+					type: "item"
+				}
+				{
+					id: "26A5837FAF6AD6EA"
+					item: "minecraft:campfire"
+					type: "item"
+				}
+				{
+					id: "00105F5A3D3C5D3C"
+					item: "kubejs:floral_dinner"
+					type: "item"
+				}
+			]
+			title: "Цветочный пир"
+			x: 6.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["4D5D4A855E2852DA"]
+			description: [
+				"&aЦветочный ужин&r с &6кормящей пластины&r съедят &6красящие пчёлы&r, и получится &aпереполненный нектар&r."
+				""
+				"Если установлено &6улучшение симуляции&r, нектар попадёт в выход улья. Иначе он просто выпадет на землю."
+			]
+			entity_vis_size: 1.0f
+			icon: "kubejs:overflowing_nectar"
+			id: "2E4CD118D2EE29B7"
+			rewards: [{
+				count: 4
+				id: "20EF788F90B9A187"
+				item: "kubejs:overflowing_nectar"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "7F51F5B6A7393070"
+					item: "productivebees:feeder"
+					type: "item"
+				}
+				{
+					id: "53441E7C94C8B0F3"
+					item: "kubejs:overflowing_nectar"
+					type: "item"
+				}
+			]
+			title: "Чистый нектар"
+			x: 9.5d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"6A87706B9FF0A830"
+				"23EC7A22C3FC6B8E"
+			]
+			description: [
+				"Огненные стержни и порошок получают, &6убивая ифритов&r в Незере."
+				""
+				"Но если не повезёт или не хочется идти далеко, можно &6создать ифрита&r: поставить &a2 железных прута и сверху скверную тыкву&r — как снежного голема."
+				""
+				"Скверные ифриты похожи на обычных, но с них выпадает только огненный порошок. К счастью, металлический пресс может &6спрессовать его в огненные стержни&r."
+			]
+			entity_vis_size: 1.0f
+			id: "75F50AEC3C84A5AC"
+			rewards: [{
+				count: 6
+				id: "11ED606338EFE68B"
+				item: "minecraft:blaze_powder"
+				type: "item"
+			}]
+			tasks: [{
+				id: "541B5FC888C60ECE"
+				item: "minecraft:blaze_powder"
+				type: "item"
+			}]
+			title: "Сила огня"
+			x: -4.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["54F0DD05E8DD3585"]
+			description: [
+				"Чтобы начать знакомство с инженерным делом, сначала скрафти несколько инструментов."
+				""
+				"&6Молотом инженера&r делают разные металлические пластины и пыль. Им же &aформируют разные многоблочные машины&r."
+				""
+				"&6Кусачками инженера&r делают металлические провода и &aотсоединяют поставленные провода&r."
+			]
+			entity_vis_size: 1.0f
+			icon: {
+				Count: 1
+				id: "immersiveengineering:hammer"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "31B1983DCEEFE143"
+			rewards: [{
+				id: "08B9D268AA95134F"
+				item: "immersiveengineering:manual"
+				type: "item"
+			}]
+			size: 1.5d
+			tasks: [
+				{
+					id: "76CF5E5ACDFAF175"
+					item: {
+						Count: 1
+						id: "immersiveengineering:hammer"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "226B9CAC86082D3D"
+					item: {
+						Count: 1
+						id: "immersiveengineering:wirecutter"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Эпоха инженерного дела"
+			x: -8.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["31B1983DCEEFE143"]
+			description: [
+				"&6Коксовая печь&r медленно перерабатывает брёвна и уголь в &6креозотовое масло&r — важный ингредиент обработанной древесины."
+				""
+				"Кроме того, переработанный уголь превращается в &6коксовый уголь&r — топливо, на котором можно выплавить вдвое больше предметов, чем на обычном угле."
+				""
+				"Её собирают, построив куб 3x3x3 из кирпичей коксовой печи и кликнув правой кнопкой по центральному блоку молотом инженера."
+				""
+				"Подробнее о коксовой печи и её сборке — в вашем &aРуководстве инженера&r."
+			]
+			entity_vis_size: 1.0f
+			icon: "immersiveengineering:cokebrick"
+			id: "239FC962323FBD90"
+			rewards: [{
+				count: 8
+				id: "26E95A3E62803C94"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 27L
+					id: "51655F065AE63929"
+					item: "immersiveengineering:cokebrick"
+					type: "item"
+				}
+				{
+					advancement: "immersiveengineering:main/mb_cokeoven"
+					criterion: ""
+					id: "141E1214660AAF18"
+					title: "Построить коксовую печь"
+					type: "advancement"
+				}
+			]
+			title: "Пиролиз"
+			x: -7.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["239FC962323FBD90"]
+			description: ["Creosote oil can be taken out of the coke oven with pipes or buckets and used to craft &6treated wood&r."]
+			entity_vis_size: 1.0f
+			icon: "immersiveengineering:creosote_bucket"
+			id: "23EC7A22C3FC6B8E"
+			rewards: [{
+				count: 32
+				id: "07038D04F8F64B9C"
+				item: "immersiveengineering:treated_wood_horizontal"
+				type: "item"
+			}]
+			tasks: [{
+				count: 16L
+				id: "1177B8C37018DAC3"
+				item: "immersiveengineering:treated_wood_horizontal"
+				type: "item"
+			}]
+			title: "Консервация древесины"
+			x: -5.5d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"799AA901A1A9EA90"
+				"692F5D1310643D54"
+			]
+			description: [
+				"Металлический пресс использует энергию, чтобы &aэффективно&r создавать пластины, шестерни и провода."
+				""
+				"Построив металлический пресс, подай энергию сверху и &6установи нужную пресс-форму&r."
+				""
+				"Подробнее о металлическом прессе и его сборке — в вашем &aРуководстве инженера&r."
+			]
+			entity_vis_size: 1.0f
+			icon: "immersiveengineering:mold_gear"
+			id: "0F17A2485BE8C4C5"
+			rewards: [{
+				count: 8
+				id: "2D9C2C78D276FE12"
+				item: "thermal:steel_ingot"
+				type: "item"
+			}]
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_metalpress"
+					criterion: ""
+					id: "45D07D1FF8637BC4"
+					title: "Построить металлический пресс"
+					type: "advancement"
+				}
+				{
+					id: "47586E329BDE5A5E"
+					item: "immersiveengineering:mold_plate"
+					type: "item"
+				}
+				{
+					id: "35640CAE2B1F119A"
+					item: "immersiveengineering:mold_gear"
+					type: "item"
+				}
+				{
+					id: "5AE2F7EFA87E8726"
+					item: "immersiveengineering:mold_wire"
+					type: "item"
+				}
+			]
+			title: "Давящая проблема"
+			x: -1.0d
+			y: -7.5d
+		}
+		{
+			dependencies: [
+				"75F50AEC3C84A5AC"
+				"1692E52F82EDDF27"
+			]
+			description: [
+				"Сложным машинам нужна сталь. Чтобы её получить, железо нужно переработать в доменной печи."
+				""
+				"Подробнее о доменной печи и её сборке — в вашем &aРуководстве инженера&r."
+			]
+			entity_vis_size: 1.0f
+			icon: "thermal:steel_ingot"
+			id: "799AA901A1A9EA90"
+			rewards: [{
+				count: 4
+				id: "6F0E654E1B2CBA52"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 27L
+					id: "21560901DE928558"
+					item: "immersiveengineering:blastbrick"
+					type: "item"
+				}
+				{
+					advancement: "immersiveengineering:main/mb_blastfurnace"
+					criterion: ""
+					id: "49582A9C8994DBF9"
+					title: "Построить доменную печь"
+					type: "advancement"
+				}
+				{
+					id: "5BFAAA089BB80746"
+					item: "thermal:steel_ingot"
+					type: "item"
+				}
+			]
+			title: "Вот это жара!"
+			x: -2.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["0F17A2485BE8C4C5"]
+			description: [
+				"Продвинутая доменная печь формально не обязательна, но сильно поможет в производстве стали."
+				""
+				"Она поддерживает &6автоматический ввод и вывод&r по трубам, и на неё можно поставить &aвоздухонагреватели доменной печи&r. "
+				""
+				"Если их поставить по бокам и подавать &6энергию&r сверху, они &aутроят скорость&r производства стали. "
+			]
+			entity_vis_size: 1.0f
+			icon: "immersiveengineering:blastbrick_reinforced"
+			id: "48BAF0F09004F68D"
+			rewards: [{
+				count: 16
+				id: "14D8AA976BA78CF2"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 27L
+					id: "085E962B10742070"
+					item: "immersiveengineering:blastbrick_reinforced"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "6989F32A23C5ACDB"
+					item: { Count: 2, id: "immersiveengineering:blastfurnace_preheater" }
+					type: "item"
+				}
+				{
+					advancement: "immersiveengineering:multiblocks/mb_improvedblastfurnace"
+					criterion: ""
+					id: "650756D38186A03A"
+					title: "Построить продвинутую доменную печь"
+					type: "advancement"
+				}
+			]
+			title: "Улучшенное производство стали"
+			x: 0.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["23EC7A22C3FC6B8E"]
+			description: [
+				"Кинетический генератор вырабатывает энергию от движения подключённых водяных колёс и ветряных мельниц."
+				""
+				"Водяные колёса используют &3воду для создания движения&r. Один кинетический генератор может работать не более чем с 3 водяными колёсами. Каждое водяное колесо даёт около 25 FE/tick."
+				""
+				"&6Ветряные мельницы используют ветер вместо воды&r, но к кинетическому генератору можно подключить только одну мельницу, да и базовая мельница слабая — около 12 FE/tick в ясную погоду. Однако можно добавить &aпаруса ветряной мельницы&r и поднять выработку до более чем 35 FE/tick с 8 парусами. Бонус: во время дождя и грозы мельницы дают больше энергии."
+				""
+				"{image:wasteland:textures/quest/chapter_2/water_wheel.png width:640 height:480 align:center fit:true}"
+			]
+			entity_vis_size: 1.0f
+			icon: "immersiveengineering:watermill"
+			id: "717347329B4E6119"
+			rewards: [{
+				count: 4
+				id: "1C4941AD1E9676B5"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "2B794B59DE7DA7C9"
+					item: "immersiveengineering:dynamo"
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "3737028BFAA73450"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "immersiveengineering:watermill"
+								}
+								{
+									Count: 1b
+									id: "immersiveengineering:windmill"
+								}
+							]
+						}
+					}
+					title: "3x водяных колеса или ветряные мельницы"
+					type: "item"
+				}
+			]
+			title: "Производство энергии"
+			x: -4.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["717347329B4E6119"]
+			description: [
+				"Энергия полезна, только если доходит до машин, которые её используют."
+				""
+				"Чтобы передать энергию от одной машины к другой, на обе машины нужно поставить &aконнектор для провода&r. После этого можно соединить оба коннектора &aкатушкой провода&r, кликнув по ним правой кнопкой."
+				""
+				"Коннекторы для проводов поддерживают только &6один провод&r, поэтому для более долгого соединения или нескольких машин лучше использовать &aреле для проводов&r."
+				""
+				"Некоторые машины потребляют больше энергии, чем вы вырабатываете, но вместо новых генераторов можно поставить &aаккумулятор&r! Если повышенное потребление временно, аккумулятор хорошо хранит энергию на потом."
+			]
+			entity_vis_size: 1.0f
+			icon: "immersiveengineering:wirecoil_copper"
+			id: "692F5D1310643D54"
+			rewards: [{
+				count: 8
+				id: "5A52CEDB00397AED"
+				item: "minecraft:copper_ingot"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "334DDD14FB1940B0"
+					item: "immersiveengineering:wirecoil_copper"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "51CFDA63AC00ADBE"
+					item: { Count: 2, id: "immersiveengineering:connector_lv" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "31367C2C7374E812"
+					item: { Count: 8, id: "immersiveengineering:connector_lv_relay" }
+					type: "item"
+				}
+				{
+					id: "622E8B8C51F1FA6C"
+					item: "immersiveengineering:capacitor_lv"
+					type: "item"
+				}
+			]
+			title: "Передача и хранение энергии"
+			x: -2.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["11971F809A2FCFDA"]
+			description: [
+				"Барокамера — многоблочная конструкция, которая хранит давление и использует его, чтобы &aсжимать разные предметы&r."
+				""
+				"Каждой барокамере требуется &aклапан&r для ввода или вывода давления и не менее &aдвух интерфейсов&r: один нужно ставить &6жёлтой стороной внутрь&r, а другой — &6наружу&r."
+				""
+				"Входной интерфейс принимает предметы из &aворонок&r или труб, а выходной выдаёт их в &aсундуки&r или трубы."
+				""
+				"Барокамера может быть размером 3x3x3, 4x4x4 или 5x5x5, и чем она больше, тем больше давление она вмещает — это может быть и плюсом, и минусом."
+				""
+				"{image:wasteland:textures/quest/chapter_2/pressure_chamber.png width:640 height:480 align:center fit:true}"
+			]
+			entity_vis_size: 1.0f
+			icon: "pneumaticcraft:pressure_gauge"
+			id: "042EFF3151BB82A2"
+			rewards: [{
+				count: 8
+				id: "5C7693CAA939A1D6"
+				item: "pneumaticcraft:ingot_iron_compressed"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 32L
+					icon: "pneumaticcraft:pressure_chamber_wall"
+					id: "3C853A65CF71DEE5"
+					item: "pneumaticcraft:pressure_chamber_wall"
+					type: "item"
+				}
+				{
+					id: "41EE847677AF5AC6"
+					item: "pneumaticcraft:pressure_chamber_valve"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "4AEDAECD0FA1477C"
+					item: { Count: 2, id: "pneumaticcraft:pressure_chamber_interface" }
+					type: "item"
+				}
+			]
+			title: "Под давлением"
+			x: 5.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["7E115C4A91A9A6A5"]
+			description: [
+				"Печатные платы — важная часть современных машин, но их сборка непроста."
+				""
+				"Сначала &6пустую печатную плату&r делают в &aбарокамере&r."
+				""
+				"Затем пустую плату нужно &aзасветить в УФ-коробке&r, а потом &6вытравить в резервуаре для травления&r. "
+				""
+				"Когда оба этапа готовы, плату наконец можно собрать."
+				""
+				"Для УФ-коробки нужен чертёж печатной платы — его можно &6купить на Amadron&r."
+			]
+			entity_vis_size: 1.0f
+			icon: "pneumaticcraft:printed_circuit_board"
+			id: "7992E56DED3E38D4"
+			rewards: [{
+				count: 4
+				id: "51536F7EB60353AC"
+				item: "pneumaticcraft:printed_circuit_board"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "7AEFB0A4EA8C91C4"
+					item: "pneumaticcraft:etching_acid_bucket"
+					type: "item"
+				}
+				{
+					id: "59C838462411C5F4"
+					item: "pneumaticcraft:etching_tank"
+					type: "item"
+				}
+				{
+					id: "61437D8096B1F4ED"
+					item: "pneumaticcraft:uv_light_box"
+					type: "item"
+				}
+				{
+					id: "587A160F4EBE0A4A"
+					item: "pneumaticcraft:printed_circuit_board"
+					type: "item"
+				}
+			]
+			title: "Инженерное чудо"
+			x: 11.0d
+			y: -7.5d
+		}
+		{
+			dependencies: [
+				"0000AF9A14F8BD79"
+				"7ABD05B78201DE96"
+				"3A622F692480B127"
+			]
+			description: [
+				"Теперь, когда все ресурсы готовы, пора смешать их в очистителе."
+				""
+				"&6Биодизель&r используют для производства &aпластика&r и &aэнергии&r."
+				""
+				"&7&oСовет: селитряная пыль используется как катализатор и не расходуется при производстве биодизеля, поэтому вам понадобится всего 1!"
+			]
+			entity_vis_size: 1.0f
+			icon: "immersiveengineering:biodiesel_bucket"
+			id: "64269BEAA28956F7"
+			rewards: [{
+				count: 8
+				id: "0A7D9F74C62F2E14"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "immersiveengineering:multiblocks/mb_refinery"
+				criterion: ""
+				id: "33365BBC5F0FF388"
+				title: "Построить очиститель"
+				type: "advancement"
+			}]
+			title: "Кому нужна нефть?"
+			x: 3.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["692F5D1310643D54"]
+			description: [
+				"Разные растения можно переработать в этанол в бродильном аппарате."
+				""
+				"Подробнее о бродильном аппарате и его сборке — в вашем &aРуководстве инженера&r."
+			]
+			entity_vis_size: 1.0f
+			icon: "immersiveengineering:ethanol_bucket"
+			id: "0000AF9A14F8BD79"
+			rewards: [{
+				count: 16
+				id: "1ABE2D12BF7F5405"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "immersiveengineering:multiblocks/mb_fermenter"
+				criterion: ""
+				id: "7816FB7815EAD11A"
+				title: "Построить бродильный аппарат"
+				type: "advancement"
+			}]
+			title: "Брожение"
+			x: 0.5d
+			y: -11.5d
+		}
+		{
+			dependencies: ["692F5D1310643D54"]
+			description: [
+				"Разные семена можно отжать в растительное масло в соковыжималке."
+				""
+				"Подробнее о соковыжималке и её сборке — в вашем &aРуководстве инженера&r."
+			]
+			entity_vis_size: 1.0f
+			icon: "immersiveengineering:plantoil_bucket"
+			id: "3A622F692480B127"
+			rewards: [{
+				count: 16
+				id: "1A8591919D50B937"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "immersiveengineering:multiblocks/mb_squeezer"
+				criterion: ""
+				id: "08AE3461E37136D2"
+				title: "Построить соковыжималку"
+				type: "advancement"
+			}]
+			title: "Отжим семян"
+			x: 0.5d
+			y: -9.5d
+		}
+		{
+			dependencies: ["48BAF0F09004F68D"]
+			description: [
+				"&6Сталь&r из доменной печи используют, чтобы сделать &aсжатое железо&r. Просто бросьте его на землю и взорвите тротилом... "
+				""
+				"Да, это довольно опасно, и при этом теряется около &620% стали&r, но до постройки барокамеры это единственный способ получить сжатое железо."
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:tnt"
+			id: "6239FF3B7DBB24E9"
+			rewards: [{
+				id: "1BB3541C859D51D5"
+				item: {
+					Count: 1
+					id: "patchouli:guide_book"
+					tag: {
+						"patchouli:book": "pneumaticcraft:book"
+					}
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "79B6986A7DC9FD6E"
+				item: "pneumaticcraft:ingot_iron_compressed"
+				type: "item"
+			}]
+			title: "Безопасность прежде всего"
+			x: 2.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["6239FF3B7DBB24E9"]
+			description: [
+				"Пневматическим машинам для работы нужно &6давление&r. Его вырабатывают разные генераторы, простейший из них — &aвоздушный компрессор&r."
+				""
+				"Пневматические машины &6могут взорваться&r при слишком большом давлении. Но не волнуйтесь: взрыв разрушит самое большее &aодин блок&r."
+				""
+				"&6Модуль: датчик давления&r можно использовать, чтобы послать &cсигнал редстоуна&r и отключить генераторы при слишком большом давлении в системе."
+				""
+				"Или можно использовать &6улучшения безопасности&r — они автоматически стравливают часть давления, если оно слишком высокое."
+			]
+			entity_vis_size: 1.0f
+			icon: "pneumaticcraft:air_compressor"
+			id: "11971F809A2FCFDA"
+			rewards: [{
+				id: "669F1081826F33BD"
+				item: "pneumaticcraft:security_upgrade"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "2A1B250F447ECA2E"
+					item: "pneumaticcraft:air_compressor"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "725991559EEC30DD"
+					item: "pneumaticcraft:pressure_tube"
+					type: "item"
+				}
+			]
+			title: "Странный генератор"
+			x: 3.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["692F5D1310643D54"]
+			description: [
+				"Селитра используется как &aкатализатор&r при производстве биодизеля, а также нужна для промышленного удобрения."
+				""
+				"Её получают, &6дробя песчаник&r в дробителе, или &6перерабатывая компост&r на термопневматическом обрабатывающем заводе."
+			]
+			entity_vis_size: 1.0f
+			icon: "thermal:niter_dust"
+			id: "7ABD05B78201DE96"
+			rewards: [{
+				count: 8
+				id: "580989D021498560"
+				item: "thermal:niter_dust"
+				type: "item"
+			}]
+			tasks: [{
+				id: "51951997CBE7F2A2"
+				item: "thermal:niter_dust"
+				type: "item"
+			}]
+			title: "Переработка селитры"
+			x: 0.5d
+			y: -10.5d
+		}
+		{
+			dependencies: [
+				"3B483D35A3951F1B"
+				"04023EF3235A96EB"
+			]
+			description: [
+				"Когда-то большинство складов Amadron &6вынесли на орбиту&r для удобного доступа."
+				""
+				"Некоторое время это работало, но из-за растущего количества космического мусора большинство орбитальных объектов со временем обрушилось."
+				""
+				"Как ни странно, несколько складов Amadron всё ещё целы, так что кое-что ещё можно &aкупить&r?"
+			]
+			entity_vis_size: 1.0f
+			icon: {
+				Count: 1
+				id: "pneumaticcraft:amadron_tablet"
+				tag: {
+					"pneumaticcraft:air": 30000
+				}
+			}
+			id: "79975339A927E2AF"
+			rewards: [{
+				count: 4
+				id: "6B9A26DFCD2AEDEE"
+				item: "pneumaticcraft:plastic"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "7031AAB18A9C12C0"
+					item: "pneumaticcraft:charging_station"
+					type: "item"
+				}
+				{
+					id: "37BC096E4A134E3B"
+					item: "pneumaticcraft:amadron_tablet"
+					type: "item"
+				}
+			]
+			title: "Покупки на орбите"
+			x: 8.0d
+			y: -9.0d
+		}
+		{
+			dependencies: [
+				"64269BEAA28956F7"
+				"38C359272A55668C"
+			]
+			description: [
+				"На термопневматическом обрабатывающем заводе биодизель и древесный уголь перерабатывают в &6расплавленный пластик&r, используя &6тепло&r вихревой трубы."
+				""
+				"Расплавленный пластик затвердевает, если &aвылить ведро расплавленного пластика&r в мир."
+				""
+				"Чтобы расплавленный пластик автоматически остывал и затвердевал, используют &6воронку для жидкостей&r с &6улучшением-диспенсером&r. Воронка выльет пластик в мир, и воронка снизу подберёт пластиковые листы."
+			]
+			entity_vis_size: 1.0f
+			icon: "pneumaticcraft:plastic"
+			id: "3B483D35A3951F1B"
+			rewards: [{
+				count: 4
+				id: "058215FA8DFC232A"
+				item: "pneumaticcraft:plastic"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "43048E4CC7E04D76"
+					item: "pneumaticcraft:thermopneumatic_processing_plant"
+					type: "item"
+				}
+				{
+					id: "4EE591D95C2B7FBB"
+					item: "pneumaticcraft:liquid_hopper"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "161F597509992CCD"
+					item: "pneumaticcraft:dispenser_upgrade"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "46B7269137492381"
+					item: "pneumaticcraft:plastic"
+					type: "item"
+				}
+			]
+			title: "Производство пластика"
+			x: 6.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["11971F809A2FCFDA"]
+			description: [
+				"Некоторым пневматическим машинам для работы нужно &6нагревание&r или &3охлаждение&r. "
+				""
+				"Нужную температуру даёт вихревая труба, которая разделяет потоки горячего и холодного воздуха по двум сторонам. &6Оранжевая сторона отдаёт высокую температуру&r, а &3синяя — низкую&r. "
+				""
+				"Неиспользуемую сторону всегда закрывайте &aрадиатором&r, иначе температура будет снижать эффективность вихревой трубы."
+			]
+			entity_vis_size: 1.0f
+			icon: "pneumaticcraft:vortex_tube"
+			id: "38C359272A55668C"
+			rewards: [{
+				count: 8
+				id: "55A0E33C3C5EA233"
+				item: "pneumaticcraft:ingot_iron_compressed"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6D5B6114500C77D4"
+					item: "pneumaticcraft:vortex_tube"
+					type: "item"
+				}
+				{
+					id: "5802BD1F05E2DC08"
+					item: "pneumaticcraft:heat_sink"
+					type: "item"
+				}
+			]
+			title: "Контроль климата"
+			x: 5.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["799AA901A1A9EA90"]
+			description: [
+				"Трубы Pretty Pipes переносят &aпредметы&r и &3жидкости&r между инвентарями."
+				""
+				"Чтобы трубы работали, установите &6модуль извлечения&r в трубу, подключённую к инвентарю, из которого нужно забирать предметы. "
+				""
+				"Вместо этого рядом с принимающим инвентарём можно поставить &6модуль поиска&r, который будет автоматически забирать в него предметы из всех инвентарей."
+				""
+				"Гаечным ключом можно запретить трубам соединяться."
+			]
+			entity_vis_size: 1.0f
+			icon: "prettypipes:pipe"
+			id: "1A32D3BCA4A6000C"
+			rewards: [{
+				count: 16
+				id: "5597F8BE05CF34EE"
+				item: "prettypipes:pipe"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 16L
+					id: "758495B5602079C5"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "prettypipes:pipe"
+								}
+								{
+									Count: 1b
+									id: "ppfluids:fluid_pipe"
+								}
+							]
+						}
+					}
+					title: "16x труб или жидкостных труб"
+					type: "item"
+				}
+				{
+					id: "2BCC1E89BE38BF2A"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "prettypipes:low_retrieval_module"
+								}
+								{
+									Count: 1b
+									id: "prettypipes:low_extraction_module"
+								}
+							]
+						}
+					}
+					title: "Модуль извлечения или модуль поиска"
+					type: "item"
+				}
+				{
+					id: "61E85132D3439FCF"
+					item: "prettypipes:wrench"
+					type: "item"
+				}
+			]
+			title: "Красивая труба"
+			x: -1.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["64269BEAA28956F7"]
+			description: [
+				"Инфраструктура, нужная чтобы вернуть жизнь, требует &6очень много энергии&r."
+				""
+				"К счастью, &6дизельный генератор&r вырабатывает много энергии из биодизеля."
+				""
+				"Он выдаёт до 4096 FE/tick, и если выходная мощность ниже, часть энергии теряется. Подключение 3 коннекторов MV позволит выдавать 3072 FE/tick, а один &aконнектор HV&r справится со всей выработкой."
+				""
+				"Ещё один хороший способ вырабатывать энергию — &6термоэлектрические генераторы&r: они работают от разницы температур между подключёнными блоками."
+				""
+				"Подробнее об этих генераторах — в вашем &aРуководстве инженера&r."
+			]
+			entity_vis_size: 1.0f
+			icon: "immersiveengineering:diesel_generator"
+			id: "14B37ACCA9937F2B"
+			optional: true
+			rewards: [{
+				count: 16
+				id: "3C68501DE68F5FFA"
+				item: "thermal:steel_ingot"
+				type: "item"
+			}]
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_dieselgen"
+					criterion: ""
+					id: "5327AE2C63E9A174"
+					title: "Построить дизельный генератор"
+					type: "advancement"
+				}
+				{
+					id: "168B5DA819C2561E"
+					item: "immersiveengineering:thermoelectric_generator"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "Большая мощность!"
+			x: 5.0d
+			y: -12.0d
+		}
+		{
+			dependencies: [
+				"67DAC5B9A54DF15A"
+				"679FA256DF5F0266"
+			]
+			description: ["All of this preparation should be enough to finish the biomass restoration stage. "]
+			entity_vis_size: 1.0f
+			id: "71712B128F728BA3"
+			rewards: [{
+				id: "539639275CEC4BE3"
+				item: "plushie_buddies:plushie_chicken"
+				type: "item"
+			}]
+			size: 2.0d
+			tasks: [{
+				advancement: "wasteland:ecostabilizer/biomass_stage_completed"
+				criterion: ""
+				id: "715ECA04A2577C2A"
+				title: "Завершить этап биомассы"
+				type: "advancement"
+			}]
+			title: "Био-бардак"
+			x: 14.5d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"4BC94E0D0EAFC8AE"
+				"7992E56DED3E38D4"
+			]
+			description: [
+				"Усовершенствованный экостабилизатор автоматизирует часть процесса восстановления."
+				""
+				"Пока он умеет автоматически вносить только слабую и зелёную эссенции."
+			]
+			entity_vis_size: 1.0f
+			id: "679FA256DF5F0266"
+			rewards: [{
+				count: 16
+				id: "46E23AA8A2EEDCED"
+				item: "thermal:raw_silver"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "64672D7A8FA6F125"
+					item: "wasteland:improved_ecostabilizer"
+					type: "item"
+				}
+				{
+					advancement: "wasteland:ecostabilizer/improved_ecostabilizer_formed"
+					criterion: ""
+					id: "26FD9D7644BFAC85"
+					title: "Построить усовершенствованный экостабилизатор"
+					type: "advancement"
+				}
+			]
+			title: "Автоматизация стабилизации"
+			x: 12.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["042EFF3151BB82A2"]
+			description: ["Your first diamonds can be obtained by &acompressing coal&r in a pressure chamber or by exploring &dend cities&r."]
+			entity_vis_size: 1.0f
+			id: "04023EF3235A96EB"
+			rewards: [{
+				count: 4
+				id: "54B052E754F93459"
+				item: "minecraft:diamond"
+				type: "item"
+			}]
+			tasks: [{
+				count: 2L
+				id: "3EBF8D4F24DD1916"
+				item: "minecraft:diamond"
+				type: "item"
+			}]
+			title: "Алмазы!"
+			x: 6.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["79975339A927E2AF"]
+			description: ["Emeralds can be obtained by &6selling lubricant&r on Amadron or by turning stone and deepslate into emerald ores with an &6orechid&r."]
+			entity_vis_size: 1.0f
+			id: "7E115C4A91A9A6A5"
+			rewards: [{
+				count: 4
+				id: "1DD32F8DEAC43F76"
+				item: "minecraft:emerald"
+				type: "item"
+			}]
+			tasks: [{
+				count: 2L
+				id: "35CE2FD710C2CCAC"
+				item: "minecraft:emerald"
+				type: "item"
+			}]
+			title: "Шопинг-марафон"
+			x: 9.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["384EEE897525F58C"]
+			description: [
+				"Инструменты из &dаметистовой бронзы&r и &bманастали&r способны &6разрушать обсидиан&r."
+				""
+				"Теперь наконец можно сделать портал в &6Незер&r. Кто знает, что там осталось?"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:netherrack"
+			id: "1692E52F82EDDF27"
+			rewards: [{
+				count: 4
+				id: "47EF3B2E86C5D246"
+				item: "minecraft:gold_ingot"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "3D0E4DE3E24BC5C3"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "tconstruct:flint_and_brick"
+									tag: {
+										Damage: 0
+										tic_broken: 0b
+										tic_modifiers: [
+											{
+												level: 1
+												name: "tconstruct:firestarter"
+											}
+											{
+												level: 1
+												name: "tconstruct:fiery"
+											}
+											{
+												level: 1
+												name: "tconstruct:scorching"
+											}
+										]
+										tic_persistent: { }
+										tic_stats: {
+											"tconstruct:durability": 100.0f
+										}
+										tic_volatile_data: {
+											upgrades: 1
+										}
+									}
+								}
+								{
+									Count: 1b
+									id: "minecraft:flint_and_steel"
+									tag: {
+										Damage: 0
+									}
+								}
+							]
+						}
+					}
+					title: "Любой поджигатель"
+					type: "item"
+				}
+				{
+					dimension: "minecraft:the_nether"
+					id: "205C89A63E848F24"
+					title: "Посетить Незер"
+					type: "dimension"
+				}
+			]
+			title: "Приключения в Незере"
+			x: -4.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["1692E52F82EDDF27"]
+			description: [
+				"Как и в Верхнем мире, выжившие пчёлы прячутся очень хорошо. Может, &aгнездо с их любимым лакомством&r сделает их сговорчивее."
+				""
+				"В отличие от гнёзд Верхнего мира, эти привлекают &6диких пчёл&r, которые охотно живут в продвинутых ульях и дают полезные соты."
+				""
+				"&7&oСовет: для кварцевого гнезда не нужно «Шёлковое касание» — вместо незер-кварцевой руды можно использовать кварц из незеррака."
+			]
+			entity_vis_size: 1.0f
+			icon: "productivebees:nether_quartz_nest"
+			id: "4E64B2FC0904D639"
+			rewards: [{
+				count: 4
+				id: "74ED384A28FCA085"
+				item: "productivebees:bee_cage"
+				type: "item"
+			}]
+			tasks: [{
+				id: "54626838A5DE0104"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "productivebees:glowstone_nest"
+							}
+							{
+								Count: 1b
+								id: "productivebees:nether_quartz_nest"
+							}
+							{
+								Count: 1b
+								id: "productivebees:nether_gold_nest"
+							}
+							{
+								Count: 1b
+								id: "productivebees:nether_brick_nest"
+							}
+						]
+					}
+				}
+				title: "Любое гнездо Незера"
+				type: "item"
+			}]
+			title: "В поисках пчёл"
+			x: -3.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["1692E52F82EDDF27"]
+			description: [
+				"Улучшение симуляции можно использовать, чтобы пчёлы оставались в улье, а их вылеты &aсимулировались&r."
+				""
+				"Это сработает, &lТОЛЬКО&r если блок цветка пчелы или кормящая пластина с ним стоят &6перед ульем&r — как на картинке."
+				""
+				"{image:wasteland:textures/quest/chapter_2/simulator_upgrade.png width:640 height:480 align:center fit:true}"
+			]
+			entity_vis_size: 1.0f
+			icon: "productivebees:upgrade_simulator"
+			id: "7F126DE50F58AB64"
+			rewards: [{
+				id: "07AAE6BDEC3F7734"
+				item: "productivebees:upgrade_simulator"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "613B2E346059B1A8"
+					item: "productivebees:upgrade_simulator"
+					type: "item"
+				}
+				{
+					id: "1C394FCBE3D743DF"
+					item: "productivebees:feeder"
+					type: "item"
+				}
+			]
+			title: "Симуляция пчёл"
+			x: -4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1692E52F82EDDF27"]
+			description: [
+				"Увеличивает продуктивность пчёл."
+				""
+				"Позже можно улучшить для большего бонуса."
+			]
+			entity_vis_size: 1.0f
+			id: "3E2885CE74457610"
+			rewards: [{
+				id: "638565B31B82237F"
+				item: "productivebees:upgrade_productivity"
+				type: "item"
+			}]
+			tasks: [{
+				id: "742866037A1E28DB"
+				item: "productivebees:upgrade_productivity"
+				type: "item"
+			}]
+			title: "Более продуктивные пчёлы"
+			x: -3.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["1692E52F82EDDF27"]
+			description: ["Increases the speed of beehives and many different machines."]
+			entity_vis_size: 1.0f
+			id: "66AC8C6A7C70EEAE"
+			rewards: [{
+				id: "4765363449D41CCC"
+				item: "productivebees:upgrade_time"
+				type: "item"
+			}]
+			tasks: [{
+				id: "37BCFBDEF3CA6381"
+				item: "productivebees:upgrade_time"
+				type: "item"
+			}]
+			title: "Быстрые пчёлы"
+			x: -2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3B483D35A3951F1B"]
+			description: [
+				"&6Промышленное удобрение&r — усиленный вариант аметистового удобрения. Оно превращает потрескавшийся песок в истощённую почву на &aучастке 4x4 блока&r. Как и слабую эссенцию, его можно автоматически вносить продвинутым экостабилизатором!"
+				""
+				"Его также можно превратить в составные удобрения: &6засушливое удобрение и удобрение бесплодных земель&r превратят потрескавшийся песок в пустыню или бесплодные земли, а &aгрубое удобрение и грязное удобрение&r превратят землю или дёрн в грубую землю или грязь."
+			]
+			entity_vis_size: 1.0f
+			icon: { Count: 3, id: "minecraft:dirt" }
+			id: "69FD3C51D9C27E13"
+			rewards: [{
+				count: 8
+				id: "59A00B3F320CBC5A"
+				item: "kubejs:industrial_fertilizer"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "6FA166CB688C8A96"
+					item: "kubejs:industrial_fertilizer"
+					type: "item"
+				}
+				{
+					id: "14850342CC3332F3"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "kubejs:muddy_fertilizer"
+								}
+								{
+									Count: 1b
+									id: "kubejs:arid_fertilizer"
+								}
+								{
+									Count: 1b
+									id: "kubejs:badlands_fertilizer"
+								}
+								{
+									Count: 1b
+									id: "kubejs:coarse_fertilizer"
+								}
+							]
+						}
+					}
+					optional_task: true
+					title: "Любое составное удобрение"
+					type: "item"
+				}
+			]
+			title: "Грязное дело"
+			x: 8.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["6CF1983DF3517C40"]
+			description: [
+				"Запах &aрябины&r, похоже, &aпривлекает выживших птиц&r!"
+				""
+				"Эти птицы летают на большие расстояния, так что, может, они находили что-нибудь интересное — например, саженцы?"
+				""
+				"Птицы в пределах &63 блоков от кормушки&r будут медленно есть её содержимое и после трапезы могут оставить &6маленький подарок&r."
+				""
+				"Птиц также можно приручить разными семенами."
+				""
+				"&7&oСовет: прирученным птицам можно приказать сидеть, как волкам или попугаям, поэтому огораживать их у кормушек не нужно!"
+			]
+			entity_vis_size: 1.0f
+			icon: "wasteland:bird_feeder"
+			id: "52608D533D417132"
+			rewards: [{
+				count: 4
+				id: "2F3D5E9A4CECC4B4"
+				item: "enchanted:rowan_berries"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "48E5A1BA3891ABDF"
+					item: "wasteland:bird_feeder"
+					type: "item"
+				}
+				{
+					id: "4BA3D34769E7A344"
+					item: "enchanted:rowan_berries"
+					type: "item"
+				}
+			]
+			title: "Профессиональный орнитолог"
+			x: 3.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["08D256BF0969D5F6"]
+			description: [
+				"Пары, собранные ведьминой печью, используют для создания разных &aмагических предметов&r."
+				""
+				"&6Пастбищные семена&r используют на земле, чтобы превратить её в &aучасток блоков травы&r!"
+				""
+				"Если бы трава была такой же зелёной, как вы помните..."
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:grass_block"
+			id: "11B786AD14122942"
+			rewards: [
+				{
+					count: 16
+					id: "45404BF27AE2891E"
+					item: "minecraft:dirt"
+					type: "item"
+				}
+				{
+					id: "4A94C9E9EB282BEC"
+					item: "botania:grass_seeds"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "72B78D85079196B1"
+					item: "botania:grass_seeds"
+					type: "item"
+				}
+				{
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: false
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					icon: "minecraft:grass_block"
+					id: "77F1A00EE303C5B7"
+					observe_type: 0
+					timer: 0L
+					title: "Посмотреть на: блок травы"
+					to_observe: "minecraft:grass_block"
+					type: "observation"
+				}
+			]
+			title: "Зелёновато"
+			x: 1.25d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7992E56DED3E38D4"]
+			description: [
+				"Высаживать каждое растение вручную — слишком мало, чтобы восстановить большие участки суши и океан."
+				""
+				"Смеси семян позволяют высаживать &aцелые участки&r растений из определённой среды обитания в несколько кликов!"
+				""
+				"Смеси семян также вносит &aусовершенствованный экостабилизатор&r — как и промышленное удобрение."
+			]
+			entity_vis_size: 1.0f
+			icon: "kubejs:meadow_seed_mix"
+			id: "0ADEB378D208A529"
+			rewards: [{
+				count: 16
+				id: "441D63C6A97E60C7"
+				item: "wasteland:compost"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "5E93E05EB985F45B"
+					item: "wasteland:seed_mixer"
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "150EE66685D4D46C"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "wasteland:seed_mixes"
+						}
+					}
+					title: "Любая смесь семян"
+					type: "item"
+				}
+			]
+			title: "Смешивание семян"
+			x: 12.5d
+			y: -7.5d
+		}
+	]
+	title: "Магия своими руками"
+}

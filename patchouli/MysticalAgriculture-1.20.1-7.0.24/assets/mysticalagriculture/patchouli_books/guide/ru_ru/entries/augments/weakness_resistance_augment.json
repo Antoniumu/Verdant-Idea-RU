@@ -1,0 +1,12 @@
+{
+  "name": "Сопротивление слабости (Расширение)",
+  "category": "mysticalagriculture:augments",
+  "icon": "mysticalagriculture:weakness_resistance_augment",
+  "sortnum": 321,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Сопротивление слабости — это расширение для нагрудника, не позволяющее владельцу получить эффект Слабости, пока надета броня."
+    }
+  ]
+}

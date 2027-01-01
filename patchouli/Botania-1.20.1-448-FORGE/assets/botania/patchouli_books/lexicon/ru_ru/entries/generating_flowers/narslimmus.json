@@ -1,0 +1,20 @@
+{
+  "name": "Слизевик",
+  "category": "botania:generating_flowers",
+  "icon": "botania:narslimmus",
+  "advancement": "botania:main/runic_altar_pickup",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Вселенной присуща некая неопределённая сила, которая в определённых точках, по-видимому, случайным образом создаёт $(thing)Слизней$(0). Эти точки называют $(thing)Слизневыми чанками$(0). $(item)Слизевик$(0) — цветок, способный использовать эту энергию; он будет поглощать $(thing)Слизней$(0), созданных этой силой, и собирать всю $(thing)ману$(0), образующуюся при их уничтожении. Чем больше $(thing)Слизень$(0), тем больше создаётся $(thing)маны$(0). (Он также создаёт немного липкого беспорядка.)"
+    },
+    {
+      "type": "botania:petal_apothecary",
+      "text": "$(o)Оставайся, не уходи$()?",
+      "recipe": "botania:petal_apothecary/narslimmus"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "botania:floating_narslimmus": 1
+  }
+}

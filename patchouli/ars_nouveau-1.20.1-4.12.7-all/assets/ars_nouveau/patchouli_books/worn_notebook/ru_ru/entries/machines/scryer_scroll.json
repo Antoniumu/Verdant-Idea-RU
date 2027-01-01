@@ -1,0 +1,19 @@
+{
+  "category": "ars_nouveau:machines",
+  "icon": "ars_nouveau:scryer_scroll",
+  "name": "Свиток Провидца",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Хранит местоположение Кристалла Провидца. Чтобы создать, используйте Пустой Пергамент на Кристалле Провидца. Вы можете удаленно получить доступ к сохраненной позиции, поместив этот предмет на пъедестал рядом с Оком Провидца. Наименование этого предмета позволит вам легко распознать его в интерфейсе Ока Провидца."
+    },
+    {
+      "type": "patchouli:relations",
+      "entries": [
+        "ars_nouveau:equipment/enchanters_eye",
+        "ars_nouveau:machines/scryers_oculus",
+        "ars_nouveau:machines/scryers_crystal"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Визеростойкие блоки",
+  "category": "mysticalagriculture:souls",
+  "icon": "mysticalagriculture:witherproof_block",
+  "sortnum": 102,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Визеростойкие блоки невозможно разрушить Визером. Это очень полезно для любителей лёгких побед над боссами. $(br2)Они также невосприимчивы к урону Эндер-дракона, хотя он всё равно может пролетать сквозь них."
+    },
+    {
+      "type": "crafting",
+      "title": "Создание",
+      "recipe": "mysticalagriculture:witherproof_block",
+      "recipe2": "mysticalagriculture:witherproof_glass"
+    }
+  ]
+}

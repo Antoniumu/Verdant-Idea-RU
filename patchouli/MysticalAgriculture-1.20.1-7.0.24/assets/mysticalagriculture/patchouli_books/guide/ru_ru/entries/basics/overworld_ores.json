@@ -1,0 +1,18 @@
+{
+  "name": "Руды обычного мира",
+  "category": "mysticalagriculture:basics",
+  "icon": "mysticalagriculture:inferium_ore",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "mysticalagriculture:inferium_ore",
+      "text": "Инфериевая руда $(bold)обычно$() встречается в Обычном мире на высоте от Y -32 до 64."
+    },
+    {
+      "type": "spotlight",
+      "item": "mysticalagriculture:prosperity_ore",
+      "text": "Руда процветания $(bold)обычно$() встречается в Обычном мире на высоте от Y -60 до 24."
+    }
+  ]
+}

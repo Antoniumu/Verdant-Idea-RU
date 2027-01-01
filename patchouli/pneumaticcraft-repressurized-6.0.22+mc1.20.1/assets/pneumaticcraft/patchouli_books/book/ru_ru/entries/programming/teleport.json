@@ -1,0 +1,19 @@
+{
+ "name": "Виджет «Телепорт в локацию»",
+ "icon": "pneumaticcraft:textures/progwidgets/teleport_piece.png",
+ "category": "pneumaticcraft:widget_interact",
+ "advancement": "pneumaticcraft:programmer",
+ "pages": [
+  {
+   "type": "text",
+   "text": "$(thing)Телепорт/$ — это более дорогая (по расходу $(l:base_concepts/pressure)воздуха/$) версия виджета $(l:programming/goto)«Перейти в локацию»/$, но столь же прямолинейная: $(l:tools/drone)Дрон/$ телепортируется в ближайшую достижимую локацию в пределах указанной $(l:programming/area)Области/$.$(p)$(item)Дрон/$ расходует на телепортацию 10 000 мЛ воздуха — это большая часть вместимости непрокачанного $(item)Дрона/$, поэтому рекомендуются $(l:base_concepts/upgrades#volume)Улучшения объёма/$."
+  },
+  {
+   "type": "image",
+   "images": [
+    "pneumaticcraft:textures/progwidgets/teleport_piece.png"
+   ],
+   "text": "$(italic)Вот я здесь. Вот я там./$"
+  }
+ ]
+}

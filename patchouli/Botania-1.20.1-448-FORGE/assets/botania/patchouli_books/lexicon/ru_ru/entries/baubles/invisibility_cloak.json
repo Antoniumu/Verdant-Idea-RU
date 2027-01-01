@@ -1,0 +1,17 @@
+{
+  "name": "Плащ-невидимка",
+  "category": "botania:baubles",
+  "icon": "botania:invisibility_cloak",
+  "advancement": "botania:main/mana_pool_pickup_lexicon",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Объяснять $(item)Плащ-невидимку$(0) не нужно.$(p)Он носится в слоте $(thing)тела$(0). Он берёт $(thing)ману$(0) из вашего инвентаря. Он делает невидимыми вас и ваши $(thing)безделушки$(0).$(p)Магия."
+    },
+    {
+      "type": "crafting",
+      "text": "Стив, ты волшебник!",
+      "recipe": "botania:invisibility_cloak"
+    }
+  ]
+}

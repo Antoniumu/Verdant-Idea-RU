@@ -1,0 +1,17 @@
+{
+  "name": "Броня из эссенции",
+  "category": "mysticalagriculture:tinkering",
+  "icon": "mysticalagriculture:inferium_chestplate",
+  "sortnum": 251,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Улучшение вашей алмазной* брони эссенцией повышает её прочность и защиту. Это также позволяет устанавливать на неё $(l:tinkering/augments)расширения$(). $(br2)Броню из эссенции можно чинить на наковальне соответствующим слитком эссенции. Каждая часть брони имеет 1 слот для расширения."
+    },
+    {
+      "type": "crafting",
+      "title": "Создание",
+      "recipe": "mysticalagriculture:gear/inferium_chestplate"
+    }
+  ]
+}

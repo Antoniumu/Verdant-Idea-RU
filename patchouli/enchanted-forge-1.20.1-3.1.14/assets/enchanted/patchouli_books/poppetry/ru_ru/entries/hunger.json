@@ -1,0 +1,17 @@
+{
+  "name": "Голод",
+  "icon": "enchanted:hunger_poppet",
+  "category": "enchanted:infusing_poppets",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Поппеты голода защищают владельца от смерти от голода.$(br2)$(bold)Прочный$() Одно дополнительное использование.$(br)$(bold)Насыщенный$() Даёт 5 секунд насыщения."
+    },
+    {
+      "type": "enchanted:spinning_wheel_recipe",
+      "recipe": "enchanted:spinning/hunger_poppet"
+    }
+  ],
+  "read_by_default": true,
+  "priority": false
+}

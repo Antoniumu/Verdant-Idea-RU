@@ -1,0 +1,27 @@
+{
+  "category": "ars_nouveau:equipment",
+  "icon": "ars_nouveau:spell_bow",
+  "name": "Зачарованный лук",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Лук, на который можно нанести заклинание с помощью Таблицы писцов. Если у игрока достаточно маны, стрелы станут стрелами заклинаний и будут применять заклинание к своей цели. Если в инвентаре нет стрел, будет использована стрела заклинания, наносящая 0 повреждений. Если маны недостаточно, будут выпущены обычные стрелы. Луки чародея могут использовать специальные стрелы усиления для усиления начертанного заклинания."
+    },
+    {
+      "type": "ars_nouveau:apparatus_recipe",
+      "recipe": "ars_nouveau:spell_bow"
+    },
+    {
+      "type": "ars_nouveau:imbuement_recipe",
+      "recipe": "ars_nouveau:imbuement_amplify_arrow"
+    },
+    {
+      "type": "ars_nouveau:imbuement_recipe",
+      "recipe": "ars_nouveau:imbuement_pierce_arrow"
+    },
+    {
+      "type": "ars_nouveau:imbuement_recipe",
+      "recipe": "ars_nouveau:imbuement_split_arrow"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Сопротивление замедлению (Расширение)",
+  "category": "mysticalagriculture:augments",
+  "icon": "mysticalagriculture:slowness_resistance_augment",
+  "sortnum": 320,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Сопротивление замедлению — это расширение для поножей, не позволяющее владельцу получить эффект Замедления, пока надета броня."
+    }
+  ]
+}

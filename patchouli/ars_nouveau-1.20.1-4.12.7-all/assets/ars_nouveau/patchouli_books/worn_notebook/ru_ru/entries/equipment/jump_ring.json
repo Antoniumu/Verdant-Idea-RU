@@ -1,0 +1,15 @@
+{
+  "category": "ars_nouveau:equipment",
+  "icon": "ars_nouveau:jump_ring",
+  "name": "Кольцо Прыжка",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Позволяет пользователю продолжать прыгать в воздухе. Каждый прыжок расходует ману."
+    },
+    {
+      "type": "ars_nouveau:apparatus_recipe",
+      "recipe": "ars_nouveau:jump_ring"
+    }
+  ]
+}

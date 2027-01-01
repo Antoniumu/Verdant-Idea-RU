@@ -1,0 +1,12 @@
+{
+  "name": "Полёт (Расширение)",
+  "category": "mysticalagriculture:augments",
+  "icon": "mysticalagriculture:flight_augment",
+  "sortnum": 316,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Полёт — это расширение для нагрудника, дающее владельцу полёт в режиме творчества, пока надета броня."
+    }
+  ]
+}

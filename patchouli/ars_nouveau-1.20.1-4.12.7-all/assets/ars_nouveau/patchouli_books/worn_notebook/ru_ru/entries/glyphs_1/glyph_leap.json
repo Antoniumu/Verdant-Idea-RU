@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_1",
+  "icon": "ars_nouveau:glyph_leap",
+  "name": "Скачок",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Запускает цель в том направлении, в котором она смотрит. Усиление увеличит расстояние перемещения."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_leap"
+    }
+  ],
+  "sortnum": 2
+}

@@ -1,0 +1,19 @@
+{
+ "name": "Виджет фильтра жидкости",
+ "icon": "pneumaticcraft:textures/progwidgets/liquid_filter_piece.png",
+ "category": "pneumaticcraft:widget_interact",
+ "advancement": "pneumaticcraft:programmer",
+ "pages": [
+  {
+   "type": "text",
+   "text": "$(thing)Фильтр жидкости/$ — это виджет, используемый исключительно как $(thing)параметр/$ для других виджетов. С его помощью можно указать определённую жидкость, $(thing)щёлкнув правой кнопкой мыши/$ по виджету и выбрав жидкость в открывшемся интерфейсе поиска."
+  },
+  {
+   "type": "image",
+   "images": [
+    "pneumaticcraft:textures/progwidgets/liquid_filter_piece.png"
+   ],
+   "text": "$(italic)Виджет фильтра жидкости/$"
+  }
+ ]
+}

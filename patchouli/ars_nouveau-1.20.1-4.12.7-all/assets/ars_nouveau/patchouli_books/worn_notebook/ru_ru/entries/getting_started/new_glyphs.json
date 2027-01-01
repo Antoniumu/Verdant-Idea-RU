@@ -1,0 +1,19 @@
+{
+  "category": "ars_nouveau:getting_started",
+  "icon": "ars_nouveau:blank_glyph",
+  "name": "Новые Глифы",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Доступ к новым заклинаниям потребует небольшого количества настроек, ресурсов и постройки базы. Новые заклинания можно изучать, получая глифы. Глифы создаются с помощью Писарского Стола, опыта и предметов. Как только вы получите глиф, просто используйте его, чтобы запомнить. Более подробную информацию смотрите в разделе о Писарских Столах."
+    },
+    {
+      "type": "patchouli:relations",
+      "entries": [
+        "ars_nouveau:machines/scribes_block",
+        "ars_nouveau:getting_started/source"
+      ]
+    }
+  ],
+  "sortnum": 4
+}

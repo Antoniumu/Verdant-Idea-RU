@@ -1,0 +1,20 @@
+{
+  "category": "ars_nouveau:equipment",
+  "icon": "ars_nouveau:archmage_spell_book",
+  "name": "Книги заклинаний",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Для доступа к заклинаниям более высокого уровня потребуется лучшая книга заклинаний. Если в книге заклинаний посвященного доступны только заклинания первого уровня, то книги заклинаний подмастерья и Архимага открывают второй и третий уровни. При улучшении книги заклинаний все изученные вами заклинания будут перенесены в новую книгу. Книги можно окрашивать, обрабатывая их кусочком красителя."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:novice_spell_book",
+      "recipe2": "ars_nouveau:apprentice_spell_book_upgrade"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:archmage_spell_book_upgrade"
+    }
+  ]
+}

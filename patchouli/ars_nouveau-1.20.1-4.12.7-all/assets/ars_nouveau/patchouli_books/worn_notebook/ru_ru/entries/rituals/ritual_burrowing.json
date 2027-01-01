@@ -1,0 +1,15 @@
+{
+  "category": "ars_nouveau:rituals",
+  "icon": "ars_nouveau:ritual_burrowing",
+  "name": "Роющий",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Выкапывает четыре соседних отверстия до бедрока, дропая все блоки."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:ritual_burrowing"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Mystical Agriculture",
+  "landing_text": "Mystical Agriculture — это мод, основанный на концепции выращивания ваших ресурсов. Эта книга станет вашим руководством по использованию всех возможностей Mystical Agriculture. $(br2)$(l:https://blakesmods.com/wiki/mysticalagriculture)Нажмите здесь, чтобы открыть более подробные руководства.$()",
+  "show_progress": false,
+  "creative_tab": "mysticalagriculture:creative_tab",
+  "i18n": true,
+  "model": "mysticalagriculture:guide_book",
+  "book_texture": "patchouli:textures/gui/book_gray.png",
+  "use_resource_pack": true,
+  "version": 1
+}

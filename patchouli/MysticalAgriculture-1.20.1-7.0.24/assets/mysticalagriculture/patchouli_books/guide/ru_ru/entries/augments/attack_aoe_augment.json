@@ -1,0 +1,12 @@
+{
+  "name": "Область атаки (Расширение)",
+  "category": "mysticalagriculture:augments",
+  "icon": "mysticalagriculture:attack_aoe_iii_augment",
+  "sortnum": 312,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Область атаки — это расширение для меча, увеличивающее радиус атаки меча максимум на 6 блоков."
+    }
+  ]
+}

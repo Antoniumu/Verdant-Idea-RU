@@ -1,0 +1,20 @@
+{
+  "name": "Глинарцисс",
+  "category": "botania:functional_flowers",
+  "icon": "botania:clayconia",
+  "advancement": "botania:main/runic_altar_pickup",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Глинарцисс$(0), по сути, очень простой цветок. Всё что он делает - это превращает $(item)Песок$(0) в $(item)Глину$(0). Этот процесс использует приличное количество $(thing)Маны$(0), но не слишком сумасшедшее."
+    },
+    {
+      "type": "botania:petal_apothecary",
+      "text": "$(o)Какая убийственная шутка$().",
+      "recipe": "botania:petal_apothecary/clayconia"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "botania:floating_clayconia": 1
+  }
+}

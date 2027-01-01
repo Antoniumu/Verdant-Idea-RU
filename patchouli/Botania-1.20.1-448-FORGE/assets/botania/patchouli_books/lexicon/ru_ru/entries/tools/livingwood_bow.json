@@ -1,0 +1,17 @@
+{
+  "name": "Лук из жизнедерева",
+  "category": "botania:tools",
+  "icon": "botania:livingwood_bow",
+  "advancement": "botania:main/mana_pool_pickup_lexicon",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Лук из жизнедерева$(0) — это (как следует из названия) лук, сделанный из $(l:basics/pure_daisy)$(item)Жизнедерева$(0)$(/l), натянутый $(l:mana/pool)$(item)Мананитью$(0)$(/l). Благодаря более прочной конструкции он прослужит дольше обычного $(item)Лука$(0). Он также будет чинить себя с помощью $(thing)маны$(0), так же как это делают $(l:tools/mana_gear)$(item)Инструменты из манастали$(0)$(/l)."
+    },
+    {
+      "type": "crafting",
+      "text": "Он застрелит самолеты?!",
+      "recipe": "botania:livingwood_bow"
+    }
+  ]
+}

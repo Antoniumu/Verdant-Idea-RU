@@ -1,0 +1,15 @@
+{
+  "category": "ars_nouveau:familiars",
+  "icon": "ars_nouveau:familiar_amethyst_golem",
+  "name": "Аметистовый голем-фамильяр",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Уменьшает отбрасывание наполовину и отбрасывает всех атакующих. Если дать голему осколок аметиста, он получит защиту на 3 минуты."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "ars_nouveau:familiar_amethyst_golem"
+    }
+  ]
+}

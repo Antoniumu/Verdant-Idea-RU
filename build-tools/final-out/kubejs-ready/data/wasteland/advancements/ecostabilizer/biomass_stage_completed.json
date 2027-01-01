@@ -1,0 +1,24 @@
+{
+  "parent": "wasteland:ecostabilizer/improved_ecostabilizer_formed",
+  "criteria": {
+    "impossible": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": "Этап биомассы завершён",
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "minecraft:dirt"
+    },
+    "show_toast": false,
+    "title": "Этап биомассы завершён"
+  },
+  "requirements": [
+    [
+      "impossible"
+    ]
+  ]
+}

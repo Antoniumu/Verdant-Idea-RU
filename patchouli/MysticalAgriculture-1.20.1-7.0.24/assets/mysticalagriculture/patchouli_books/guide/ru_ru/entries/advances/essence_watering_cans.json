@@ -1,0 +1,17 @@
+{
+  "name": "Лейки из эссенции",
+  "category": "mysticalagriculture:advances",
+  "icon": "mysticalagriculture:inferium_watering_can",
+  "sortnum": 52,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Улучшение обычной $(l:basics/watering_can)Лейки$() эссенциями и $(l:advances/mystical_fertilizer)Мистическим удобрением$() значительно улучшает опыт ведения сельского хозяйства. $(br2)Улучшенные лейки имеют больший радиус действия и быстрее ускоряют рост. Также вы можете переключать автоматический полив сочетанием Shift + ПКМ лейкой, не нацеливаясь на блок."
+    },
+    {
+      "type": "crafting",
+      "title": "Создание",
+      "recipe": "mysticalagriculture:gear/inferium_watering_can"
+    }
+  ]
+}

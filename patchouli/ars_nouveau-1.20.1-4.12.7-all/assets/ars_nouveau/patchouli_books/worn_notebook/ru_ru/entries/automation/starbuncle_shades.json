@@ -1,0 +1,15 @@
+{
+  "category": "ars_nouveau:automation",
+  "icon": "ars_nouveau:starbuncle_shades",
+  "name": "Оттенки Звездоуха",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Использование их на Звездоухах отключит их способность подбирать предметы с земли или собирать ягоды. Помахав по Звездоуху, вы сбросите очки."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:starbuncle_shades"
+    }
+  ]
+}

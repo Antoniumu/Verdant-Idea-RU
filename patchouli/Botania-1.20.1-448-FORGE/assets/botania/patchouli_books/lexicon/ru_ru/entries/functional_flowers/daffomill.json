@@ -1,0 +1,20 @@
+{
+  "name": "Тупомельник",
+  "category": "botania:functional_flowers",
+  "icon": "botania:daffomill",
+  "advancement": "botania:main/runic_altar_pickup",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Тупомельник$(0) — это своего рода вентилятор: он использует $(thing)ману$(0), чтобы двигать вперёд любые предметы перед собой.$(p)Щёлкните по нему ПКМ в присяде, держа $(l:basics/wand)$(item)Посох Леса$(0)$(/l), чтобы изменить его ориентацию; текущее направление можно определить по едва заметным частицам ветра, которые он выпускает."
+    },
+    {
+      "type": "botania:petal_apothecary",
+      "text": "$(o)Ветряные турбины? Я большой фанат$().",
+      "recipe": "botania:petal_apothecary/daffomill"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "botania:floating_daffomill": 1
+  }
+}

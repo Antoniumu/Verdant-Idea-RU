@@ -1,0 +1,16 @@
+{
+  "name": "Ферма животных",
+  "category": "botania:challenges",
+  "icon": "minecraft:leather",
+  "read_by_default": true,
+  "advancement": "botania:main/mana_pool_pickup_lexicon",
+  "entry_color": "ffaa00",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "quest",
+      "title": "Ферма животных",
+      "text": "Создайте автоматизированную животноводческую ферму со всеми видами сельскохозяйственных животных. Бонусные баллы, если животных не требуется кормить вручную."
+    }
+  ]
+}

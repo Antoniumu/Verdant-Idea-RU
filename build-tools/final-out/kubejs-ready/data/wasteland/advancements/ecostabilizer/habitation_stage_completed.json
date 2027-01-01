@@ -1,0 +1,24 @@
+{
+  "parent": "wasteland:ecostabilizer/biomass_stage_completed",
+  "criteria": {
+    "impossible": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": "Этап обитания завершён",
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "minecraft:grass_block"
+    },
+    "show_toast": false,
+    "title": "Этап обитания завершён"
+  },
+  "requirements": [
+    [
+      "impossible"
+    ]
+  ]
+}

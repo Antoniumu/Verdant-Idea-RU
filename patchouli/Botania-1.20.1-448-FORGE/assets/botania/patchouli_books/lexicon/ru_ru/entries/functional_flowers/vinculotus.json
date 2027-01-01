@@ -1,0 +1,20 @@
+{
+  "name": "Винолотос",
+  "category": "botania:functional_flowers",
+  "icon": "botania:vinculotus",
+  "advancement": "botania:main/runic_altar_pickup",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Винолотос$(0) обладает силой создавать хаос в телепортационных способностях $(thing)Эндерменов$(0) на достаточно большом отдалении от цветка. Используя $(thing)ману$(0), всякий раз когда $(thing)Эндермен$(0) попытается куда-либо телепортироваться, вместо этого, его телепортирует в местоположение $(item)Винолотоса$(0)."
+    },
+    {
+      "type": "botania:petal_apothecary",
+      "text": "$(o)Коснись пальцами этого чёрного лотоса$().",
+      "recipe": "botania:petal_apothecary/vinculotus"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "botania:floating_vinculotus": 1
+  }
+}

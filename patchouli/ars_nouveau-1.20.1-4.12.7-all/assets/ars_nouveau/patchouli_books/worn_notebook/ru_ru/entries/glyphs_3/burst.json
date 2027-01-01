@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_3",
+  "icon": "ars_nouveau:burst",
+  "name": "Лопаться",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Разыгрывает заклинание в сферической области вокруг цели. Добавьте Чувствительность, чтобы нацеливать блоки вместо объектов, и Демпфирование, чтобы создать пустую сферу. Дополните AOE, чтобы увеличить радиус. "
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:burst"
+    }
+  ],
+  "sortnum": 2
+}

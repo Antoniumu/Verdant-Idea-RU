@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:armor",
+  "icon": "ars_nouveau:thread_immolation",
+  "name": "Самосожжение",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Если пользователь горит или стоит в огне, огонь будет потушен, когда пользователь применит заклинание, и он получит эффект зелья Самосожжения. Огненные заклинания будут наносить дополнительный урон и длиться дольше за каждый уровень Самосожжения."
+    },
+    {
+      "type": "ars_nouveau:apparatus_recipe",
+      "recipe": "ars_nouveau:thread_immolation"
+    }
+  ],
+  "sortnum": 99
+}

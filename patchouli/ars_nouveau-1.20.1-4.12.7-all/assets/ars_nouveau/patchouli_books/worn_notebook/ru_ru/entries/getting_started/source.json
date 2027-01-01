@@ -1,0 +1,19 @@
+{
+  "category": "ars_nouveau:getting_started",
+  "icon": "ars_nouveau:source_jar",
+  "name": "Источник",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Источник - это специальный ресурс, который необходимо собирать различными устройствами по всему миру. Источник используется для питания таких устройств, как Камера Впитывания и Чародейский Аппарат. Чтобы начать сбор Источника, вам понадобится Кувшин Источника и Сочетание."
+    },
+    {
+      "type": "patchouli:relations",
+      "entries": [
+        "ars_nouveau:source/source_jar",
+        "ars_nouveau:source/agronomic_sourcelink"
+      ]
+    }
+  ],
+  "sortnum": 5
+}

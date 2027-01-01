@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_1",
+  "icon": "ars_nouveau:glyph_gust",
+  "name": "Отбрасывание",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Отбрасывает цель или блок на небольшом расстоянии от заклинателя. Чувствительность не позволит этому заклинанию отбрасывать блоки."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_gust"
+    }
+  ],
+  "sortnum": 2
+}

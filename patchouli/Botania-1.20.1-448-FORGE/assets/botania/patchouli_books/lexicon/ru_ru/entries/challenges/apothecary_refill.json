@@ -1,0 +1,16 @@
+{
+  "name": "Лепестковый аптекарь",
+  "category": "botania:challenges",
+  "icon": "botania:apothecary_default",
+  "read_by_default": true,
+  "advancement": "botania:main/mana_pool_pickup_lexicon",
+  "entry_color": "ffaa00",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "quest",
+      "title": "Лепестковый аптекарь",
+      "text": "Создайте систему, которая автоматически наполняет $(l:basics/apothecary)Лепестковый Аптекарь$(/l) водой, если он пуст. Бонусные очки, если система также может автоматически создавать цветы с учетом компонентов."
+    }
+  ]
+}

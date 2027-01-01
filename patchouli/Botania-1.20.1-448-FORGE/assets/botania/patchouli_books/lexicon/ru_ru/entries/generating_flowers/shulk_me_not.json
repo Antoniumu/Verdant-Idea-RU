@@ -1,0 +1,25 @@
+{
+  "name": "Дешалкерия",
+  "category": "botania:generating_flowers",
+  "icon": "botania:shulk_me_not",
+  "entry_color": "aa00",
+  "advancement": "botania:main/elf_lexicon_pickup",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Дешалкерия$(0) — это генерирующий цветок, который создаёт $(thing)Ману$(0) из силы $(thing)Левитации$(0) Шалкера.$(p)Если находящийся рядом монстр становится целью и получает попадание от снаряда Шалкера, а внутренний буфер $(item)Дешалкерии$(0) пуст, то и монстр, и Шалкер будут уничтожены, что приведёт к генерации колоссального количества $(thing)Маны$(0)."
+    },
+    {
+      "type": "text",
+      "text": "Следует учесть несколько дополнительных моментов:$(p)Опыт и дроп обоих существ будут утеряны, и оба существа должны находиться в радиусе действия цветка."
+    },
+    {
+      "type": "botania:petal_apothecary",
+      "text": "$(o)Срывать лепестки не рекомендуется$().",
+      "recipe": "botania:petal_apothecary/shulk_me_not"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "botania:floating_shulk_me_not": 1
+  }
+}

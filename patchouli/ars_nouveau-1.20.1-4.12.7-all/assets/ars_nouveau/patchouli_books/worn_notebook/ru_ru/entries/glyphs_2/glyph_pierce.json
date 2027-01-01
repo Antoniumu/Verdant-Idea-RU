@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_2",
+  "icon": "ars_nouveau:glyph_pierce",
+  "name": "Пронзание",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "При применении заклинания снаряд, снаряды могут продолжить свой путь еще раз после попадания в моба или блок. Вызывает определенные эффекты, направленные на блок за ними, например, Разрушение. В сочетании с Урон по Площади обеспечивает глубину."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_pierce"
+    }
+  ],
+  "sortnum": 3
+}

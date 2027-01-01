@@ -1,0 +1,19 @@
+{
+ "name": "Виджет «Очистить предмет»",
+ "icon": "pneumaticcraft:textures/progwidgets/void_item_piece.png",
+ "category": "pneumaticcraft:widget_interact",
+ "advancement": "pneumaticcraft:programmer",
+ "pages": [
+  {
+   "type": "text",
+   "text": "Это немедленно и навсегда уничтожит предметы в инвентаре дрона — осторожно! Настоятельно рекомендуется использовать этот виджет вместе с $(l:programming/item_filter)Предметным фильтром/$. С фильтром будут уничтожаться только предметы, разрешённые фильтром.$(p)Виджет завершает выполнение, когда в инвентаре $(item)Дрона/$ не остаётся ни одного подходящего предмета."
+  },
+  {
+   "type": "image",
+   "images": [
+    "pneumaticcraft:textures/progwidgets/void_item_piece.png"
+   ],
+   "text": "$(italic)Всё равно не хотел/$"
+  }
+ ]
+}

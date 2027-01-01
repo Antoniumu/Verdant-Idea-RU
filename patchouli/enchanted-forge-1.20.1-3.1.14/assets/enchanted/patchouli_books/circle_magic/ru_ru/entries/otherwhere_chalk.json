@@ -1,0 +1,16 @@
+{
+  "name": "Мел иного мира",
+  "icon": "enchanted:otherwhere_chalk",
+  "category": "enchanted:performing_rites",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Мел иного мира — насыщенно-фиолетовый мел, обычно используемый в обрядах, связанных с телепортацией/перемещением, переселением или Краем."
+    },
+    {
+      "type": "enchanted:cauldron_recipe",
+      "recipe": "enchanted:witch_cauldron/otherwhere_chalk"
+    }
+  ],
+  "read_by_default": true
+}

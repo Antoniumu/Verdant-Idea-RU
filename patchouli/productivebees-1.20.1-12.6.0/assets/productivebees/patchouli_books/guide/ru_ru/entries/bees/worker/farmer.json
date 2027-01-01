@@ -1,0 +1,18 @@
+{
+    "name": "Пчела-фермер",
+    "icon": "minecraft:wheat",
+    "read_by_default": true,
+    "sortnum": 1,
+    "category": "productivebees:bees_worker",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "title": "Пчела-фермер",
+            "text": "Собирает ближайшие «Посевы» и оставляет «Продукты» на земле. Она действует в радиусе 4 блоков от своего домашнего улья, который можно увеличить улучшениями диапазона. Если установлен мод, добавляющий сбор урожая по правому клику, пчела будет делать именно так."
+        },
+        {
+            "type": "patchouli:entity",
+            "entity": "productivebees:farmer_bee"
+        }
+    ]
+}

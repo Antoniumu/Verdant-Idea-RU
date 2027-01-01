@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_1",
+  "icon": "ars_nouveau:glyph_snare",
+  "name": "Ловушка",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Останавливает перемещение и прыжки сущностей. Продление времени увеличит продолжительность этого эффекта."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_snare"
+    }
+  ],
+  "sortnum": 2
+}

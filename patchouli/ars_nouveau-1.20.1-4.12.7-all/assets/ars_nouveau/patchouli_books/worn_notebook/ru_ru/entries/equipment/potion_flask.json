@@ -1,0 +1,31 @@
+{
+  "category": "ars_nouveau:equipment",
+  "icon": "ars_nouveau:potion_flask",
+  "name": "Фляжка для зелий",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Фляжка, в которой хранится 8 зарядов зелья. Чтобы наполнить фляжку, используйте её на кувшине с зельем или сделайте на верстаке с другим зельем. Вы можете опустошить фляжку, используя её на кувшине с зельем с зажатым shift."
+    },
+    {
+      "type": "ars_nouveau:apparatus_recipe",
+      "recipe": "ars_nouveau:potion_flask"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Зачарованная фляжка, которая продлевает время действия эффектов на 50%%"
+    },
+    {
+      "type": "ars_nouveau:apparatus_recipe",
+      "recipe": "ars_nouveau:potion_flask_extend_time"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Зачарованная фляжка, которая увеличивает силу эффектов на 1, но сокращает время их действия вдвое."
+    },
+    {
+      "type": "ars_nouveau:apparatus_recipe",
+      "recipe": "ars_nouveau:potion_flask_amplify"
+    }
+  ]
+}

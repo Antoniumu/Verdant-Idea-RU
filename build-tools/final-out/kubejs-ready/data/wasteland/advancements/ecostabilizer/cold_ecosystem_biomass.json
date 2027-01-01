@@ -1,0 +1,24 @@
+{
+  "parent": "wasteland:ecostabilizer/biomass_stage_completed",
+  "criteria": {
+    "impossible": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": "Холодная экосистема: биомасса",
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "minecraft:dark_oak_sapling"
+    },
+    "show_toast": false,
+    "title": "Холодная экосистема: биомасса"
+  },
+  "requirements": [
+    [
+      "impossible"
+    ]
+  ]
+}

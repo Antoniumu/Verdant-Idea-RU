@@ -1,0 +1,20 @@
+{
+  "name": "Лейбелия",
+  "category": "botania:functional_flowers",
+  "icon": "botania:labellia",
+  "advancement": "botania:main/elf_lexicon_pickup",
+  "pages": [
+    {
+      "type": "text",
+      "text": "За умеренную сумму $(thing)Маны$(0) $(item)Лейбелия$(0) подбирает упавшие на неё $(thing)Бирки$(0) и использует их, чтобы давать имена предметам и мобам в области 5x5 блоков."
+    },
+    {
+      "type": "botania:petal_apothecary",
+      "text": "$(o)Что такое имя?$().",
+      "recipe": "botania:petal_apothecary/labellia"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "botania:floating_labellia": 1
+  }
+}

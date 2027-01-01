@@ -1,0 +1,11 @@
+{
+  "name": "Числовая Мана",
+  "category": "botania:misc",
+  "icon": "botania:monocle",
+  "pages": [
+    {
+      "type": "text",
+      "text": "нет"
+    }
+  ]
+}

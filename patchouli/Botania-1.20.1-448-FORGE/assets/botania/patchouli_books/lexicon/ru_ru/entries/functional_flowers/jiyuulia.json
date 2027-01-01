@@ -1,0 +1,20 @@
+{
+  "name": "Джиулия",
+  "category": "botania:functional_flowers",
+  "icon": "botania:jiyuulia",
+  "advancement": "botania:main/runic_altar_pickup",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Джиулия$(0) это цветок который, поглощая небольшое количество $(thing)Маны$(0), будет держать любых близлежащих животных или монстров в страхе, защищая площадь вокруг цветка от её захвата мобами."
+    },
+    {
+      "type": "botania:petal_apothecary",
+      "text": "$(o)Ты свободен идти куда угодно, только не сюда$().",
+      "recipe": "botania:petal_apothecary/jiyuulia"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "botania:floating_jiyuulia": 1
+  }
+}

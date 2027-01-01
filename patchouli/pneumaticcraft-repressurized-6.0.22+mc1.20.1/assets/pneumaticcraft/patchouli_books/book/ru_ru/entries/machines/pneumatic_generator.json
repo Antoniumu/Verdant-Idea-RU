@@ -1,0 +1,27 @@
+{
+  "name": "Пневмогенератор",
+  "icon": "pneumaticcraft:pneumatic_generator",
+  "category": "pneumaticcraft:machines",
+  "flag": "pneumaticcraft:pneumaticGeneratorEnabled",
+  "advancement": "pneumaticcraft:advanced_pressure_tube",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Пневмогенератор может вырабатывать $(thing)EU из IndustrialCraft 2/$ из $(l:base_concepts/pressure)сжатого воздуха/$. Это машина второго уровня, о чём свидетельствует её минимальное рабочее давление 15 бар. По умолчанию её эффективность составляет 40%, но это можно $(ttcolor)$(t:См. 'I:pneumaticGeneratorEfficiency')изменить в настройках/$.$(p)Без $(l:base_concepts/upgrades#speed)улучшений скорости/$ она вырабатывает 32 EU/tick; с одним установленным улучшением: 128 EU/tick, а с двумя: 512 EU/tick."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:pneumatic_generator",
+      "text": "Расход воздуха (mL/tick):$(p)$(formula)  output rate / E * 400/$$(p)где $(formula)E/$ — это эффективность в процентах. Например, при эффективности по умолчанию 40% и скорости выработки 32EU/tick расход воздуха = $(formula)32 / 40 * 400 = 320mL/tick/$."
+    },
+    {
+      "type": "text",
+      "text": "Важным фактором, влияющим на эффективность, является $(l:base_concepts/heat)температура/$ генератора. Генератор необходимо $(thing)охлаждать/$, иначе с ростом температуры его эффективность будет падать — вплоть до полной остановки генерации воздуха."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание пневмогенератора",
+      "recipe": "pneumaticcraft:pneumatic_generator"
+    }
+  ]
+}

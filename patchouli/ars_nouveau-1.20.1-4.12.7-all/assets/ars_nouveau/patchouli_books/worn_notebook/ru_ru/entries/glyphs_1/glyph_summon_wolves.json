@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_1",
+  "icon": "ars_nouveau:glyph_summon_wolves",
+  "name": "Призвать Волков",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вызывает двух волков, которые будут сражаться с вами. Продление времени увеличит время действия призыва. Применяет Немочь Вызова на заклинателя, препятствуя другим магиям вызова."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_summon_wolves"
+    }
+  ],
+  "sortnum": 2
+}

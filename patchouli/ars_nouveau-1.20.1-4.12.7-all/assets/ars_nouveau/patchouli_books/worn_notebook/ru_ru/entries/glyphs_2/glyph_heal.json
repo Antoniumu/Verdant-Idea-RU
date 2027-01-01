@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_2",
+  "icon": "ars_nouveau:glyph_heal",
+  "name": "Исцеление",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Восстанавливает немного здоровья и поглощает голод заклинателя. При использовании на нежити заклинание наносит равное количество магического урона."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_heal"
+    }
+  ],
+  "sortnum": 2
+}

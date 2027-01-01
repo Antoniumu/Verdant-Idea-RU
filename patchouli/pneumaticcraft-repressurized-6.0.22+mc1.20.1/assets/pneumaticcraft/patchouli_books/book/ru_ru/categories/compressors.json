@@ -1,0 +1,6 @@
+{
+  "name": "Компрессоры",
+  "description": "Компрессоры — это машины, которые сжимают воздух для получения $(l:base_concepts/pressure)давления/$. Это генераторы энергии для $(pncr).",
+  "icon": "pneumaticcraft:air_compressor",
+  "sortnum": 1
+}

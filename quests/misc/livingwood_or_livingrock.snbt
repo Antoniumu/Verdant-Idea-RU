@@ -1,0 +1,10 @@
+{
+	id: "3E148E352FF14293"
+	loot_size: 1
+	order_index: 2
+	rewards: [
+		{ count: 16, item: "botania:livingrock" }
+		{ count: 16, item: "botania:livingwood_log" }
+	]
+	title: "Жизнедерево или жизнекамень"
+}

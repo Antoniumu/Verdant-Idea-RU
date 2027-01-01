@@ -1,0 +1,17 @@
+{
+  "name": "Ведьмовство: Извлечение",
+  "icon": "patchouli:textures/item/book_purple.png",
+  "category": "enchanted:additional_resources",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Чтобы быть эффективным в искусстве ведьмовства, нужно уметь извлекать магические вещества или свойства из других материалов."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "enchanted:book_extraction"
+    }
+  ],
+  "read_by_default": false,
+  "sortnum": 1
+}

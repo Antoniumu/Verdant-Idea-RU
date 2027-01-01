@@ -1,0 +1,12 @@
+{
+  "name": "Увеличение прыжка (Расширение)",
+  "category": "mysticalagriculture:augments",
+  "icon": "mysticalagriculture:jump_boost_iii_augment",
+  "sortnum": 305,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Увеличение прыжка — это расширение для ботинок, увеличивающее высоту прыжка владельца, пока надета броня."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Зовущий гром",
+  "category": "botania:ender",
+  "icon": "botania:thunder_sword",
+  "entry_color": "aa00",
+  "advancement": "botania:main/elf_lexicon_pickup",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Зовущий гром$(0)- это двусторонний меч, способный вызывать молнии. Созданный из таких материалов, как $(l:tools/terra_sword)$(item)Терралезвие$(0)$(/l) и $(l:ender/ender_air)$(item)Воздух Эндера$(0)$(/l), он жертвует силой дальнобойных атак ради возможности поражать несколько целей за один удар.$(p)Атака $(item)Зовущего гром$(0) в толпе создаст цепь молний, поражающих ближайших враждебных существ."
+    },
+    {
+      "type": "crafting",
+      "text": "Священное Лезвие Торгового Чата",
+      "recipe": "botania:thunder_sword"
+    }
+  ]
+}

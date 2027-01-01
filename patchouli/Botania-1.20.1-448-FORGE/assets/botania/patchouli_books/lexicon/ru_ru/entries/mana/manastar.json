@@ -1,0 +1,21 @@
+{
+  "name": "Звезда маны",
+  "category": "botania:mana",
+  "icon": "botania:manastar",
+  "priority": true,
+  "advancement": "botania:main/mana_pool_pickup_lexicon",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Неточные измерения $(l:basics/wand)$(item)Посоха Леса$(0)$(/l) иногда не годятся, чтобы понять, получаете ли вы прибыль или убыток в своих $(l:mana/pool)$(item)Бассейнах маны$(0)$(/l).$(p)Если создать $(item)Звезду маны$(0) и поставить её рядом с бассейном, цветок засветится красным при убытке или синим при прибыли. Измерение обновляется каждые несколько секунд."
+    },
+    {
+      "type": "botania:petal_apothecary",
+      "text": "Это падающая звезда, мчащаяся сквозь небеса",
+      "recipe": "botania:petal_apothecary/manastar"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "botania:floating_manastar": 1
+  }
+}

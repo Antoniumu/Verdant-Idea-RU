@@ -1,0 +1,45 @@
+{
+  "name": "Улучшения для искр",
+  "category": "botania:mana",
+  "icon": "botania:spark_upgrade_dispersive",
+  "entry_color": "aa00",
+  "advancement": "botania:main/elf_lexicon_pickup",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(l:mana/sparks)$(item)Искры$(0)$(/l), кажется, более универсальны, чем считалось ранее: на них можно применять множество $(item)Дополнений$(0), улучшающих их способности. Дополнения можно применять только к $(l:mana/sparks)$(item)Искрам$(0)$(/l), лежащим на $(l:mana/pool)$(item)Бассейнах маны$(0)$(/l), и у $(l:mana/sparks)$(item)Искры$(0)$(/l) в любой момент может быть только одно $(item)Дополнение$(0)."
+    },
+    {
+      "type": "botania:crafting_multi",
+      "heading": "",
+      "text": "$(item)Дополнитель искр: Рассеивающий$(0) позволяет $(l:mana/sparks)$(item)Искре$(0)$(/l) выкачивать $(thing)ману$(0) из своего бассейна, чтобы заряжать находящиеся рядом у игроков предметы с $(thing)маной$(0).",
+      "recipes": [
+        "botania:spark_upgrade_dispersive"
+      ]
+    },
+    {
+      "type": "botania:crafting_multi",
+      "heading": "",
+      "text": "$(item)Дополнитель искр: Доминантный$(0) заставляет $(l:mana/sparks)$(item)Искру$(0)$(/l) тянуть $(thing)ману$(0) из бассейнов находящихся рядом необогащённых $(item)Искр$(0) в свой собственный, пока последний не заполнится.",
+      "recipes": [
+        "botania:spark_upgrade_dominant"
+      ]
+    },
+    {
+      "type": "botania:crafting_multi",
+      "heading": "",
+      "text": "$(item)Дополнитель искр: Рецессивный$(0) заставляет $(l:mana/sparks)$(item)Искру$(0)$(/l) распределять всю $(thing)ману$(0) из своего бассейна по любым находящимся рядом бассейнам необогащённых или Рассеивающих $(item)Искр$(0), пока его собственный полностью не опустеет.",
+      "recipes": [
+        "botania:spark_upgrade_recessive"
+      ]
+    },
+    {
+      "type": "botania:crafting_multi",
+      "heading": "",
+      "text": "Наконец, $(item)Дополнитель искр: Изолирующий$(0) не даёт $(l:mana/sparks)$(item)Искре$(0)$(/l) взаимодействовать с Доминантными или Рецессивными $(l:mana/sparks)$(item)Искрами$(0)$(/l), но всё равно позволяет ей взаимодействовать с блоками, которые могут получать свою $(thing)ману$(0) из сети $(l:mana/sparks)$(item)Искр$(0)$(/l).",
+      "recipes": [
+        "botania:spark_upgrade_isolated"
+      ]
+    }
+  ]
+}

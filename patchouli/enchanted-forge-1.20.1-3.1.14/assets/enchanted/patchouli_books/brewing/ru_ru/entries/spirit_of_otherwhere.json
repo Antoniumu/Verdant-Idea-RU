@@ -1,0 +1,16 @@
+{
+  "name": "Дух иного мира",
+  "icon": "enchanted:spirit_of_otherwhere",
+  "category": "enchanted:kettle",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Дух иного мира — ещё одно производное супа из редстоуна, напитаное свойствами Края и его обитателей. $(br2)Этот настой чрезвычайно токсичен, употреблять его нельзя."
+    },
+    {
+      "type": "enchanted:kettle_recipe",
+      "recipe": "enchanted:kettle/spirit_of_otherwhere"
+    }
+  ],
+  "read_by_default": true
+}

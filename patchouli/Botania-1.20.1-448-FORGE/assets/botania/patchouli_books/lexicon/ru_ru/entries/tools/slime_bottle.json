@@ -1,0 +1,18 @@
+{
+  "name": "Слизь в бутылке",
+  "category": "botania:tools",
+  "icon": "botania:slime_bottle",
+  "entry_color": "aa00",
+  "advancement": "botania:main/elf_lexicon_pickup",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Если поместить $(item)Сгусток слизи$(0) в контейнер из $(l:alfhomancy/elf_resources)$(item)Элементиума$(0)$(/l), это, похоже, оказывает интересное влияние на указанный сгусток: в области, где под землёй естественно спавнятся $(thing)Слизни$(0), неживой комок слизи оживает и подпрыгивает внутри контейнера.$(p)Для сбора $(item)Сгустков слизи$(0) или устройства $(l:generating_flowers/narslimmus)$(item)Слизевика$(0)$(/l) это оказывается бесценным инструментом."
+    },
+    {
+      "type": "crafting",
+      "text": "ПРЫГАЮЩАЯКУКЛА",
+      "recipe": "botania:slime_bottle"
+    }
+  ]
+}

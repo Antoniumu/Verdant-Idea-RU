@@ -1,0 +1,17 @@
+{
+  "name": "Пирокластический кулон",
+  "category": "botania:baubles",
+  "icon": "botania:lava_pendant",
+  "advancement": "botania:main/mana_pool_pickup_lexicon",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Пирокластический кулон$(0) - это $(thing)безделушка$(0), которая при ношении поглощает немного тепла. Если владелец подожжен и не стоит прямо на $(item)Огне$(0), в $(item)Лаве$(0) или чем-то другом, что может гореть, он будет потушен."
+    },
+    {
+      "type": "crafting",
+      "text": "Ханако мог бы использовать один из них",
+      "recipe": "botania:lava_pendant"
+    }
+  ]
+}

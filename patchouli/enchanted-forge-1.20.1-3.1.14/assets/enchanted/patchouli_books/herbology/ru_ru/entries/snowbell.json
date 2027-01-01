@@ -1,0 +1,29 @@
+{
+  "name": "Снежницы",
+  "icon": "minecraft:textures/item/snowball.png",
+  "category": "enchanted:common_plants",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Снежница, или стиракс, — род крупных кустарников из семейства стираксовых. Несмотря на название, они родом из тёплого климата Азии.$(br2)Их смола используется для очищения, развеивания гнева или снятия напряжения.$(br2)$(bold)Получение:$()$(br)Известно, что выпадает из высокой травы"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "enable_visualize": false,
+      "multiblock": {
+        "mapping": {
+          "0": "enchanted:snowbell[age=4]"
+        },
+        "pattern": [
+          [
+            "0"
+          ],
+          [
+            " "
+          ]
+        ]
+      }
+    }
+  ],
+  "read_by_default": true
+}

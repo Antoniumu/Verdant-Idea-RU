@@ -1,0 +1,17 @@
+{
+  "name": "Жезл Морей",
+  "category": "botania:tools",
+  "icon": "botania:water_rod",
+  "advancement": "botania:main/runic_altar_pickup",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Подобно своему наземному аналогу, $(item)Жезл Морей$(0) будет (ценой некоторого количества $(thing)маны$(0)) ставить блок $(item)Воды$(0) везде, где его используют. Кроме того, он может наполнять $(l:basics/apothecary)$(item)Лепестковый аптекарь$(0)$(/l), а также пустые $(item)Вёдра$(0) в инвентаре."
+    },
+    {
+      "type": "crafting",
+      "text": "Храните Землю чистой, ведь это не Уран",
+      "recipe": "botania:water_rod"
+    }
+  ]
+}

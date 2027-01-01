@@ -1,0 +1,19 @@
+{
+  "name": "Виджет «ПКМ по существам»",
+  "icon": "pneumaticcraft:textures/progwidgets/entity_right_click_piece.png",
+  "category": "pneumaticcraft:widget_interact",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(l:tools/drone)Дрон/$ будет $(thing)кликать правой кнопкой мыши/$ предметом из своего первого слота инвентаря по каждой сущности в указанной $(l:programming/area)области/$ один раз. Это можно использовать, чтобы стричь овец, доить коров, разводить животных и многое другое!$(p)Учтите, что у любых виджетов $(l:programming/area)«Область»/$, подключённых к этому виджету, тип области должен быть $(thing)«Коробка»/$; это единственная поддерживаемая форма. Однако другие формы можно создавать с помощью белого и чёрного списков областей."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/entity_right_click_piece.png"
+      ],
+      "text": "$(italic)Тык/$"
+    }
+  ]
+}

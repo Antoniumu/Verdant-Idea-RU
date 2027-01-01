@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_3",
+  "icon": "ars_nouveau:glyph_hex",
+  "name": "Ворожба",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Применяет эффект Ворожбы. Ворожба увеличивает любой получаемый урон на небольшую величину, пока пользователь поражен ядом, иссушением или огнем. Кроме того, Ворожба вдвое снижает скорость регенерации маны и исцеления."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_hex"
+    }
+  ],
+  "sortnum": 2
+}

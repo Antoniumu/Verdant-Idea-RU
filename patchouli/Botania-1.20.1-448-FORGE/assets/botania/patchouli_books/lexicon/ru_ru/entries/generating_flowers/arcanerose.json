@@ -1,0 +1,20 @@
+{
+  "name": "Тайная роза",
+  "category": "botania:generating_flowers",
+  "icon": "botania:rosa_arcana",
+  "advancement": "botania:main/runic_altar_pickup",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(thing)Очки опыта$(0) содержат собственную магию. $(item)Тайная роза$(0) может использовать эту магию, поглощая опыт находящихся рядом игроков и превращая его в $(thing)ману$(0).$(p)Она также может синтезировать ману из сфер опыта и зачарованных предметов в мире."
+    },
+    {
+      "type": "botania:petal_apothecary",
+      "text": "$(o)Когда этот цветок посажен, брось монетку$().",
+      "recipe": "botania:petal_apothecary/rosa_arcana"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "botania:floating_rosa_arcana": 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Отсутствие урона от падения",
+  "category": "mysticalagriculture:augments",
+  "icon": "mysticalagriculture:no_fall_damage_augment",
+  "sortnum": 308,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Отсутствие урона от падения — это расширение для ботинок, полностью отменяющее для владельца весь урон от падения, пока надета броня."
+    }
+  ]
+}

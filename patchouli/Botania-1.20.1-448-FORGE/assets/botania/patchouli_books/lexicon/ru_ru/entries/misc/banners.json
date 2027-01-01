@@ -1,0 +1,22 @@
+{
+  "name": "Новые баннеры",
+  "category": "botania:misc",
+  "icon": "minecraft:flower_banner_pattern",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(thing)Ботания$(0) добавляет $(thing)15$(0) новых значков на баннеры, которые можно сочетать с ванильными узорами и значками.$(p)Следующие предметы можно использовать вместе с красителем в $(item)Ткацком станке$(0), чтобы добавить значок на $(item)Баннер$(0): $(l:mana/spark_upgrades)$(item)Дополнения для искр$(0)$(/l), $(item)Ветки жизнедерева и древесины мечтаний$(0), $(l:basics/lexicon)$(item)Лексикон Ботании$(0)$(/l), $(l:basics/terrasteel)$(item)Террасталь$(0)$(/l) и $(l:misc/tiny_potato)$(item)Мини-картофель$(0)$(/l). Кроме того, узоры для рыбы и базовых инструментов доступны без требующегося предмета-узора."
+    },
+    {
+      "type": "image",
+      "text": "Множество различных баннеров",
+      "border": true,
+      "images": [
+        "botania:textures/gui/entries/banner_0.png",
+        "botania:textures/gui/entries/banner_1.png",
+        "botania:textures/gui/entries/banner_2.png",
+        "botania:textures/gui/entries/banner_3.png"
+      ]
+    }
+  ]
+}

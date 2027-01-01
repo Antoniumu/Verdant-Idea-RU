@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:armor",
+  "icon": "ars_nouveau:thread_undying",
+  "name": "Бессмертный",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Каждый раз, когда вы спите, вы обнуляете смерть на один раз, как если бы держали Тотем Бессмертного. Требуется слот 3-го уровня."
+    },
+    {
+      "type": "ars_nouveau:apparatus_recipe",
+      "recipe": "ars_nouveau:thread_undying"
+    }
+  ],
+  "sortnum": 99
+}

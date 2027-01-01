@@ -1,0 +1,15 @@
+{
+  "category": "ars_nouveau:rituals",
+  "icon": "ars_nouveau:ritual_sunrise",
+  "name": "Рассвет",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Устанавливает дневное время."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:ritual_sunrise"
+    }
+  ]
+}

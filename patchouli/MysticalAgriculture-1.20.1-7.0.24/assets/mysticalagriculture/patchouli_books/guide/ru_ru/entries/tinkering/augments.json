@@ -1,0 +1,18 @@
+{
+  "name": "Расширения",
+  "category": "mysticalagriculture:tinkering",
+  "icon": "mysticalagriculture:unattuned_augment",
+  "sortnum": 253,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Расширения — это улучшения для $(l:tinkering/essence_tools)инструментов из эссенции$() и $(l:tinkering/essence_armor)брони из эссенции$(). Вы добавляете расширения на своё снаряжение с помощью $(l:tinkering/tinkering_table)Сборочного стола$(). $(br2)Каждому расширению присвоен уровень, обозначающий минимальный уровень предмета снаряжения, необходимого для его установки."
+    },
+    {
+      "type": "crafting",
+      "title": "Создание",
+      "text": "Что делает каждое расширение, можно посмотреть в разделе «Расширения» этого руководства.",
+      "recipe": "mysticalagriculture:unattuned_augment"
+    }
+  ]
+}

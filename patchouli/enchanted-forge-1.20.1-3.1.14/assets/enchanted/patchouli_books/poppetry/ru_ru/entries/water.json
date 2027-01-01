@@ -1,0 +1,17 @@
+{
+  "name": "Вода",
+  "icon": "enchanted:water_poppet",
+  "category": "enchanted:infusing_poppets",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Поппеты воды защищают владельца от смерти от утопления, а также предотвращают утопление в течение 5 секунд.$(br2)$(bold)Прочный$() Одно дополнительное использование.$(br)$(bold)Насыщенный$() 10 секунд дыхания под водой."
+    },
+    {
+      "type": "enchanted:spinning_wheel_recipe",
+      "recipe": "enchanted:spinning/water_poppet"
+    }
+  ],
+  "read_by_default": true,
+  "priority": false
+}

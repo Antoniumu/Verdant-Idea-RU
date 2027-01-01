@@ -1,0 +1,24 @@
+{
+  "parent": "wasteland:ecostabilizer/root",
+  "criteria": {
+    "impossible": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": "Этап подготовки завершён",
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "wasteland:cracked_sand"
+    },
+    "show_toast": false,
+    "title": "Этап подготовки завершён"
+  },
+  "requirements": [
+    [
+      "impossible"
+    ]
+  ]
+}

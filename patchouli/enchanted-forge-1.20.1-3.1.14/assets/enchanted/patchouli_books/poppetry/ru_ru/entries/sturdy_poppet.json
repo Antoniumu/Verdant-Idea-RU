@@ -1,0 +1,17 @@
+{
+  "name": "Прочные поппеты",
+  "icon": "enchanted:sturdy_poppet",
+  "category": "enchanted:creating_poppets",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Прочный поппет — улучшенная версия поппета, позволяющая использовать куклу дважды. Их можно использовать вместо обычного поппета в прялке.$(br2)У прочных поппет нет шанса неудачи."
+    },
+    {
+      "type": "enchanted:spinning_wheel_recipe",
+      "recipe": "enchanted:spinning/sturdy_poppet"
+    }
+  ],
+  "read_by_default": false,
+  "priority": false
+}

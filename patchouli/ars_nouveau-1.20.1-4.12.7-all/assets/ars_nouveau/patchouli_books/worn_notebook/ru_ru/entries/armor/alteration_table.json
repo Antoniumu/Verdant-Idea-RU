@@ -1,0 +1,24 @@
+{
+  "category": "ars_nouveau:armor",
+  "icon": "ars_nouveau:alteration_table",
+  "name": "Стол Чередования",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Используется для нанесения Нитей на магические доспехи. Чтобы использовать стол, положите доспехи на подставку стола. Скрижаль отобразит доступные слоты для Нитей на доспехах. Чтобы добавить или удалить Нить, используйте Нить на скрижали стола. При удалении доспехов нити останутся на них. Чтобы удалить нить, положите доспехи на стол и взаимодействуйте со скрижалью пустой рукой."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:alteration_table",
+      "recipe2": "ars_nouveau:blank_thread"
+    },
+    {
+      "type": "patchouli:relations",
+      "entries": [
+        "ars_nouveau:armor/armor_upgrade",
+        "ars_nouveau:armor/armor"
+      ]
+    }
+  ],
+  "sortnum": 3
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Котелок",
+  "icon": "enchanted:kettle",
+  "category": "enchanted:kettle",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Котелок, подобно котлу ведьмы, — это варочный аппарат, в основном используемый для создания настоев, но у него могут быть и другие применения. $(br2)Для работы котелкам нужны сила алтаря и достаточный источник тепла.$(br2)Недостаток силы или тепла испортит варево, и его нужно убрать, прежде чем снова пользоваться котелком."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "enable_visualize": false,
+      "multiblock": {
+        "mapping": {
+          "0": "enchanted:kettle[type=2,facing=east]",
+          "1": "minecraft:campfire[lit=true]",
+          "f": "minecraft:cobblestone_wall"
+        },
+        "pattern": [
+          [
+            "f0f"
+          ],
+          [
+            "f1f"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "enchanted:kettle",
+      "text": "Варево или настой можно приготовить, наполнив котелок водой и бросив в него нужные предметы в правильном порядке. Готовое варево можно собрать пустыми стеклянными бутылками."
+    }
+  ],
+  "read_by_default": false,
+  "priority": true
+}

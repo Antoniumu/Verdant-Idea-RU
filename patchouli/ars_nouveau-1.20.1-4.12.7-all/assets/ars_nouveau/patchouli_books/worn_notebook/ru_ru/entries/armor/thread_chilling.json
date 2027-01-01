@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:armor",
+  "icon": "ars_nouveau:thread_chilling",
+  "name": "Охлаждение",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Эффекты урона наносят Заморозку цели до того, как заклинание рассеется. Заморозка длится 10 секунд за уровень и становится Заморозкой 2 в слоте 3 уровня."
+    },
+    {
+      "type": "ars_nouveau:apparatus_recipe",
+      "recipe": "ars_nouveau:thread_chilling"
+    }
+  ],
+  "sortnum": 99
+}

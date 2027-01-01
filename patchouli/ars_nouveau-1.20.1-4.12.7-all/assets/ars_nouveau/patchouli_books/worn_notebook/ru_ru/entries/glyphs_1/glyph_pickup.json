@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_1",
+  "icon": "ars_nouveau:glyph_pickup",
+  "name": "Крохоборство",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Подбирает ближайшие предметы в среднем радиусе, где активировано это заклинание. Дальность действия может быть расширена с помощью Урон по Площади."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_pickup"
+    }
+  ],
+  "sortnum": 2
+}

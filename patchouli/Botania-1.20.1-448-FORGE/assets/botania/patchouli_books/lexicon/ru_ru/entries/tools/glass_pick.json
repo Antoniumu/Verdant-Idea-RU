@@ -1,0 +1,17 @@
+{
+  "name": "Стеклянная кирка",
+  "category": "botania:tools",
+  "icon": "botania:glass_pickaxe",
+  "advancement": "botania:main/mana_pool_pickup_lexicon",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Разместив блок $(item)Стекла$(0) и попытавшись забрать его назад, можно получит горький опыт. К счастью, создав $(item)Стеклянную кирку$(0), можно забрать $(item)Стекло$(0) назад, добывая его киркой. Это похоже на дешевый аналог кирки с $(thing)Шелковым касанием$(0) для стекла!"
+    },
+    {
+      "type": "crafting",
+      "text": "Шёлковое прикосновение для бедняков",
+      "recipe": "botania:glass_pickaxe"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Колдовство: Создание поппеток",
+  "landing_text": "$(bold)Введение$()$(br)Поппетки — это разновидность симпатической магии, используемой для передачи эффектов с человека на куклу и наоборот, что может помочь или навредить цели.",
+  "version": 1,
+  "show_progress": false,
+  "creative_tab": "enchanted:main",
+  "model": "patchouli:book_purple",
+  "book_texture": "patchouli:textures/gui/book_purple.png",
+  "filler_texture": "enchanted:textures/patchouli/empty_128.png",
+  "use_resource_pack": true
+}

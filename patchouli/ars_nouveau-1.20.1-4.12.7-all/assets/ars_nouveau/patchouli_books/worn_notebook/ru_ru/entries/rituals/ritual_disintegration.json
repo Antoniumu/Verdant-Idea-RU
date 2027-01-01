@@ -1,0 +1,15 @@
+{
+  "category": "ars_nouveau:rituals",
+  "icon": "ars_nouveau:ritual_disintegration",
+  "name": "Распад",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Уничтожает ближайших монстров и превращает их в самоцветы опыта, которые стоят в два раза больше обычных. Монстры, уничтоженные таким образом, не роняют лут. Этот ритуал расходует Источник каждый раз, когда уничтожается монстр."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:ritual_disintegration"
+    }
+  ]
+}

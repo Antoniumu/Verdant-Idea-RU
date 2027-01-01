@@ -1,0 +1,12 @@
+{
+  "name": "Колдовство: Травоведение",
+  "landing_text": "$(bold)Введение$()$(br)В искусстве колдовства и других оккультных или магических практиках часто требуются различные обычные (или редкие) растения для приготовления зелий и отваров. Эта книга посвящена некоторым из наиболее редких таких растений, которые не должны быть известны простым людям.",
+  "version": 1,
+  "show_progress": false,
+  "subtitle": "Тысяча магических трав и грибов",
+  "creative_tab": "enchanted:main",
+  "model": "patchouli:book_purple",
+  "book_texture": "patchouli:textures/gui/book_purple.png",
+  "filler_texture": "enchanted:textures/patchouli/empty_128.png",
+  "use_resource_pack": true
+}

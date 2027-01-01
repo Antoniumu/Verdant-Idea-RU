@@ -1,0 +1,24 @@
+{
+  "parent": "wasteland:ecostabilizer/groundwork_stage_completed",
+  "criteria": {
+    "impossible": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": "Улучшенный экостабилизатор собран",
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "wasteland:improved_ecostabilizer"
+    },
+    "show_toast": false,
+    "title": "Улучшенный экостабилизатор собран"
+  },
+  "requirements": [
+    [
+      "impossible"
+    ]
+  ]
+}

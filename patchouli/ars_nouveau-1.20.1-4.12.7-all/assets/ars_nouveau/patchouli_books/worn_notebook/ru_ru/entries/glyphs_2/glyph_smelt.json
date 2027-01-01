@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_2",
+  "icon": "ars_nouveau:glyph_smelt",
+  "name": "Переплавка",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Плавит блоки и предметы в мире. Урон по площади увеличит количество предметов и радиус блоков, которые могут быть выплавлены одновременно, а Усиление позволит Переплавке работать с блоками более высокой твердости."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_smelt"
+    }
+  ],
+  "sortnum": 2
+}

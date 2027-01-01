@@ -1,0 +1,1775 @@
+								strength: {
+									dom: 1
+									rec: 1
+								}
+							}
+						}
+					}
+					id: "14851EA757642312"
+					item: {
+						Count: 1
+						id: "agricraft:seed"
+						tag: {
+							genes: {
+								species: {
+									dom: "botania:magenta_mystical_flower"
+								}
+							}
+						}
+					}
+					match_nbt: true
+					title: "{seed.agricraft.botania.magenta_mystical_flower}"
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "6ED8DDDD129F3036"
+					item: "botania:magenta_mystical_flower"
+					type: "item"
+				}
+			]
+			title: "{plant.agricraft.botania.magenta_mystical_flower}"
+			x: -0.5d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"5DDFA9FC8B67F075"
+				"2E6CA8A2A55A9557"
+			]
+			description: ["Выращивается из &aкрасного&r и &aжёлтого мистических цветков&r. Требуется &6плодородная почва&r, и расти может только в &3восстанавливающихся&r и &2зеленеющих&r биомах."]
+			entity_vis_size: 1.0f
+			icon: "botania:orange_mystical_flower"
+			id: "13711D2A5B9425C2"
+			rewards: [{
+				count: 8
+				id: "20BABA74F0DBEB44"
+				item: "botania:orange_petal"
+				type: "item"
+			}]
+			tasks: [
+				{
+					icon: {
+						Count: 1
+						id: "agricraft:seed"
+						tag: {
+							genes: {
+								fertility: {
+									dom: 1
+									rec: 1
+								}
+								gain: {
+									dom: 1
+									rec: 1
+								}
+								growth: {
+									dom: 1
+									rec: 1
+								}
+								mutativity: {
+									dom: 1
+									rec: 1
+								}
+								resistance: {
+									dom: 1
+									rec: 1
+								}
+								species: {
+									dom: "botania:orange_mystical_flower"
+									rec: "botania:orange_mystical_flower"
+								}
+								strength: {
+									dom: 1
+									rec: 1
+								}
+							}
+						}
+					}
+					id: "32CEAF88DF8D899B"
+					item: {
+						Count: 1
+						id: "agricraft:seed"
+						tag: {
+							genes: {
+								species: {
+									dom: "botania:orange_mystical_flower"
+								}
+							}
+						}
+					}
+					match_nbt: true
+					title: "{seed.agricraft.botania.orange_mystical_flower}"
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "6FA59BAD08285214"
+					item: "botania:orange_mystical_flower"
+					type: "item"
+				}
+			]
+			title: "{plant.agricraft.botania.orange_mystical_flower}"
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"3FF543EDCCD413B8"
+				"5E7E740B7A9FDEF7"
+			]
+			description: ["Выращивается из &aпурпурного&r и &aбелого мистических цветков&r. Требуется &6плодородная почва&r, и расти может только в &3восстанавливающихся&r и &2зеленеющих&r биомах."]
+			entity_vis_size: 1.0f
+			icon: "botania:pink_mystical_flower"
+			id: "749996929B8F70EB"
+			rewards: [{
+				count: 8
+				id: "527AC20DC6AB4213"
+				item: "botania:pink_petal"
+				type: "item"
+			}]
+			tasks: [
+				{
+					icon: {
+						Count: 1
+						id: "agricraft:seed"
+						tag: {
+							genes: {
+								fertility: {
+									dom: 1
+									rec: 1
+								}
+								gain: {
+									dom: 1
+									rec: 1
+								}
+								growth: {
+									dom: 1
+									rec: 1
+								}
+								mutativity: {
+									dom: 1
+									rec: 1
+								}
+								resistance: {
+									dom: 1
+									rec: 1
+								}
+								species: {
+									dom: "botania:pink_mystical_flower"
+									rec: "botania:pink_mystical_flower"
+								}
+								strength: {
+									dom: 1
+									rec: 1
+								}
+							}
+						}
+					}
+					id: "6F6D6AF17BCEB244"
+					item: {
+						Count: 1
+						id: "agricraft:seed"
+						tag: {
+							genes: {
+								species: {
+									dom: "botania:pink_mystical_flower"
+								}
+							}
+						}
+					}
+					match_nbt: true
+					title: "{seed.agricraft.botania.pink_mystical_flower}"
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "114B405C451FFBAB"
+					item: "botania:pink_mystical_flower"
+					type: "item"
+				}
+			]
+			title: "{plant.agricraft.botania.pink_mystical_flower}"
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"3FF543EDCCD413B8"
+				"471EB91EB70CE57D"
+			]
+			description: ["Выращивается из &aпурпурного&r и &aсинего мистических цветков&r. Требуется &6плодородная почва&r, и расти может только в &3восстанавливающихся&r и &2зеленеющих&r биомах."]
+			entity_vis_size: 1.0f
+			icon: "botania:purple_mystical_flower"
+			id: "6C265394EF99182E"
+			rewards: [{
+				count: 8
+				id: "037460E920D46F1F"
+				item: "botania:purple_petal"
+				type: "item"
+			}]
+			tasks: [
+				{
+					icon: {
+						Count: 1
+						id: "agricraft:seed"
+						tag: {
+							genes: {
+								fertility: {
+									dom: 1
+									rec: 1
+								}
+								gain: {
+									dom: 1
+									rec: 1
+								}
+								growth: {
+									dom: 1
+									rec: 1
+								}
+								mutativity: {
+									dom: 1
+									rec: 1
+								}
+								resistance: {
+									dom: 1
+									rec: 1
+								}
+								species: {
+									dom: "botania:purple_mystical_flower"
+									rec: "botania:purple_mystical_flower"
+								}
+								strength: {
+									dom: 1
+									rec: 1
+								}
+							}
+						}
+					}
+					id: "2FB46F0C0D34CF15"
+					item: {
+						Count: 1
+						id: "agricraft:seed"
+						tag: {
+							genes: {
+								species: {
+									dom: "botania:purple_mystical_flower"
+								}
+							}
+						}
+					}
+					match_nbt: true
+					title: "{seed.agricraft.botania.purple_mystical_flower}"
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "2123BA2253A263C5"
+					item: "botania:purple_mystical_flower"
+					type: "item"
+				}
+			]
+			title: "{plant.agricraft.botania.purple_mystical_flower}"
+			x: -1.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["253AA5EBCFABB4D2"]
+			description: ["Выращивается из &aкрасного тюльпана&r и &aмака&r. Требуется &6плодородная почва&r, и расти может только в &3восстанавливающихся&r и &2зеленеющих&r биомах."]
+			entity_vis_size: 1.0f
+			icon: "botania:red_mystical_flower"
+			id: "2E6CA8A2A55A9557"
+			rewards: [{
+				count: 8
+				id: "40154D84BE61E4BF"
+				item: "botania:red_petal"
+				type: "item"
+			}]
+			tasks: [
+				{
+					icon: {
+						Count: 1
+						id: "agricraft:seed"
+						tag: {
+							genes: {
+								fertility: {
+									dom: 1
+									rec: 1
+								}
+								gain: {
+									dom: 1
+									rec: 1
+								}
+								growth: {
+									dom: 1
+									rec: 1
+								}
+								mutativity: {
+									dom: 1
+									rec: 1
+								}
+								resistance: {
+									dom: 1
+									rec: 1
+								}
+								species: {
+									dom: "botania:red_mystical_flower"
+									rec: "botania:red_mystical_flower"
+								}
+								strength: {
+									dom: 1
+									rec: 1
+								}
+							}
+						}
+					}
+					id: "76F44EA50DEC8E19"
+					item: {
+						Count: 1
+						id: "agricraft:seed"
+						tag: {
+							genes: {
+								species: {
+									dom: "botania:red_mystical_flower"
+								}
+							}
+						}
+					}
+					match_nbt: true
+					title: "{seed.agricraft.botania.red_mystical_flower}"
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "1078DBC4C5656DD7"
+					item: "botania:red_mystical_flower"
+					type: "item"
+				}
+			]
+			title: "{plant.agricraft.botania.red_mystical_flower}"
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["0A03EB6EE3AF7B86"]
+			description: ["Выращивается из &aсерой хаустонии&r и &aнивяника&r. Требуется &6плодородная почва&r, и расти может только в &3восстанавливающихся&r и &2зеленеющих&r биомах."]
+			entity_vis_size: 1.0f
+			icon: "botania:white_mystical_flower"
+			id: "5E7E740B7A9FDEF7"
+			rewards: [{
+				count: 8
+				id: "36BB1D40CB5E4B99"
+				item: "botania:white_petal"
+				type: "item"
+			}]
+			tasks: [
+				{
+					icon: {
+						Count: 1
+						id: "agricraft:seed"
+						tag: {
+							genes: {
+								fertility: {
+									dom: 1
+									rec: 1
+								}
+								gain: {
+									dom: 1
+									rec: 1
+								}
+								growth: {
+									dom: 1
+									rec: 1
+								}
+								mutativity: {
+									dom: 1
+									rec: 1
+								}
+								resistance: {
+									dom: 1
+									rec: 1
+								}
+								species: {
+									dom: "botania:white_mystical_flower"
+									rec: "botania:white_mystical_flower"
+								}
+								strength: {
+									dom: 1
+									rec: 1
+								}
+							}
+						}
+					}
+					id: "462587AC0D1C8160"
+					item: {
+						Count: 1
+						id: "agricraft:seed"
+						tag: {
+							genes: {
+								species: {
+									dom: "botania:white_mystical_flower"
+								}
+							}
+						}
+					}
+					match_nbt: true
+					title: "{seed.agricraft.botania.white_mystical_flower}"
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "6227E64B17EDA5ED"
+					item: "botania:white_mystical_flower"
+					type: "item"
+				}
+			]
+			title: "{plant.agricraft.botania.white_mystical_flower}"
+			x: 1.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5E1C211774FA27C5"]
+			description: ["Выращивается из &aоранжевого тюльпана&r и &aодуванчика&r. Требуется &6плодородная почва&r, и расти может только в &3восстанавливающихся&r и &2зеленеющих&r биомах."]
+			entity_vis_size: 1.0f
+			icon: "botania:yellow_mystical_flower"
+			id: "5DDFA9FC8B67F075"
+			rewards: [{
+				count: 8
+				id: "516E0418A1C40CBD"
+				item: "botania:yellow_petal"
+				type: "item"
+			}]
+			tasks: [
+				{
+					icon: {
+						Count: 1
+						id: "agricraft:seed"
+						tag: {
+							genes: {
+								fertility: {
+									dom: 1
+									rec: 1
+								}
+								gain: {
+									dom: 1
+									rec: 1
+								}
+								growth: {
+									dom: 1
+									rec: 1
+								}
+								mutativity: {
+									dom: 1
+									rec: 1
+								}
+								resistance: {
+									dom: 1
+									rec: 1
+								}
+								species: {
+									dom: "botania:yellow_mystical_flower"
+									rec: "botania:yellow_mystical_flower"
+								}
+								strength: {
+									dom: 1
+									rec: 1
+								}
+							}
+						}
+					}
+					id: "234881DB6D17E1E8"
+					item: {
+						Count: 1
+						id: "agricraft:seed"
+						tag: {
+							genes: {
+								species: {
+									dom: "botania:yellow_mystical_flower"
+								}
+							}
+						}
+					}
+					match_nbt: true
+					title: "{seed.agricraft.botania.yellow_mystical_flower}"
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "0B2DD67147DC7BE2"
+					item: "botania:yellow_mystical_flower"
+					type: "item"
+				}
+			]
+			title: "{plant.agricraft.botania.yellow_mystical_flower}"
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["0526EEE36B6DC0C4"]
+			description: ["Выращивается из &aпромышленной конопли&r и &aкапусты&r."]
+			entity_vis_size: 1.0f
+			icon: "actuallyadditions:canola"
+			id: "63C7B5A7CCE6A9CB"
+			rewards: [{
+				count: 4
+				id: "6C71A6353D37CE95"
+				item: "actuallyadditions:canola"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "20044E7257C18B82"
+					item: {
+						Count: 1
+						id: "agricraft:seed"
+						tag: {
+							genes: {
+								species: {
+									dom: "actuallyadditions:canola"
+								}
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "4F743A42E4EA4AF6"
+					item: "actuallyadditions:canola"
+					type: "item"
+				}
+			]
+			title: "{plant.agricraft.actuallyadditions.canola}"
+			x: -3.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["1BA0D0B893F3F327"]
+			description: ["Выращивается из &aпромышленной конопли&r и &aсладких ягод&r."]
+			entity_vis_size: 1.0f
+			icon: "actuallyadditions:coffee_beans"
+			id: "4252502082B0049D"
+			rewards: [{
+				count: 8
+				id: "41FA54A97E27A0BE"
+				item: "actuallyadditions:coffee_beans"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "34714C4439892622"
+					item: {
+						Count: 1
+						id: "agricraft:seed"
+						tag: {
+							genes: {
+								species: {
+									dom: "actuallyadditions:coffee"
+								}
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "3640ED17CEFDA799"
+					item: "actuallyadditions:coffee_beans"
+					type: "item"
+				}
+			]
+			title: "{plant.agricraft.actuallyadditions.coffee}"
+			x: -7.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["478452077911973B"]
+			description: ["Выращивается из &aкартофеля&r и &aтыквы&r. Может расти только на &6гравии&r или &6песке&r и в &3темноте&r."]
+			entity_vis_size: 1.0f
+			icon: "minecraft:brown_mushroom"
+			id: "799F53421144713D"
+			rewards: [{
+				count: 4
+				id: "63FAD229AEF5057F"
+				item: "minecraft:brown_mushroom"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "2A5E1B33AAEF8F50"
+					item: {
+						Count: 1
+						id: "agricraft:seed"
+						tag: {
+							genes: {
+								species: {
+									dom: "minecraft:brown_mushroom"
+								}
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "25DE1F178E3F2E36"
+					item: "minecraft:brown_mushroom"
+					type: "item"
+				}
+			]
+			x: -4.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["1A4855EEF1FDDD65"]
+			description: ["Выращивается из &aтыквы&r и &aморкови&r. Может расти только на &6гравии&r или &6песке&r и в &3темноте&r."]
+			entity_vis_size: 1.0f
+			icon: "minecraft:red_mushroom"
+			id: "7509B88AD657313E"
+			rewards: [{
+				count: 4
+				id: "4832804A5517BA78"
+				item: "minecraft:red_mushroom"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "365B8F44E8C33D62"
+					item: {
+						Count: 1
+						id: "agricraft:seed"
+						tag: {
+							genes: {
+								species: {
+									dom: "minecraft:red_mushroom"
+								}
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "023C81AA9014962E"
+					item: "minecraft:red_mushroom"
+					type: "item"
+				}
+			]
+			x: -5.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["52608D533D417132"]
+			description: ["В природе встречается в &a&lумеренных&r и &9&lхолодных&r экосистемах."]
+			entity_vis_size: 1.0f
+			icon: "minecraft:apple"
+			id: "3AD86DE7AF005CA1"
+			rewards: [{
+				count: 4
+				id: "0C53A8A21B26D41C"
+				item: "minecraft:apple"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "12C1D9612A7C7104"
+					item: "fruitsdelight:apple_sapling"
+					type: "item"
+				}
+				{
+					id: "435D05F7B116E0BC"
+					item: "minecraft:apple"
+					type: "item"
+				}
+			]
+			title: "{item.minecraft.apple}"
+			x: 2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["52608D533D417132"]
+			description: ["В природе встречается в &a&lумеренных&r и &9&lхолодных&r экосистемах."]
+			entity_vis_size: 1.0f
+			icon: "fruitsdelight:pear"
+			id: "45E8594FB3C42D3F"
+			rewards: [{
+				count: 4
+				id: "477E667A73DC4B32"
+				item: "fruitsdelight:pear"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "3763C31F2ECC4D86"
+					item: "fruitsdelight:pear_sapling"
+					type: "item"
+				}
+				{
+					id: "42035CD716A65FF0"
+					item: "fruitsdelight:pear"
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: -2.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: "fruitsdelight:pineapple"
+			id: "21D259141FF06AD3"
+			rewards: [{
+				count: 4
+				id: "56917B910EF57800"
+				item: "fruitsdelight:pineapple"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "0604B3BB48C0AABE"
+					item: "fruitsdelight:pineapple_sapling"
+					type: "item"
+				}
+				{
+					id: "4A7B82A0FBD81A7E"
+					item: "fruitsdelight:pineapple"
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -2.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: "fruitsdelight:peach"
+			id: "1AAA2E0527A844F6"
+			rewards: [{
+				count: 4
+				id: "07B1CD71F63581D0"
+				item: "fruitsdelight:peach"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "5E42FADD749F1234"
+					item: "fruitsdelight:peach_sapling"
+					type: "item"
+				}
+				{
+					id: "7331E77C5657EE27"
+					item: "fruitsdelight:peach"
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: -2.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: "fruitsdelight:orange"
+			id: "5B315E93DF891A39"
+			rewards: [{
+				count: 4
+				id: "2AAB9145F780D867"
+				item: "fruitsdelight:orange"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "3505B04523BDD141"
+					item: "fruitsdelight:orange_sapling"
+					type: "item"
+				}
+				{
+					id: "4AA132859F6D6451"
+					item: "fruitsdelight:orange"
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: -2.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: "fruitsdelight:lychee"
+			id: "65A9E4E933310AC7"
+			rewards: [{
+				count: 4
+				id: "6A894ADFACB7D32F"
+				item: "fruitsdelight:lychee"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "468F8EC431AB4973"
+					item: "fruitsdelight:lychee_sapling"
+					type: "item"
+				}
+				{
+					id: "18A0F1A182C0B6C5"
+					item: "fruitsdelight:lychee"
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -2.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "2B1CEEBFDC5F5760"
+			rewards: [{
+				count: 8
+				id: "6A0836D3E27CC19D"
+				item: "fruitsdelight:hamimelon_slice"
+				type: "item"
+			}]
+			tasks: [{
+				id: "58930598864ABB95"
+				item: "fruitsdelight:hamimelon_slice"
+				type: "item"
+			}]
+			x: 8.5d
+			y: -2.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "29ECEB3428AE798B"
+			rewards: [{
+				count: 4
+				id: "1FB51052B52BAE32"
+				item: "fruitsdelight:cranberry"
+				type: "item"
+			}]
+			tasks: [{
+				id: "588DF1C39AAD3164"
+				item: "fruitsdelight:cranberry"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "59C9E34048DC244B"
+			rewards: [{
+				count: 4
+				id: "7B33DA92A9014854"
+				item: "fruitsdelight:blueberry"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6AD5BCDFC943069F"
+				item: "fruitsdelight:blueberry"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: "fruitsdelight:lemon"
+			id: "05CB9880BB34BD10"
+			rewards: [{
+				count: 4
+				id: "6662C2FE75B7E6DE"
+				item: "fruitsdelight:lemon"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "2A72155FE7D4CF0C"
+					item: "fruitsdelight:lemon_seeds"
+					type: "item"
+				}
+				{
+					id: "7AB31A3DD7AAACCE"
+					item: "fruitsdelight:lemon"
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: -1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: "fruitsdelight:hawberry"
+			id: "3F30493FCAA11AD0"
+			rewards: [{
+				count: 4
+				id: "00A9403FF36A2198"
+				item: "fruitsdelight:hawberry"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "17BBCC125E715C5D"
+					item: "fruitsdelight:hawberry_sapling"
+					type: "item"
+				}
+				{
+					id: "17F76B8DFE90C663"
+					item: "fruitsdelight:hawberry"
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: "fruitsdelight:bayberry"
+			id: "435E30AFF384B216"
+			rewards: [{
+				count: 4
+				id: "59DD6271084202C3"
+				item: "fruitsdelight:bayberry"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "4C5741CE5DB5E2BB"
+					item: "fruitsdelight:bayberry_sapling"
+					type: "item"
+				}
+				{
+					id: "4BA45B5F842F2D71"
+					item: "fruitsdelight:bayberry"
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: -1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: "fruitsdelight:durian_flesh"
+			id: "4705A58C94A17086"
+			rewards: [{
+				count: 2
+				id: "06BAEB54501793F2"
+				item: "fruitsdelight:durian"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "2EAE0705307BD54F"
+					item: "fruitsdelight:durian_sapling"
+					type: "item"
+				}
+				{
+					id: "4F975FBB1D4DFB27"
+					item: "fruitsdelight:durian_flesh"
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: "fruitsdelight:kiwi"
+			id: "19F3579DB9326F2E"
+			rewards: [{
+				count: 4
+				id: "7913D27D3E86B9E3"
+				item: "fruitsdelight:kiwi"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "4B28EF2BBEEE7A0F"
+					item: "fruitsdelight:kiwi_sapling"
+					type: "item"
+				}
+				{
+					id: "6F8DF73854F9240B"
+					item: "fruitsdelight:kiwi"
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: -0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: "fruitsdelight:fig"
+			id: "4FE3160D3844E608"
+			rewards: [{
+				count: 4
+				id: "7A63F837BC79AD61"
+				item: "fruitsdelight:fig"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "3500345C3CA128FD"
+					item: "fruitsdelight:fig_sapling"
+					type: "item"
+				}
+				{
+					id: "429E1CDDA781055A"
+					item: "fruitsdelight:fig"
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: "fruitsdelight:mango"
+			id: "645D86800CF69894"
+			rewards: [{
+				count: 4
+				id: "33F905BA878D38EA"
+				item: "fruitsdelight:mango"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "1EEFC9309E63C03B"
+					item: "fruitsdelight:mango_sapling"
+					type: "item"
+				}
+				{
+					id: "37E60AFC534A3C57"
+					item: "fruitsdelight:mango"
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: -0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: "fruitsdelight:mangosteen"
+			id: "55E346C7B6496CEB"
+			rewards: [{
+				count: 4
+				id: "19B2DBA34A35EDDA"
+				item: "fruitsdelight:mangosteen"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6F1B66900F4758AB"
+					item: "fruitsdelight:mangosteen_sapling"
+					type: "item"
+				}
+				{
+					id: "212BD4B6EE4000E7"
+					item: "fruitsdelight:mangosteen"
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: -0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: "fruitsdelight:persimmon"
+			id: "575887B48B7E6481"
+			rewards: [{
+				count: 4
+				id: "229E1710D3E76D1B"
+				item: "fruitsdelight:persimmon"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "48CC2E6912296453"
+					item: "fruitsdelight:persimmon_sapling"
+					type: "item"
+				}
+				{
+					id: "5F7DCF7AB5ECDEF6"
+					item: "fruitsdelight:persimmon"
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: "veggiesdelight:bellpepper"
+			id: "1B880BE069ACDBEC"
+			rewards: [{
+				count: 4
+				id: "7E1A3306FB9AC035"
+				item: "veggiesdelight:bellpepper"
+				type: "item"
+			}]
+			tasks: [
+				{
+					icon: {
+						Count: 1
+						id: "agricraft:seed"
+						tag: {
+							genes: {
+								fertility: {
+									dom: 1
+									rec: 1
+								}
+								gain: {
+									dom: 1
+									rec: 1
+								}
+								growth: {
+									dom: 1
+									rec: 1
+								}
+								mutativity: {
+									dom: 1
+									rec: 1
+								}
+								resistance: {
+									dom: 10
+									rec: 10
+								}
+								species: {
+									dom: "veggiesdelight:bellpepper"
+									rec: "veggiesdelight:bellpepper"
+								}
+								strength: {
+									dom: 1
+									rec: 1
+								}
+							}
+						}
+					}
+					id: "3972BBB2AA690234"
+					item: {
+						Count: 1
+						id: "agricraft:seed"
+						tag: {
+							genes: {
+								species: {
+									dom: "veggiesdelight:bellpepper"
+								}
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "1A4CA856FCAA3A53"
+					item: "veggiesdelight:bellpepper"
+					type: "item"
+				}
+			]
+			title: "{plant.agricraft.veggiesdelight.bellpepper}"
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: "veggiesdelight:broccoli"
+			id: "0678EB1158D10E5F"
+			rewards: [{
+				count: 4
+				id: "57BC12C56D4DE788"
+				item: "veggiesdelight:broccoli"
+				type: "item"
+			}]
+			tasks: [
+				{
+					icon: {
+						Count: 1
+						id: "agricraft:seed"
+						tag: {
+							genes: {
+								fertility: {
+									dom: 1
+									rec: 1
+								}
+								gain: {
+									dom: 1
+									rec: 1
+								}
+								growth: {
+									dom: 1
+									rec: 1
+								}
+								mutativity: {
+									dom: 1
+									rec: 1
+								}
+								resistance: {
+									dom: 10
+									rec: 10
+								}
+								species: {
+									dom: "veggiesdelight:broccoli"
+									rec: "veggiesdelight:broccoli"
+								}
+								strength: {
+									dom: 1
+									rec: 1
+								}
+							}
+						}
+					}
+					id: "541968025AFC2122"
+					item: {
+						Count: 1
+						id: "agricraft:seed"
+						tag: {
+							genes: {
+								species: {
+									dom: "veggiesdelight:broccoli"
+								}
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "6C9D1D9ED1F7E6AA"
+					item: "veggiesdelight:broccoli"
+					type: "item"
+				}
+			]
+			title: "{plant.agricraft.veggiesdelight.broccoli}"
+			x: 5.5d
+			y: 1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: "veggiesdelight:cauliflower"
+			id: "241F03177E006103"
+			rewards: [{
+				count: 4
+				id: "22AAC46F9C73C51F"
+				item: "veggiesdelight:cauliflower"
+				type: "item"
+			}]
+			tasks: [
+				{
+					icon: {
+						Count: 1
+						id: "agricraft:seed"
+						tag: {
+							genes: {
+								fertility: {
+									dom: 1
+									rec: 1
+								}
+								gain: {
+									dom: 1
+									rec: 1
+								}
+								growth: {
+									dom: 1
+									rec: 1
+								}
+								mutativity: {
+									dom: 1
+									rec: 1
+								}
+								resistance: {
+									dom: 10
+									rec: 10
+								}
+								species: {
+									dom: "veggiesdelight:cauliflower"
+									rec: "veggiesdelight:cauliflower"
+								}
+								strength: {
+									dom: 1
+									rec: 1
+								}
+							}
+						}
+					}
+					id: "00824087F3CEA94A"
+					item: {
+						Count: 1
+						id: "agricraft:seed"
+						tag: {
+							genes: {
+								species: {
+									dom: "veggiesdelight:cauliflower"
+								}
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "7EAF9D7684914CF6"
+					item: "veggiesdelight:cauliflower"
+					type: "item"
+				}
+			]
+			title: "{plant.agricraft.veggiesdelight.cauliflower}"
+			x: 6.5d
+			y: 1.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: "veggiesdelight:turnip"
+			id: "4AF1C5E252429DD2"
+			rewards: [{
+				count: 4
+				id: "7B378D8AF6B10430"
+				item: "veggiesdelight:turnip"
+				type: "item"
+			}]
+			tasks: [
+				{
+					icon: {
+						Count: 1
+						id: "agricraft:seed"
+						tag: {
+							genes: {
+								fertility: {
+									dom: 1
+									rec: 1
+								}
+								gain: {
+									dom: 1
+									rec: 1
+								}
+								growth: {
+									dom: 1
+									rec: 1
+								}
+								mutativity: {
+									dom: 1
+									rec: 1
+								}
+								resistance: {
+									dom: 10
+									rec: 10
+								}
+								species: {
+									dom: "veggiesdelight:turnip"
+									rec: "veggiesdelight:turnip"
+								}
+								strength: {
+									dom: 1
+									rec: 1
+								}
+							}
+						}
+					}
+					id: "127F611F98677832"
+					item: {
+						Count: 1
+						id: "agricraft:seed"
+						tag: {
+							genes: {
+								species: {
+									dom: "veggiesdelight:turnip"
+								}
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "213BB6F651901452"
+					item: "veggiesdelight:turnip"
+					type: "item"
+				}
+			]
+			title: "{plant.agricraft.veggiesdelight.turnip}"
+			x: 5.5d
+			y: 3.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: "veggiesdelight:zucchini"
+			id: "516E15320B22B2E1"
+			rewards: [{
+				count: 4
+				id: "2CE5257010875860"
+				item: "veggiesdelight:zucchini"
+				type: "item"
+			}]
+			tasks: [
+				{
+					icon: {
+						Count: 1
+						id: "agricraft:seed"
+						tag: {
+							genes: {
+								fertility: {
+									dom: 1
+									rec: 1
+								}
+								gain: {
+									dom: 1
+									rec: 1
+								}
+								growth: {
+									dom: 1
+									rec: 1
+								}
+								mutativity: {
+									dom: 1
+									rec: 1
+								}
+								resistance: {
+									dom: 10
+									rec: 10
+								}
+								species: {
+									dom: "veggiesdelight:zucchini"
+									rec: "veggiesdelight:zucchini"
+								}
+								strength: {
+									dom: 1
+									rec: 1
+								}
+							}
+						}
+					}
+					id: "00C56E2A10FD5FD2"
+					item: {
+						Count: 1
+						id: "agricraft:seed"
+						tag: {
+							genes: {
+								species: {
+									dom: "veggiesdelight:zucchini"
+								}
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "77FB1FCCB2930750"
+					item: "veggiesdelight:zucchini"
+					type: "item"
+				}
+			]
+			title: "{plant.agricraft.veggiesdelight.zucchini}"
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: "veggiesdelight:sweet_potato"
+			id: "4120497AC54E27F5"
+			rewards: [{
+				count: 4
+				id: "6D06C4ABD8FD55A6"
+				item: "veggiesdelight:sweet_potato"
+				type: "item"
+			}]
+			tasks: [
+				{
+					icon: {
+						Count: 1
+						id: "agricraft:seed"
+						tag: {
+							genes: {
+								fertility: {
+									dom: 1
+									rec: 1
+								}
+								gain: {
+									dom: 1
+									rec: 1
+								}
+								growth: {
+									dom: 1
+									rec: 1
+								}
+								mutativity: {
+									dom: 1
+									rec: 1
+								}
+								resistance: {
+									dom: 10
+									rec: 10
+								}
+								species: {
+									dom: "veggiesdelight:sweet_potato"
+									rec: "veggiesdelight:sweet_potato"
+								}
+								strength: {
+									dom: 1
+									rec: 1
+								}
+							}
+						}
+					}
+					id: "3CD972200F931487"
+					item: {
+						Count: 1
+						id: "agricraft:seed"
+						tag: {
+							genes: {
+								species: {
+									dom: "veggiesdelight:sweet_potato"
+								}
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "4565D2635C726A51"
+					item: "veggiesdelight:sweet_potato"
+					type: "item"
+				}
+			]
+			title: "{plant.agricraft.veggiesdelight.sweet_potato}"
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["01F308423DB7876D"]
+			description: ["Получается путём вспашки истощённой почвы и превращения её в &6пашню&r."]
+			entity_vis_size: 1.0f
+			icon: "minecraft:wheat"
+			id: "4317AD86AB230C99"
+			rewards: [{
+				count: 4
+				id: "56BE17A158954448"
+				item: "minecraft:wheat"
+				type: "item"
+			}]
+			tasks: [
+				{
+					icon: {
+						Count: 1
+						id: "agricraft:seed"
+						tag: {
+							genes: {
+								fertility: {
+									dom: 1
+									rec: 1
+								}
+								gain: {
+									dom: 1
+									rec: 1
+								}
+								growth: {
+									dom: 1
+									rec: 1
+								}
+								mutativity: {
+									dom: 1
+									rec: 1
+								}
+								resistance: {
+									dom: 10
+									rec: 10
+								}
+								species: {
+									dom: "minecraft:wheat"
+									rec: "minecraft:wheat"
+								}
+								strength: {
+									dom: 1
+									rec: 1
+								}
+							}
+						}
+					}
+					id: "520B9C3166DBAD43"
+					item: {
+						Count: 1
+						id: "agricraft:seed"
+						tag: {
+							genes: {
+								species: {
+									dom: "minecraft:wheat"
+									rec: "minecraft:wheat"
+								}
+							}
+						}
+					}
+					match_nbt: true
+					title: "{seed.agricraft.minecraft.wheat}"
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "54F30639F275024C"
+					item: "minecraft:wheat"
+					type: "item"
+				}
+			]
+			title: "{plant.agricraft.minecraft.wheat}"
+			x: -2.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["01F308423DB7876D"]
+			description: ["Получается путём вспашки истощённой почвы и превращения её в &6пашню&r."]
+			entity_vis_size: 1.0f
+			icon: "minecraft:beetroot"
+			id: "1C8E616E70418646"
+			rewards: [{
+				count: 8
+				id: "10E67FAF0C05A233"
+				item: "minecraft:beetroot"
+				type: "item"
+			}]
+			tasks: [
+				{
+					icon: {
+						Count: 1
+						id: "agricraft:seed"
+						tag: {
+							genes: {
+								fertility: {
+									dom: 1
+									rec: 1
+								}
+								gain: {
+									dom: 1
+									rec: 1
+								}
+								growth: {
+									dom: 1
+									rec: 1
+								}
+								mutativity: {
+									dom: 1
+									rec: 1
+								}
+								resistance: {
+									dom: 10
+									rec: 10
+								}
+								species: {
+									dom: "minecraft:beetroot"
+									rec: "minecraft:beetroot"
+								}
+								strength: {
+									dom: 1
+									rec: 1
+								}
+							}
+						}
+					}
+					id: "25DEC8247D502B90"
+					item: {
+						Count: 1
+						id: "agricraft:seed"
+						tag: {
+							genes: {
+								species: {
+									dom: "minecraft:beetroot"
+									rec: "minecraft:beetroot"
+								}
+							}
+						}
+					}
+					match_nbt: true
+					title: "{seed.agricraft.minecraft.beetroot}"
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "54399B58464431A1"
+					item: "minecraft:beetroot"
+					type: "item"
+				}
+			]
+			title: "{plant.agricraft.minecraft.beetroot}"
+			x: -1.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["01F308423DB7876D"]
+			description: ["Получается путём вспашки истощённой почвы и превращения её в &6пашню&r."]
+			entity_vis_size: 1.0f
+			icon: "minecraft:potato"
+			id: "150E20C554B69DD3"
+			rewards: [{
+				count: 8
+				id: "71D21AB2E703912E"
+				item: "minecraft:potato"
+				type: "item"
+			}]
+			tasks: [
+				{
+					icon: {
+						Count: 1
+						id: "agricraft:seed"
+						tag: {
+							genes: {
+								fertility: {
+									dom: 1
+									rec: 1
+								}
+								gain: {
+									dom: 1
+									rec: 1
+								}
+								growth: {
+									dom: 1
+									rec: 1
+								}
+								mutativity: {
+									dom: 1
+									rec: 1
+								}
+								resistance: {
+									dom: 10
+									rec: 10
+								}
+								species: {
+									dom: "minecraft:potato"
+									rec: "minecraft:potato"
+								}
+								strength: {
+									dom: 1
+									rec: 1
+								}
+							}
+						}
+					}
+					id: "5B5B3AD409FA3599"
+					item: {
+						Count: 1
+						id: "agricraft:seed"
+						tag: {
+							genes: {
+								species: {
+									dom: "minecraft:potato"
+									rec: "minecraft:potato"
+								}
+							}
+						}
+					}
+					match_nbt: true
+					title: "{seed.agricraft.minecraft.potato}"
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "0A4E2EEA98D8ACF5"
+					item: "minecraft:potato"
+					type: "item"
+				}
+			]
+			title: "{plant.agricraft.minecraft.potato}"
+			x: 0.0d
+			y: -3.5d
+		}
+	]
+	title: "Зелёный страж"
+}

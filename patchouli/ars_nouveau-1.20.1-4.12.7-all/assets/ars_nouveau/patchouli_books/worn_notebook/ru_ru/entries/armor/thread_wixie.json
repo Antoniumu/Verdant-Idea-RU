@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:armor",
+  "icon": "ars_nouveau:thread_wixie",
+  "name": "Викси",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Увеличивает продолжительность действия зелий на 15%% с каждым уровнем."
+    },
+    {
+      "type": "ars_nouveau:apparatus_recipe",
+      "recipe": "ars_nouveau:thread_wixie"
+    }
+  ],
+  "sortnum": 99
+}

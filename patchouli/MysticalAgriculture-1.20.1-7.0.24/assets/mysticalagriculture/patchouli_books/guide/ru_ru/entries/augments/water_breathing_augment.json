@@ -1,0 +1,12 @@
+{
+  "name": "Дыхание под водой (Расширение)",
+  "category": "mysticalagriculture:augments",
+  "icon": "mysticalagriculture:water_breathing_augment",
+  "sortnum": 303,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Дыхание под водой — это расширение для шлема, которое даёт владельцу дыхание под водой, пока надета броня."
+    }
+  ]
+}

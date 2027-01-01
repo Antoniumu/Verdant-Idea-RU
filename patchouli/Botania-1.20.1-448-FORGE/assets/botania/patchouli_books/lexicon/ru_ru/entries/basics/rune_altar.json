@@ -1,0 +1,123 @@
+{
+  "name": "Рунический алтарь",
+  "category": "botania:basics",
+  "icon": "botania:runic_altar",
+  "priority": true,
+  "advancement": "botania:main/mana_pool_pickup_lexicon",
+  "turnin": "botania:main/runic_altar_pickup",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Создание рун — тема сложная, но важная для развития любого ботаника. Однако этот способ создания требует твёрдого понимания основ $(thing)манипуляции маной$(0). Прежде чем продолжать, полезно прочитать важные статьи (те, что написаны $(o)курсивом$()) в том разделе $(l:basics/lexicon)$(item)Лексикона Ботании$(0)$(/l)."
+    },
+    {
+      "type": "text",
+      "text": "$(item)Руны$(0) — жизненно важные компоненты сложных магических устройств и флоры, создаваемые на $(item)руническом алтаре$(0).$(p)Чтобы воспользоваться $(item)руническим алтарём$(0), начните с того, что положите на алтарь компоненты нужной вам руны (правым кликом или просто бросив их)."
+    },
+    {
+      "type": "text",
+      "text": "Направьте на алтарь $(l:mana/spreader)$(item)Распространитель маны$(0)$(/l), снабжённый $(thing)маной$(0), и дайте $(thing)мане$(0) течь.$(p)Посох покажет ход передачи; будет видно, когда алтарь получит достаточно $(thing)маны$(0). Когда это случится, просто бросьте на алтарь $(l:basics/pure_daisy)$(item)Жизнекамень$(0)$(/l) (правым кликом или броском), а затем используйте посох на нём, чтобы забрать руну."
+    },
+    {
+      "type": "botania:crafting_multi",
+      "text": "Создание $(item)Рунического алтаря$(0).",
+      "recipes": [
+        "botania:runic_altar",
+        "botania:runic_altar_alt"
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Всего существует 16 типов $(item)Рун$(0).$(p)Самые основные, элементарные руны названы в честь $(thing)четырех стихий$(0). Руны среднего уровня названы в честь $(thing)четырех сезонов$(0), а самые продвинутые руны названы в честь $(thing)семи смертных грехов$(0). И последняя руна в этом списке - $(item)Руна маны$(0)."
+    },
+    {
+      "type": "text",
+      "text": "Нажав Shift+ПКМ пустой рукой по $(item)Руническому алтарю$(0), пока он не принимает ману, Вы вернете себе последний положенный в него предмет.$(p)И еще кое-что: подсоединенный к алтарю $(item)Компаратор$(0) будет выдавать сигналой силой $(thing)1$(0), если алтарь сейчас принимает $(thing)ману$(0), и силой $(thing)2$(0), если он готов создать руну."
+    },
+    {
+      "type": "text",
+      "text": "Любые руны, которые используются для создания чего-либо на $(item)Руническом Алтаре$(0), действуют в качестве катализаторов и не тратятся после завершения создания.$(p)Как и с $(l:basics/apothecary)$(item)Лепестковым Аптекарем$(0)$(/l), нажав ПКМ по алтарю пустой рукой, Вы выложите на него те предметы, что использовались в последнем рецепте."
+    },
+    {
+      "anchor": "rune",
+      "type": "botania:runic_altar",
+      "text": "$(item)Руна воды$(0).",
+      "recipe": "botania:runic_altar/water"
+    },
+    {
+      "type": "botania:runic_altar",
+      "text": "$(item)Руна земли$(0).",
+      "recipe": "botania:runic_altar/earth"
+    },
+    {
+      "type": "botania:runic_altar",
+      "text": "$(item)Руна воздуха$(0).",
+      "recipe": "botania:runic_altar/air"
+    },
+    {
+      "type": "botania:runic_altar",
+      "text": "$(item)Руна огня$(0).",
+      "recipe": "botania:runic_altar/fire"
+    },
+    {
+      "type": "botania:runic_altar",
+      "text": "$(item)Руна весны$(0).",
+      "recipe": "botania:runic_altar/spring"
+    },
+    {
+      "type": "botania:runic_altar",
+      "text": "$(item)Руна лета$(0).",
+      "recipe": "botania:runic_altar/summer"
+    },
+    {
+      "type": "botania:runic_altar",
+      "text": "$(item)Руна осени$(0).",
+      "recipe": "botania:runic_altar/autumn"
+    },
+    {
+      "type": "botania:runic_altar",
+      "text": "$(item)Руна зимы$(0).",
+      "recipe": "botania:runic_altar/winter"
+    },
+    {
+      "type": "botania:runic_altar",
+      "text": "$(item)Руна маны$(0).",
+      "recipe": "botania:runic_altar/mana"
+    },
+    {
+      "type": "botania:runic_altar",
+      "text": "$(item)Руна похоти$(0).",
+      "recipe": "botania:runic_altar/lust"
+    },
+    {
+      "type": "botania:runic_altar",
+      "text": "$(item)Руна обжорства$(0).",
+      "recipe": "botania:runic_altar/gluttony"
+    },
+    {
+      "type": "botania:runic_altar",
+      "text": "$(item)Руна жадности$(0).",
+      "recipe": "botania:runic_altar/greed"
+    },
+    {
+      "type": "botania:runic_altar",
+      "text": "$(item)Руна лени$(0).",
+      "recipe": "botania:runic_altar/sloth"
+    },
+    {
+      "type": "botania:runic_altar",
+      "text": "$(item)Руна гнева$(0).",
+      "recipe": "botania:runic_altar/wrath"
+    },
+    {
+      "type": "botania:runic_altar",
+      "text": "$(item)Руна зависти$(0).",
+      "recipe": "botania:runic_altar/envy"
+    },
+    {
+      "type": "botania:runic_altar",
+      "text": "$(item)Руна гордости$(0).",
+      "recipe": "botania:runic_altar/pride"
+    }
+  ]
+}

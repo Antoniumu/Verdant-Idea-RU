@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_1",
+  "icon": "ars_nouveau:glyph_harvest",
+  "name": "Урожай",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "При использовании на выращенных культурах это заклинание позволяет получить полностью выращенный продукт, не уничтожая растение."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_harvest"
+    }
+  ],
+  "sortnum": 2
+}

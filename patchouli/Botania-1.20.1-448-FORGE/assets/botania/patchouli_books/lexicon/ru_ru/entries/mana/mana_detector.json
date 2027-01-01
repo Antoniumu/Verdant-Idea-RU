@@ -1,0 +1,17 @@
+{
+  "name": "Детектор маны",
+  "category": "botania:mana",
+  "icon": "botania:mana_detector",
+  "advancement": "botania:main/pure_daisy_pickup",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Устройство, подобное $(item)Детектору маны$(0), способно определять, когда через него начинает проходить $(thing)сгусток маны$(0) (сгусток не рассеится при столкновении с этим блоком) и, если это случилось, выдавать редстоун-сигнал."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание детектора",
+      "recipe": "botania:mana_detector"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+    "name": "Пчелиный шлем",
+    "icon": "productivebees:bee_nest_diamond_helmet",
+    "category": "productivebees:items",
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "productivebees:bee_nest_diamond_helmet",
+            "text": "Плотно прикрепите пчелиное гнездо к своему красивому алмазному шлему, чтобы всё стало липким. Пчёлы в гнезде наверняка привыкнут к вам и даже смогут защитить вас в опасности. Ношение такой вещи также покажет другим пчёлам ваши добрые намерения и удержит их от нападения на вас."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "productivebees:bee_nest_helmet"
+        }
+    ]
+}

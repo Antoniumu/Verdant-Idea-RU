@@ -1,0 +1,19 @@
+{
+  "name": "Виджет «Излучать редстоун»",
+  "icon": "pneumaticcraft:textures/progwidgets/emit_redstone_piece.png",
+  "category": "pneumaticcraft:widget_interact",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "С помощью этого виджета можно заставить $(l:tools/drone)дрона/$ излучать сигнал $(#f00)редстоуна/$. Стороны, с которых он излучается, можно задать, $(thing)кликнув правой кнопкой мыши/$ по виджету и настроив в GUI настройки. Уровень излучаемого сигнала редстоуна задаётся подключением виджета $(l:programming/text)«Текст»/$ с числом в нём (от 0 до 15)."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/emit_redstone_piece.png"
+      ],
+      "text": "$(italic)Виджет «Излучать редстоун»/$"
+    }
+  ]
+}

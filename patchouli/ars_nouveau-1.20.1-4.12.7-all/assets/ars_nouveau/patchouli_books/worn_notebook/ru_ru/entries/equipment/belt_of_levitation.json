@@ -1,0 +1,15 @@
+{
+  "category": "ars_nouveau:equipment",
+  "icon": "ars_nouveau:belt_of_levitation",
+  "name": "Пояс Левитации",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Пояс, который позволяет пользователю парить на умеренном расстоянии над землей. Полезно для горных походов! Просто крадитесь в воздухе во время падения (или прыгая), чтобы воспарить. Также немного уменьшает урон от падения, пока надет."
+    },
+    {
+      "type": "ars_nouveau:apparatus_recipe",
+      "recipe": "ars_nouveau:belt_of_levitation"
+    }
+  ]
+}

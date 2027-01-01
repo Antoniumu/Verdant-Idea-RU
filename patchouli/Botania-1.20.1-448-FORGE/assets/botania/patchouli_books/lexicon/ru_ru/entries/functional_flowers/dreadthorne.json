@@ -1,0 +1,20 @@
+{
+  "name": "Страшношип",
+  "category": "botania:functional_flowers",
+  "icon": "botania:dreadthorn",
+  "advancement": "botania:main/mana_pool_pickup_lexicon",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Страшношип$(0) — это чуть более специализированный аналог $(l:functional_flowers/bellethorne)$(item)Звоношипа$(0)$(/l): вместо того чтобы вредить $(o)всем$() существам рядом, он вредит только $(thing)взрослым животным$(0)."
+    },
+    {
+      "type": "botania:petal_apothecary",
+      "text": "$(o)Такой у него модус операнди$().",
+      "recipe": "botania:petal_apothecary/dreadthorn"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "botania:floating_dreadthorn": 1
+  }
+}

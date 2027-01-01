@@ -1,0 +1,17 @@
+{
+  "name": "Амулет перистого облака",
+  "category": "botania:baubles",
+  "icon": "botania:cloud_pendant",
+  "advancement": "botania:main/mana_pool_pickup_lexicon",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Амулет перистого облака$(0) — это $(thing)безделушка$(0), которую можно носить в слоте $(thing)амулета$(0).$(p)Его владелец получает способность к $(thing)двойному прыжку$(0): второй прыжок полностью гасит вертикальную скорость (а значит, и урон) от падения."
+    },
+    {
+      "type": "crafting",
+      "text": "Это всё в облаке",
+      "recipe": "botania:cloud_pendant"
+    }
+  ]
+}

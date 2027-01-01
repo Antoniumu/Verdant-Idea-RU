@@ -1,0 +1,18 @@
+{
+  "name": "Творец созвездий",
+  "category": "botania:misc",
+  "icon": "botania:starfield",
+  "entry_color": "aa00",
+  "advancement": "botania:main/elf_lexicon_pickup",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Творец созвездий$(0) делает то, что вы видите из названия. Выпуская эльфийскую энергию в воздух, он, если размещен в мире, в ночное время будет создавать звездное небо, которое простирается на большое расстояние."
+    },
+    {
+      "type": "crafting",
+      "text": "Блести и сверкай",
+      "recipe": "botania:starfield"
+    }
+  ]
+}

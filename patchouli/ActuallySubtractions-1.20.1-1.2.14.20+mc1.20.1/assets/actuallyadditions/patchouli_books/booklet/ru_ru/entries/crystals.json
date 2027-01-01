@@ -1,0 +1,101 @@
+{
+  "category": "actuallyadditions:getting_started",
+  "icon": "actuallyadditions:booklet",
+  "name": "Кристаллы и реконструктор",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "<item>Атомный реконструктор<r> используется для создания <item>кристаллов<r>, которые являются основными ингридиентами в <imp>Actually Additions<r>. <n>До тех пор, пока в нём есть достаточно энергии, он способен выстреливать лазером. <tifisgrin>Когда лазер попадает по блоку<r>, он превращает предметы и блоки на пути лазера, если они могут быть превращены. <n>При выстреле из лазера, он тратит <imp><rf> CF<r>, затраты на лазер зависят от количества превращаемых предметов."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Бывают различные типы <item>линз<r> которы могут быть установлен на реконструктор, меняющие стандартное поведение данного и способные творить уникальные вещи. <n>Посмотрите <imp>Отдел реконструкции<r> в буклетах <imp>для дополнительной информации<r>. <n>При нажатии ПКМ с <item>красным факелом<r> в руках, он поменяет режим или <imp>будет отключен<r> или <imp>будет реагировать на пульсирующие сигналы красного камня<r>."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "В рецептах не указаны линзы <imp>которые не могут быть использованы<r>."
+    },
+    {
+      "type": "patchouli:image",
+      "border": false,
+      "images": [
+        "actuallyadditions:textures/gui/booklet/page_atomic_reconstructor.png"
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Когда вы создаете много предметов, скорее всего вы хотите найти способ <imp>автоматизировать данный процесс<r>. <n>Для этого есть простой способ: <n>Поставьте <item>атомный реконструктор<r> напротив <item>точного выбрасывателя<r> (чтобы найти его, посмотрите главу <imp>Все предметы<r>!). <n>Следующим поставьте <item>диапазонный собиратель<r> в области рядом и добавьте превращаемые предметы в белый список. <n>Теперь вы можете класть предметы в выбрасыватель и они автоматически будут превращаться в необходимый для вас ресурс!"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "actuallyadditions:atomic_reconstructor",
+      "text": "<n><n><n><i>Молекулярный трансформилятор"
+    },
+    {
+      "type": "actuallyadditions:reconstructor",
+      "recipe": "actuallyadditions:laser/crystalize_restonia_crystal_block",
+      "recipe2": "actuallyadditions:laser/crystalize_restonia_crystal",
+      "text": "Рецепт атомного реконструктора"
+    },
+    {
+      "type": "actuallyadditions:reconstructor",
+      "recipe": "actuallyadditions:laser/crystalize_palis_crystal_block",
+      "recipe2": "actuallyadditions:laser/crystalize_palis_crystal",
+      "text": "Рецепт атомного реконструктора"
+    },
+    {
+      "type": "actuallyadditions:reconstructor",
+      "recipe": "actuallyadditions:laser/crystalize_diamatine_crystal_block",
+      "recipe2": "actuallyadditions:laser/crystalize_diamatine_crystal",
+      "text": "Рецепт атомного реконструктора"
+    },
+    {
+      "type": "actuallyadditions:reconstructor",
+      "recipe": "actuallyadditions:laser/crystalize_void_crystal_block",
+      "recipe2": "actuallyadditions:laser/crystalize_void_crystal",
+      "text": "Рецепт атомного реконструктора"
+    },
+    {
+      "type": "actuallyadditions:reconstructor",
+      "recipe": "actuallyadditions:laser/crystalize_emeradic_crystal_block",
+      "recipe2": "actuallyadditions:laser/crystalize_emeradic_crystal",
+      "text": "Рецепт атомного реконструктора"
+    },
+    {
+      "type": "actuallyadditions:reconstructor",
+      "recipe": "actuallyadditions:laser/crystalize_enori_crystal_block",
+      "recipe2": "actuallyadditions:laser/crystalize_enori_crystal",
+      "text": "Рецепт атомного реконструктора"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "actuallyadditions:decompress/restonia_crystal",
+      "recipe2": "actuallyadditions:compress/restonia_crystal_block"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "actuallyadditions:decompress/palis_crystal",
+      "recipe2": "actuallyadditions:compress/palis_crystal_block"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "actuallyadditions:decompress/diamatine_crystal",
+      "recipe2": "actuallyadditions:compress/diamatine_crystal_block"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "actuallyadditions:decompress/void_crystal",
+      "recipe2": "actuallyadditions:compress/void_crystal_block"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "actuallyadditions:decompress/emeradic_crystal",
+      "recipe2": "actuallyadditions:compress/emeradic_crystal_block"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "actuallyadditions:decompress/enori_crystal",
+      "recipe2": "actuallyadditions:compress/enori_crystal_block"
+    }
+  ]
+}

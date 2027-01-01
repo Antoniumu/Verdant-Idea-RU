@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_2",
+  "icon": "ars_nouveau:glyph_grow",
+  "name": "Выращивание",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вызывает ускорение роста растений, как если бы они были обработаны костной мукой."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_grow"
+    }
+  ],
+  "sortnum": 2
+}

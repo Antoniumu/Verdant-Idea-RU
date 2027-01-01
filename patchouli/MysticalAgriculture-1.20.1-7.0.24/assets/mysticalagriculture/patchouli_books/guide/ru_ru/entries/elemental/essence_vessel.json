@@ -1,0 +1,17 @@
+{
+  "name": "Сосуд для эссенции",
+  "category": "mysticalagriculture:elemental",
+  "icon": "mysticalagriculture:essence_vessel",
+  "sortnum": 152,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Сосуды для эссенции используются в структуре $(l:elemental/awakening_altar)Алтаря пробуждения$() для хранения стихийных эссенций, необходимых для создания предметов. Каждый сосуд может хранить до 40 единиц одной стихийной эссенции."
+    },
+    {
+      "type": "crafting",
+      "title": "Создание",
+      "recipe": "mysticalagriculture:essence_vessel"
+    }
+  ]
+}

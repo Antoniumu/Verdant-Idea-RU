@@ -1,0 +1,57 @@
+{
+  "name": "Чистая Маргаритка",
+  "category": "botania:basics",
+  "icon": "botania:pure_daisy",
+  "priority": true,
+  "advancement": "botania:main/flower_pickup_lexicon",
+  "turnin": "botania:main/pure_daisy_pickup",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Чистая Маргаритка$(0) - это не только самый первый, но и самый важный цветок для ботаника.$(p)Этот цветок, как показано на след. странице, будет очищать и превращать стоящие вплотную блоки $(item)Дерева$(0) и $(item)Камня$(0) в их очищенные версии: $(item)Жизнедерево$(0) и $(item)Жизнекамень$(0), которые потом пригодятся Вам для создании многих вещей."
+    },
+    {
+      "type": "image",
+      "text": "Просто дайте ей $(thing)минуту$(0) или около того...",
+      "images": [
+        "botania:textures/gui/entries/pure_daisy.png"
+      ]
+    },
+    {
+      "type": "crafting",
+      "text": "$(item)Жизнедерево$(0) можно переделать в ветки",
+      "recipe": "botania:livingwood_twig"
+    },
+    {
+      "type": "text",
+      "text": "Несколько других блоков тоже можно очистить, поставив их вокруг цветка. Хотя они не столь уникальны и незаменимы, как живые блоки, эти рецепты всё равно бывают полезны.$(p)$(item)Адский камень$(0) очищается в $(item)булыжник$(0), $(item)песок душ$(0) — в $(item)песок$(0), $(l:misc/blaze_block)Светильник ифрита$(/l) — в $(item)обсидиан$(0), $(item)вода$(0) — в $(item)снег$(0), $(item)лёд$(0) — в $(item)плотный лёд$(0), $(item)плотный лёд$(0) — в $(item)синий лёд$(0), а $(item)камень Края$(0) — в $(item)булыжный глубинный сланец$(0) (при этом выделяется небольшое облачко $(l:ender/ender_air)воздуха Края$(/l))."
+    },
+    {
+      "type": "botania:petal_apothecary",
+      "text": "Белый лист бумаги для начала ваших приключений",
+      "recipe": "botania:petal_apothecary/pure_daisy"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "botania:floating_pure_daisy": 1,
+    "botania:livingrock": 1,
+    "botania:livingrock_wall": 1,
+    "botania:livingrock_stairs": 1,
+    "botania:livingrock_slab": 1,
+    "botania:livingwood": 1,
+    "botania:livingwood_log": 1,
+    "botania:stripped_livingwood_slab": 1,
+    "botania:livingwood_slab": 1,
+    "botania:livingwood_stairs": 1,
+    "botania:livingwood_wall": 1,
+    "botania:stripped_livingwood_log": 1,
+    "botania:stripped_livingwood_wall": 1,
+    "botania:stripped_livingwood": 1,
+    "botania:stripped_livingwood_stairs": 1,
+    "minecraft:cobblestone": 3,
+    "minecraft:snow_block": 3,
+    "minecraft:packed_ice": 3,
+    "minecraft:blue_ice": 3,
+    "minecraft:obsidian": 3
+  }
+}

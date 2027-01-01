@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_2",
+  "icon": "ars_nouveau:glyph_dampen",
+  "name": "Ослабление",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Уменьшает силу большинства заклинаний. Немного снижает стоимость маны, но не ниже 0."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_dampen"
+    }
+  ],
+  "sortnum": 3
+}

@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_2",
+  "icon": "ars_nouveau:glyph_ender_inventory",
+  "name": "Эндер-инвентарь",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Открывает ваш личный инвентарь эндер-сундука из любого места."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_ender_inventory"
+    }
+  ],
+  "sortnum": 2
+}

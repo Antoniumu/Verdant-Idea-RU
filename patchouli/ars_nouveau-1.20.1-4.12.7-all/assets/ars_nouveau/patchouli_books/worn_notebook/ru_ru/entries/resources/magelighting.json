@@ -1,0 +1,25 @@
+{
+  "category": "ars_nouveau:resources",
+  "icon": "ars_nouveau:magelight_torch",
+  "name": "Магический факел",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Декоративные светильники. Чтобы зажечь, бросьте Свет на бра. Цвет пламени соответствует цвету вашего заклинания. Факел магического света на стене может менять направление своего пламени, взаимодействуя с ним. Используйте Touch или Projectile Sensitive, чтобы нацелить бра."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:sconce",
+      "recipe2": "ars_nouveau:sourcestone_sconce"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:polished_sconce",
+      "recipe2": "ars_nouveau:archwood_sconce"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:magelight_torch"
+    }
+  ]
+}

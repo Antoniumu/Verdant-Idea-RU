@@ -1,0 +1,15 @@
+{
+  "category": "ars_nouveau:rituals",
+  "icon": "ars_nouveau:ritual_warping",
+  "name": "Варп",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Телепортирует все близлежащие сущности в место, указанное в Варп-свитке. Перед началом ритуала вы должны дополнить его Варп-свитком."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:ritual_warping"
+    }
+  ]
+}

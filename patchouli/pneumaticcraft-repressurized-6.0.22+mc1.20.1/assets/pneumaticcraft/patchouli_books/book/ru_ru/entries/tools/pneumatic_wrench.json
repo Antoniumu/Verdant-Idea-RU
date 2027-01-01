@@ -1,0 +1,21 @@
+{
+ "name": "Гаечный пневмоключ",
+ "icon": "pneumaticcraft:pneumatic_wrench",
+ "category": "pneumaticcraft:tools",
+ "advancement": "pneumaticcraft:pressure_tube",
+ "pages": [
+  {
+   "type": "text",
+   "text": "Гаечный пневмоключ — это $(thing)гаечный ключ/$ для $(pncr). Его можно использовать для самых разных задач, включая:$(p)$(li)$(thing)Правый клик/$ по ванильным и модовым блокам, чтобы поворачивать их$(li)$(thing)Shift+Правый клик/$ по машинам $(pncr), чтобы выбросить их как предметы, сохранив сохранённые улучшения и воздух в машине."
+  },
+  {
+   "type": "text",
+   "text": "$(li)$(thing)Правый клик/$ по $(l:base_concepts/drones)Дронам/$, чтобы разобрать их, выбросив как предмет.$(li)$(thing)Правый клик/$ по $(l:tubes/pressure_tubes)Напорным трубам/$, чтобы закрыть или вновь открыть участки и изолировать их друг от друга.$(p)$(item)Гаечный пневмоключ/$ перед использованием нужно накачать в $(l:machines/charging_station)Станции заправки/$."
+  },
+  {
+   "type": "crafting",
+   "text": "Создание Гаечного пневмоключа",
+   "recipe": "pneumaticcraft:pneumatic_wrench"
+  }
+ ]
+}

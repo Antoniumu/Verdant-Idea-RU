@@ -1,0 +1,19 @@
+{
+  "name": "Виджет «Условие - Жидкость»",
+  "icon": "pneumaticcraft:textures/progwidgets/condition_liquid_inventory_piece.png",
+  "category": "pneumaticcraft:widget_cond",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Это виджет $(l:programming/conditions)условия/$.$(p)Виджет $(thing)«Условие - Жидкость»/$ позволяет (дистанционно) проверять резервуар(ы) или блоки жидкости в подключённом виджете $(l:programming/area)«Область»/$ на определённое количество жидкости. Он будет подсчитывать только жидкость, разрешённую подключённым виджетом $(l:programming/liquid_filter)жидкостного фильтра/$ (если фильтр не подключён, разрешена любая жидкость)."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/condition_liquid_inventory_piece.png"
+      ],
+      "text": "$(italic)Виджет «Условие - Жидкость»/$"
+    }
+  ]
+}

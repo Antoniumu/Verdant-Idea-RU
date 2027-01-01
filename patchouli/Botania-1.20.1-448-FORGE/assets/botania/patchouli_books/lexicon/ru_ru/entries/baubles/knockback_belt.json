@@ -1,0 +1,17 @@
+{
+  "name": "Тектонический пояс",
+  "category": "botania:baubles",
+  "icon": "botania:knockback_belt",
+  "advancement": "botania:main/mana_pool_pickup_lexicon",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Используя (относительную) стабильность тектонических сил, $(item)Тектонический пояс$(0) полностью отменяет любое $(thing)отбрасывание$(0), применяемое к владельцу внешними атаками, и всю отдачу от $(l:tools/mana_blaster)$(item)Излучателя маны$(0)$(/l)."
+    },
+    {
+      "type": "crafting",
+      "text": "Стив, которого нельзя сдвинуть с места",
+      "recipe": "botania:knockback_belt"
+    }
+  ]
+}

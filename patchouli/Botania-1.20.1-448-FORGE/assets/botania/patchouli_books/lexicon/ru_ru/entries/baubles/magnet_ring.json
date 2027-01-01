@@ -1,0 +1,23 @@
+{
+  "name": "Кольцо магнетизма",
+  "category": "botania:baubles",
+  "icon": "botania:magnet_ring",
+  "advancement": "botania:main/mana_pool_pickup_lexicon",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(l:mana/lens)$(item)Линза магнетизма$(0)$(/l) на кольце из $(item)Манастали$(0) даёт $(item)Кольцо магнетизма$(0), которое притягивает близлежащие предметы, заставляя их плыть к владельцу. Кольцо отключается, когда его пользователь крадётся, или когда он находится в зоне действия $(l:functional_flowers/solegnolia)$(item)Солнегнолии$(0)$(/l). Учтите: брошенный предмет не притянется кольцом владельца в течение нескольких секунд (чтобы не мешать цели этого броска)."
+    },
+    {
+      "type": "crafting",
+      "text": "Как оно работает?",
+      "recipe": "botania:magnet_ring"
+    },
+    {
+      "type": "crafting",
+      "text": "Улучшение кольца для увеличения зоны действия",
+      "recipe": "botania:magnet_ring_greater",
+      "advancement": "botania:main/terrasteel_pickup_lexicon"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "key.lightoverlay.category": "Подсветка освещённости",
+  "key.lightoverlay.enable_overlay": "Переключить подсветку освещённости",
+  "description.lightoverlay.caching": "Кэширование рекомендуется, если дальность превышает 16 или если вы играете на слабом компьютере.",
+  "config.lightoverlay.general": "Общие",
+  "config.lightoverlay.reach": "Дальность:",
+  "config.lightoverlay.caching": "Кэширование:",
+  "config.lightoverlay.crossLevel": "Уровень света:",
+  "config.lightoverlay.secondaryLevel": "Вторичный уровень света:",
+  "config.lightoverlay.showNumber": "Показывать число вместо:",
+  "config.lightoverlay.smoothLines": "Плавные линии:",
+  "config.lightoverlay.underwater": "Показывать под водой:",
+  "config.lightoverlay.lineWidth": "Ширина линий:",
+  "config.lightoverlay.yellowColor": "Жёлтый цвет:",
+  "config.lightoverlay.secondaryColor": "Вторичный цвет:",
+  "config.lightoverlay.redColor": "Красный цвет:",
+  "config.lightoverlay.invalidColor": "Недопустимый цвет",
+  "config.lightoverlay.mushroom": "Показывать в грибных биомах:",
+  "config.lightoverlay.useListWhileCaching": "Использовать glList при кэшировании:"
+}

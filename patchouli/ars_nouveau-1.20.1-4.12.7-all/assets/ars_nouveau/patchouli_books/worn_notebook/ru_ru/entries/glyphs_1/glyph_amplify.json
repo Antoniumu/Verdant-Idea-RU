@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_1",
+  "icon": "ars_nouveau:glyph_amplify",
+  "name": "Усиление",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Суммарно увеличивает силу большинства эффектов заклинаний. Может увеличить уровень сбора с Разрушением и увеличит урон от заклинаний."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_amplify"
+    }
+  ],
+  "sortnum": 3
+}

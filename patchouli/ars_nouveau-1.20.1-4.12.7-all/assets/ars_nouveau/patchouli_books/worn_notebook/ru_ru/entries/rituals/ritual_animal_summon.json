@@ -1,0 +1,15 @@
+{
+  "category": "ars_nouveau:rituals",
+  "icon": "ars_nouveau:ritual_animal_summon",
+  "name": "Призыв животных",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Призывает случайное разнообразие диких животных, обитающих в биоме, в котором он находится."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:ritual_animal_summon"
+    }
+  ]
+}

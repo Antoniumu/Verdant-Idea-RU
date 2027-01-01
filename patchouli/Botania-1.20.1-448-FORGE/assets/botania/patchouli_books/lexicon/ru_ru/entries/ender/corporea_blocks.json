@@ -1,0 +1,33 @@
+{
+  "name": "Декор хранилища",
+  "category": "botania:ender",
+  "icon": "botania:corporea_block",
+  "entry_color": "aa00",
+  "advancement": "botania:main/elf_lexicon_pickup",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Обычные $(thing)Кирпичи из жизнекамня$(0) можно объединить с $(thing)Искрой Хранилища$(0), чтобы создать декоративные блоки. Эти блоки, помимо украшения, обладают уникальным свойством: они могут поддерживать $(thing)Искры Хранилища$(0) над собой, даже не имея инвентаря. Таким образом, они могут использоваться как дешевый и безлаговый способ расширения вашей сети $(thing)Хранилища$(0) на большие расстояния."
+    },
+    {
+      "type": "crafting",
+      "recipe": "botania:corporea_block",
+      "recipe2": "botania:corporea_slab"
+    },
+    {
+      "type": "crafting",
+      "recipe": "botania:corporea_stairs",
+      "recipe2": "botania:corporea_brick"
+    },
+    {
+      "type": "crafting",
+      "recipe": "botania:corporea_brick_slab",
+      "recipe2": "botania:corporea_brick_stairs"
+    },
+    {
+      "type": "crafting",
+      "text": "Бестелесный",
+      "recipe": "botania:corporea_brick_wall"
+    }
+  ]
+}

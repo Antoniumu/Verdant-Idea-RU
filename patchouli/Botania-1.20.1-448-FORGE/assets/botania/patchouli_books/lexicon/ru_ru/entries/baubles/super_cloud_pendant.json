@@ -1,0 +1,18 @@
+{
+  "name": "Амулет нимба",
+  "category": "botania:baubles",
+  "icon": "botania:super_cloud_pendant",
+  "entry_color": "aa00",
+  "advancement": "botania:main/elf_lexicon_pickup",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Амулет нимба$(0) — улучшенная форма $(l:baubles/cloud_pendant)$(item)Амулета перистого облака$(0)$(/l). Наполненный силой $(l:alfhomancy/gaia_ritual)$(item)Духов Гайи$(0)$(/l), он позволяет владельцу делать $(thing)тройной прыжок$(0)."
+    },
+    {
+      "type": "crafting",
+      "text": "Магия > Физика",
+      "recipe": "botania:super_cloud_pendant"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Соулиевый кинжал",
+  "category": "mysticalagriculture:souls",
+  "icon": "mysticalagriculture:soulium_dagger",
+  "sortnum": 103,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Соулиевый кинжал используется для сбора душ с мобов. Эти души собираются с помощью $(l:souls/soul_jars)банок для душ$(). Души собираются убийством мобов соулиевым кинжалом. $(br2)Соулиевый кинжал можно улучшать с помощью $(l:basics/infusion_altar)Алтаря наполнения$(), повышая эффективность сбора душ."
+    },
+    {
+      "type": "crafting",
+      "title": "Создание",
+      "recipe": "mysticalagriculture:soulium_dagger"
+    },
+    {
+      "type": "spotlight",
+      "item": "mysticalagriculture:passive_soulium_dagger",
+      "text": "Соулиевый кинжал с настройкой на мирных мобов даёт дополнительные +50% душ с мирных мобов."
+    },
+    {
+      "type": "spotlight",
+      "item": "mysticalagriculture:hostile_soulium_dagger",
+      "text": "Соулиевый кинжал с настройкой на враждебных мобов даёт дополнительные +50% душ с враждебных мобов."
+    }
+  ]
+}

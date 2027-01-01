@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_2",
+  "icon": "ars_nouveau:glyph_infuse",
+  "name": "Впитывание",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Пропитывает цель зельем из вашей фляги или имеющихся у вас зелий. Потребляет зелье."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_infuse"
+    }
+  ],
+  "sortnum": 2
+}

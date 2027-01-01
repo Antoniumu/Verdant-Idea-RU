@@ -1,0 +1,29 @@
+{
+  "name": "Цветки волкобоя",
+  "icon": "enchanted:textures/item/wolfsbane_flower.png",
+  "category": "enchanted:common_plants",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Аконит, более известный как волкобой, — это название многих цветущих растений, произрастающих в горных районах Европы, Северной Америки и Азии.$(br2)Корни волкобоя содержат большое количество аконитина — мощного нейротоксина и кардиотоксина.$(br2)$(bold)Получение:$()$(br)Известно, что выпадает из высокой травы"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "enable_visualize": false,
+      "multiblock": {
+        "mapping": {
+          "0": "enchanted:wolfsbane[age=4]"
+        },
+        "pattern": [
+          [
+            "0"
+          ],
+          [
+            " "
+          ]
+        ]
+      }
+    }
+  ],
+  "read_by_default": true
+}

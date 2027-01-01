@@ -1,0 +1,16 @@
+{
+  "name": "Автоматический карьер",
+  "category": "botania:challenges",
+  "icon": "minecraft:diamond_pickaxe",
+  "read_by_default": true,
+  "advancement": "botania:main/mana_pool_pickup_lexicon",
+  "entry_color": "aa00aa",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "quest",
+      "title": "Автоматический карьер",
+      "text": "Создайте копающий карьер, который раскапывает руды и подземные камни. Он должен выкапывать куски земли и выводить все добытые ресурсы, сортируя их. Бонусные баллы, если он может автоматически перемещаться после того, как он 'разобрался' с областью."
+    }
+  ]
+}

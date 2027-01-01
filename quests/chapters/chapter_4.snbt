@@ -1,0 +1,1027 @@
+{
+	default_hide_dependency_lines: false
+	default_min_width: 250
+	default_quest_shape: ""
+	filename: "chapter_4"
+	group: "588E31E1F63967F1"
+	icon: "wasteland:verdant_essence"
+	id: "2A53D6C2B5B4CAC4"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["7206BF3CB73BECE8"]
+			description: [
+				"После всей этой инженерной работы вы наконец сможете воссоздать самое современное оборудование."
+				""
+				"&6Металлургический наполнитель&r — первая часть современной переработки."
+			]
+			entity_vis_size: 1.0f
+			id: "2D9B18AE4AABF2CD"
+			rewards: [{
+				id: "593FBDC42DE5D4E4"
+				item: "mekanism:metallurgic_infuser"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0E40ADAFECFB267C"
+				item: "mekanism:metallurgic_infuser"
+				type: "item"
+			}]
+			title: "Передовые технологии"
+			x: -2.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2D9B18AE4AABF2CD"]
+			description: ["Базовый компонент многих современных машин."]
+			entity_vis_size: 1.0f
+			id: "333E731A1D9FC6E5"
+			rewards: [{
+				count: 16
+				id: "09905DA5E0FDCD70"
+				item: "thermal:steel_plate"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1EAF7D1B96FDD107"
+				item: "mekanism:steel_casing"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2D9B18AE4AABF2CD"]
+			description: [
+				"У многих высококлассных машин есть &6более высокие уровни&r, которые дают &aбольше слотов обработки&r."
+				""
+				"Улучшенные машины можно скрафтить, но &6установщики уровня&r позволяют улучшать их, даже когда они уже установлены и работают!"
+			]
+			entity_vis_size: 1.0f
+			id: "5C09159775734D0F"
+			optional: true
+			rewards: [{
+				id: "205485A8349DDBB7"
+				item: "mekanism:advanced_tier_installer"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7F1B2871086F8ABD"
+				item: "mekanism:basic_tier_installer"
+				type: "item"
+			}]
+			title: "Лучшая установка уровня"
+			x: -2.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["333E731A1D9FC6E5"]
+			description: ["&6Камера обогащения&r даёт множество рецептов переработки."]
+			entity_vis_size: 1.0f
+			id: "1BC8BC9E122F713E"
+			rewards: [{
+				id: "1695A685646B1D48"
+				item: "mekanism:steel_casing"
+				type: "item"
+			}]
+			tasks: [{
+				id: "254AD635238895DF"
+				item: "mekanism:enrichment_chamber"
+				type: "item"
+			}]
+			title: "Обогащение"
+			x: -2.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1BC8BC9E122F713E"]
+			description: ["Сложные процессы часто требуют &3кислорода&r и &3водорода&r. &6Электролитический сепаратор&r способен разделять воду на составляющие её &aэлементы&r!"]
+			entity_vis_size: 1.0f
+			id: "4785A9AFD84C5BE3"
+			rewards: [{
+				id: "32317A6A1D75C0E3"
+				item: "mekanism:steel_casing"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5E6DF4EBEFF603E3"
+				item: "mekanism:electrolytic_separator"
+				type: "item"
+			}]
+			title: "Разделение"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["333E731A1D9FC6E5"]
+			description: ["Ещё одна &6энергетическая плавильня&r, хотя её можно улучшать куда сильнее."]
+			entity_vis_size: 1.0f
+			id: "0FCBFDECFD24A5BC"
+			optional: true
+			rewards: [{
+				id: "7AB9FB36C0576BC9"
+				item: "mekanism:steel_casing"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5F30F5D4B0E5DDC2"
+				item: "mekanism:energized_smelter"
+				type: "item"
+			}]
+			title: "Мощная плавильня"
+			x: -1.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4455A05DAB21337B"]
+			description: ["Субстрат, смешанный с расплавленным плотным пластиком и этиленом, даёт &6гранулы HDPE&r, которые можно &aспрессовать в листы&r."]
+			entity_vis_size: 1.0f
+			id: "308E96815535A016"
+			rewards: [{
+				count: 3
+				id: "36009D0030DCA176"
+				item: "mekanism:hdpe_sheet"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4DF07EF8F5B3940E"
+				item: "mekanism:hdpe_sheet"
+				type: "item"
+			}]
+			title: "Полиэтилен высокой плотности"
+			x: 2.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["259749A489DA35FF"]
+			description: [
+				"&6Ядерные отходы&r не так плохи, как может показаться. Их можно переработать в &bполоний&r в солнечном нейтронном активаторе и в &3плутоний&r с помощью изотопной центрифуги."
+				""
+				"Оба этих элемента можно использовать в различных рецептах."
+			]
+			entity_vis_size: 1.0f
+			id: "38CBB6ED575405C3"
+			rewards: [{
+				count: 8
+				id: "64C23FC8A282FBD1"
+				item: "mekanism:hdpe_sheet"
+				type: "item"
+			}]
+			tasks: [{
+				id: "28866911185BAB54"
+				item: "mekanism:solar_neutron_activator"
+				type: "item"
+			}]
+			title: "Обращение с отходами"
+			x: 1.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5F68529AB0469781"]
+			description: [
+				"&6Ядерный реактор деления&r нагревает воду до &bпара&r, который можно превратить в энергию в &6промышленной турбине&r."
+				""
+				"&cРеакторы ВЗОРВУТСЯ&r, если им не обеспечить &cдостаточно теплоносителя&r или когда &cне хватает места для пара&r."
+			]
+			entity_vis_size: 1.0f
+			icon: "mekanismgenerators:fission_reactor_casing"
+			id: "259749A489DA35FF"
+			rewards: [{
+				id: "1CC0140E34F8D89F"
+				item: "mekanism:reprocessed_fissile_fragment"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 24L
+					id: "559B7C3EAB37B903"
+					item: "mekanismgenerators:fission_reactor_casing"
+					type: "item"
+				}
+				{
+					id: "0224422927443035"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "mekanismgenerators:reactor_glass"
+								}
+								{
+									Count: 1b
+									id: "mekanismgenerators:fission_reactor_casing"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5E4C12BF4013E179"
+					item: { Count: 4, id: "mekanismgenerators:fission_reactor_port" }
+					type: "item"
+				}
+				{
+					id: "4E64485F8ACE90E4"
+					item: "mekanismgenerators:fission_fuel_assembly"
+					type: "item"
+				}
+				{
+					id: "4F2955B932509D46"
+					item: "mekanismgenerators:control_rod_assembly"
+					type: "item"
+				}
+			]
+			title: "Ядерная энергетика"
+			x: 0.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2EB13C13E068F47C"]
+			description: ["Последний этап создания ядерного топлива — обработка &aгексафторида урана&r в &6изотопной центрифуге&r."]
+			entity_vis_size: 1.0f
+			id: "5F68529AB0469781"
+			rewards: [{
+				id: "73ABF932FA12F73C"
+				item: "mekanism:steel_casing"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7D9A4D82690CE78F"
+				item: "mekanism:isotopic_centrifuge"
+				type: "item"
+			}]
+			title: "Ядерное топливо"
+			x: -0.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["259749A489DA35FF"]
+			description: [
+				"Важно хранить &6радиоактивные отходы&r в безопасном месте, где они смогут медленно &dраспадаться&r."
+				""
+				"К счастью, &6бочки для радиоактивных отходов&r именно для этого и нужны, и делаются они невероятно просто."
+			]
+			entity_vis_size: 1.0f
+			id: "291D1605EDD2B43B"
+			rewards: [{
+				count: 16
+				id: "295A285FE163F3C8"
+				item: "thermal:lead_ingot"
+				type: "item"
+			}]
+			tasks: [{
+				id: "10AE1AC7C3CDA973"
+				item: "mekanism:radioactive_waste_barrel"
+				type: "item"
+			}]
+			title: "Утилизация отходов"
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["05B1D39E63429641"]
+			description: ["&6Каноловый пресс&r потребляет энергию, чтобы создавать &aмасло канолы&r из канолы."]
+			entity_vis_size: 1.0f
+			id: "6F8D2F89331374EE"
+			rewards: [{
+				count: 8
+				id: "2C4314CD4B564352"
+				item: "actuallyadditions:canola"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1F23F5993CDE2CFF"
+				item: "actuallyadditions:canola_press"
+				type: "item"
+			}]
+			title: "Масло канолы"
+			x: -0.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6F8D2F89331374EE"]
+			description: ["&6Ферментирующую бочку&r можно использовать, чтобы медленно перерабатывать масло канолы в его &aпереработанный вариант&r."]
+			entity_vis_size: 1.0f
+			id: "5C4F20FC0114A214"
+			rewards: [{
+				count: 8
+				id: "328E9B57042317BD"
+				item: "actuallyadditions:canola"
+				type: "item"
+			}]
+			tasks: [{
+				id: "65F7D7D137114730"
+				item: "actuallyadditions:fermenting_barrel"
+				type: "item"
+			}]
+			title: "Ферментированная канола"
+			x: 0.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5C4F20FC0114A214"]
+			description: [
+				"Если бросить &6кристаллизованные семена канолы&r в &3переработанное масло канолы&r, оно превратится в &dкристаллизованное масло&r!"
+				""
+				"Аналогично, если бросить &6усиленные семена канолы&r в &dкристаллизованное масло&r, получится &aобогащённое масло&r."
+			]
+			entity_vis_size: 1.0f
+			icon: "actuallyadditions:empowered_canola_seed"
+			id: "11479EE774426F01"
+			rewards: [{
+				count: 16
+				id: "709F2A9BC80A064F"
+				item: "actuallyadditions:canola"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "4DA939F74DA86998"
+					item: "actuallyadditions:crystallized_canola_seed"
+					type: "item"
+				}
+				{
+					id: "727EB26EBFEDC1B7"
+					item: "actuallyadditions:empowered_canola_seed"
+					type: "item"
+				}
+				{
+					id: "3022CA69101DCD32"
+					item: "actuallyadditions:empowered_oil_bucket"
+					type: "item"
+				}
+			]
+			title: "Обогащённое масло"
+			x: 1.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["11479EE774426F01"]
+			description: [
+				"&6HDPE&r — более плотный и прочный &6вариант пластика&r. Из-за этого он требует большей обработки."
+				""
+				"Для создания гранул HDPE нужен &6субстрат&r, который можно создать из &aбиомассы&r, &3воды&r и &bводорода&r."
+			]
+			entity_vis_size: 1.0f
+			icon: "mekanism:substrate"
+			id: "4455A05DAB21337B"
+			rewards: [{
+				count: 16
+				id: "63CDF59507B9E817"
+				item: "actuallyadditions:canola"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "3EC2A03EF7336E61"
+					item: "mekanism:bio_fuel"
+					type: "item"
+				}
+				{
+					id: "04F7D2CFBDE4325F"
+					item: "mekanism:substrate"
+					type: "item"
+				}
+			]
+			title: "Субстрат HDPE"
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["4785A9AFD84C5BE3"]
+			description: [
+				"Для &6ядерного топлива&r нужно на удивление мало ингредиентов: всего лишь &3вода&r, &6сера&r, &bфлюорит&r и &aуран&r!"
+				""
+				"Сложнее всего построить подходящую перерабатывающую установку."
+			]
+			entity_vis_size: 1.0f
+			icon: "mekanism:reprocessed_fissile_fragment"
+			id: "2EB13C13E068F47C"
+			rewards: [{
+				count: 3
+				id: "6080CF19DC1D0686"
+				item: "mekanism:steel_casing"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "0062BC360B155FA3"
+					item: "immersiveengineering:ingot_uranium"
+					type: "item"
+				}
+				{
+					id: "468D325F55EBBB8A"
+					item: "mekanism:fluorite_gem"
+					type: "item"
+				}
+				{
+					id: "3477247665E6E1D2"
+					item: "thermal:sulfur_dust"
+					type: "item"
+				}
+			]
+			title: "Компоненты ядерного топлива"
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["61BDCE1A551CB82E"]
+			description: [
+				"В некоторых случаях одного источника может не хватить для впитывания. Если это так, придётся использовать несколько &6дополнительных предметов&r с магическими свойствами — они &6обязательно нужны&r. "
+				""
+				"Их можно разместить на &aаркановых пьедесталах&r прямо рядом с камерой впитывания."
+				""
+				"Предметы НЕ расходуются в процессе впитывания."
+			]
+			entity_vis_size: 1.0f
+			icon: "ars_nouveau:abjuration_essence"
+			id: "6EE6F89D49EA9D3B"
+			rewards: [{
+				count: 3
+				id: "0950A3F020644584"
+				item: "ars_nouveau:source_gem"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 3L
+					id: "73FF6A2BACD9511C"
+					item: "ars_nouveau:arcane_pedestal"
+					type: "item"
+				}
+				{
+					id: "08E4CF3CFAACCFE2"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "ars_nouveau:water_essence"
+								}
+								{
+									Count: 1b
+									id: "ars_nouveau:earth_essence"
+								}
+								{
+									Count: 1b
+									id: "ars_nouveau:air_essence"
+								}
+								{
+									Count: 1b
+									id: "ars_nouveau:conjuration_essence"
+								}
+								{
+									Count: 1b
+									id: "ars_nouveau:abjuration_essence"
+								}
+								{
+									Count: 1b
+									id: "ars_nouveau:fire_essence"
+								}
+								{
+									Count: 1b
+									id: "ars_nouveau:manipulation_essence"
+								}
+							]
+						}
+					}
+					title: "Любая аркановая эссенция"
+					type: "item"
+				}
+			]
+			title: "Добавки для впитывания"
+			x: -7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5223436D15C4F92C"]
+			description: [
+				"Камера впитывания способна наделять определённые предметы &dисточником&r."
+				""
+				"Хотя она способна накапливать источник из окружающей среды, налаживание надлежащего &6производства источника&r &aрезко ускорит&r процесс впитывания."
+			]
+			entity_vis_size: 1.0f
+			icon: "ars_nouveau:source_gem"
+			id: "61BDCE1A551CB82E"
+			rewards: [{
+				count: 3
+				id: "451331E1714D708C"
+				item: "ars_nouveau:source_gem"
+				type: "item"
+			}]
+			tasks: [
+				{
+					icon: "ars_nouveau:imbuement_chamber"
+					id: "6BBEA18439538431"
+					item: "ars_nouveau:imbuement_chamber"
+					type: "item"
+				}
+				{
+					id: "6C8D60CD230BA562"
+					item: "ars_nouveau:source_gem"
+					type: "item"
+				}
+			]
+			title: "Применение источника"
+			x: -7.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["34F091DCADD4FE5F"]
+			description: [
+				"&6Ритуальная жаровня&r — неотъемлемая часть &aаркановых ритуалов&r."
+				""
+				"Для всех аркановых ритуалов &6нужна скрижаль&r, которую нужно поместить &6на жаровню&r. Чтобы начать ритуал, &aнажмите ПКМ по жаровне&r &aпустой рукой&r."
+			]
+			entity_vis_size: 1.0f
+			id: "4355926178283E3F"
+			rewards: [{
+				count: 3
+				id: "4F4DF726BC05E0A4"
+				item: "ars_nouveau:source_gem"
+				type: "item"
+			}]
+			tasks: [{
+				id: "592DCC846AD5A5F9"
+				item: "ars_nouveau:ritual_brazier"
+				type: "item"
+			}]
+			title: "Готов к ритуалу"
+			x: -6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["4355926178283E3F"]
+			description: [
+				"&6Скрижаль пробуждения&r можно использовать, чтобы пробудить могущественных существ, например &dаметистового голема&r!"
+				""
+				"Аметистовые големы способны превращать аметистовые блоки в &aпрорастающий аметист&r, а также &aсобирать гроздья аметиста&r."
+				""
+				"Чтобы пробудить аметистового голема, рядом с ритуальной жаровней нужно разместить &6блок прорастающего аметиста&r. Этот блок &6будет расходоваться&r."
+			]
+			entity_vis_size: 1.0f
+			icon: "ars_nouveau:amethyst_golem_charm"
+			id: "09DD47A44825062A"
+			rewards: [{
+				count: 16
+				id: "15B75C21019FB17F"
+				item: "minecraft:amethyst_shard"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "5A1711BF6C991908"
+					item: "ars_nouveau:ritual_awakening"
+					type: "item"
+				}
+				{
+					id: "5624F314DF42D392"
+					item: {
+						Count: 1
+						id: "ars_nouveau:dominion_wand"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "037985D16F7CB955"
+					item: "ars_nouveau:amethyst_golem_charm"
+					type: "item"
+				}
+			]
+			title: "Естественным путём"
+			x: -5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6EE6F89D49EA9D3B"]
+			description: ["&6Чародейский аппарат&r с &6аркановым ядром&r прямо под ним работает почти так же, как камера впитывания, за исключением того, что &6предметы, размещённые&r на аркановых пьедесталах, &cбудут расходоваться&r."]
+			entity_vis_size: 1.0f
+			icon: "ars_nouveau:enchanting_apparatus"
+			id: "34F091DCADD4FE5F"
+			rewards: [{
+				count: 8
+				id: "00B689A59E043775"
+				item: "minecraft:amethyst_shard"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "33A8D3446B12F286"
+					item: "ars_nouveau:arcane_core"
+					type: "item"
+				}
+				{
+					id: "287B001F22DC9050"
+					item: "ars_nouveau:enchanting_apparatus"
+					type: "item"
+				}
+			]
+			title: "Аркановое чародейство"
+			x: -7.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5223436D15C4F92C"]
+			description: [
+				"&6Книги заклинаний&r позволяют создавать заклинания из &6глифов&r и применять их."
+				""
+				"Глифы можно разблокировать с помощью &aписарского стола&r."
+				""
+				"С книгой заклинаний посвящённого вам будут доступны только &6глифы 1-го уровня&r. Более высокие уровни откроются, когда вы &aулучшите свою книгу заклинаний&r."
+			]
+			entity_vis_size: 1.0f
+			icon: "ars_nouveau:novice_spell_book"
+			id: "5FDCC0825E3E2A99"
+			rewards: [{
+				id: "6C9504EF5AE86C7C"
+				item: "enchanted:attuned_stone"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "3DDA89DF65D3F75A"
+					item: "ars_nouveau:novice_spell_book"
+					type: "item"
+				}
+				{
+					id: "263DE2B38D8E411B"
+					item: "ars_nouveau:scribes_table"
+					type: "item"
+				}
+			]
+			title: "Создание заклинаний"
+			x: -7.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["4355926178283E3F"]
+			description: [
+				"&6Скрижаль призыва животных&r способна призывать животных, &aродных для биома&r, в котором проводится ритуал! "
+				""
+				"К сожалению, ни разрушенные, ни восстанавливающиеся биомы нельзя считать домом для каких-либо животных, но &6бросок определённого предмета&r в жаровню может привлечь некоторых магических существ: &dкость&r можно использовать, чтобы призвать &dдрыгма&r, &6золотые семена пастбища&r призовут &6звездоуха&r, а &aмшистый блок&r пригласит в окрестности &aвертявку&r!"
+			]
+			entity_vis_size: 1.0f
+			icon: {
+				Count: 1
+				id: "ars_nouveau:starbuncle_charm"
+				tag: { }
+			}
+			id: "29BFB12064D30BD9"
+			rewards: [{
+				count: 16
+				id: "32804730865B7AF8"
+				item: "minecraft:amethyst_shard"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1502403640A4F174"
+				item: "ars_nouveau:ritual_animal_summon"
+				type: "item"
+			}]
+			title: "Животные, а?"
+			x: -5.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5C8D1593612C3D1A"]
+			description: [
+				"После всей этой работы наконец может стать возможным полностью устранить последствия катастрофы."
+				""
+				"&aЭссенцию Verdant&r можно поместить во вкладку автоматизации улучшенного экостабилизатора, чтобы медленно превращать ближайшие биомы из разрушенного состояния в их &2зелёные варианты&r."
+			]
+			entity_vis_size: 1.0f
+			id: "3E645D5F929A8EA1"
+			rewards: [{
+				count: 8
+				id: "53E3DB5DDF849D08"
+				item: "wasteland:verdant_essence"
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "125ABEB345751CAC"
+				item: "wasteland:verdant_essence"
+				match_nbt: true
+				type: "item"
+				weak_nbt_match: true
+			}]
+			title: "Здесь всё заканчивается..."
+			x: -1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7263B138D91DE8F4"]
+			description: [
+				"&aЛягушки&r способны поедать &6маленьких магмовых кубов&r. Любопытно, что это позволяет им производить &6светящиеся лягушки&r."
+				""
+				"Тип создаваемой светящейся лягушки определяется биомом, в котором лягушка выросла из головастика."
+				""
+				"Светящиеся лягушки не только излучают свет — у них может быть &2куда большая ценность&r."
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:verdant_froglight"
+			id: "5C8D1593612C3D1A"
+			rewards: [{
+				id: "6642DBC4DF6DB6EF"
+				item: "minecraft:tadpole_bucket"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "75F260CCC7573E29"
+					item: "minecraft:ochre_froglight"
+					type: "item"
+				}
+				{
+					id: "643371687D6734D7"
+					item: "minecraft:pearlescent_froglight"
+					type: "item"
+				}
+				{
+					id: "17C464102D8E51A3"
+					item: "minecraft:verdant_froglight"
+					type: "item"
+				}
+			]
+			title: "Это... Зелёно!"
+			x: -2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["29BFB12064D30BD9"]
+			description: ["Если бросить &3шарик небесной слизи&r в жаровню перед ритуалом призыва животных, это может заинтересовать некоторых ещё живых земноводных."]
+			entity_vis_size: 1.0f
+			id: "7263B138D91DE8F4"
+			rewards: [{
+				count: 8
+				id: "6EF8061BFA4B0656"
+				item: "minecraft:slime_ball"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0684CB774B3919E3"
+				item: "minecraft:tadpole_bucket"
+				type: "item"
+			}]
+			title: "Икра лягушки"
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3F1BC26B5C5A7A61"]
+			description: [
+				"Казалось бы, вы уже нашли все уцелевшие растения, но каким-то образом &6нюхачи&r продолжают находить новые виды &aфруктов&r! "
+				""
+				"Эти фрукты можно использовать в &6лепестковом аптекаре&r, чтобы создавать разные &aсаженцы арчивуда&r."
+				""
+				"Саженцы арчивуда открывают путь к &6аркановой магии&r, которая может позволить вам творить &3мощные заклинания&r, а также добавит несколько новых возможностей автоматизации."
+			]
+			entity_vis_size: 1.0f
+			icon: "ars_nouveau:mendosteen_pod"
+			id: "5223436D15C4F92C"
+			rewards: [{
+				id: "7CF5AF4C2FB9F8A4"
+				item: "ars_nouveau:worn_notebook"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "7798CE77DF911356"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "ars_nouveau:frostaya_pod"
+								}
+								{
+									Count: 1b
+									id: "ars_nouveau:mendosteen_pod"
+								}
+								{
+									Count: 1b
+									id: "ars_nouveau:bastion_pod"
+								}
+								{
+									Count: 1b
+									id: "ars_nouveau:bombegranate_pod"
+								}
+							]
+						}
+					}
+					title: "Любой волшебный фрукт"
+					type: "item"
+				}
+				{
+					id: "45CCC1B04E1B399E"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "ars_nouveau:blue_archwood_sapling"
+								}
+								{
+									Count: 1b
+									id: "ars_nouveau:green_archwood_sapling"
+								}
+								{
+									Count: 1b
+									id: "ars_nouveau:purple_archwood_sapling"
+								}
+								{
+									Count: 1b
+									id: "ars_nouveau:red_archwood_sapling"
+								}
+							]
+						}
+					}
+					title: "Любой саженец арчивуда"
+					type: "item"
+				}
+			]
+			title: "Нюх-нюх"
+			x: -7.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6EE6F89D49EA9D3B"]
+			description: [
+				"Аркановой магии нужен &dисточник&r, который можно генерировать с помощью &aсочетаний источника&r."
+				""
+				"Если рецепт требует источник, кувшин с источником нужно разместить в пределах нескольких блоков."
+				""
+				"&7ПРИМЕЧАНИЕ: агрономическое сочетание сейчас НЕ работает с растущими культурами.&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "ars_nouveau:source_jar"
+			id: "61C02A4970F6BC5A"
+			rewards: [{
+				count: 8
+				id: "737DAAD313A8448E"
+				item: "minecraft:gold_ingot"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "7E645572CEE6CAB9"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "ars_nouveau:agronomic_sourcelink"
+								}
+								{
+									Count: 1b
+									id: "ars_nouveau:volcanic_sourcelink"
+								}
+								{
+									Count: 1b
+									id: "ars_nouveau:alchemical_sourcelink"
+								}
+								{
+									Count: 1b
+									id: "ars_nouveau:vitalic_sourcelink"
+								}
+								{
+									Count: 1b
+									id: "ars_nouveau:mycelial_sourcelink"
+								}
+							]
+						}
+					}
+					title: "Любое сочетание источника"
+					type: "item"
+				}
+				{
+					id: "7CB0F711C49B42FC"
+					item: "ars_nouveau:source_jar"
+					type: "item"
+				}
+			]
+			title: "Производство источника"
+			x: -8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7AE3F5F52BB39099"]
+			description: [
+				"&6Подозрительный песок&r, который откапывают подозрительные пчёлы в &3речных и океанских биомах&r, может содержать полезную добычу!"
+				""
+				"Стоит скрафтить &aкисть&r — кто знает, что там можно найти?"
+				""
+				"&7Совет: яйца нюхача вылупляются вдвое быстрее, когда лежат на мшистом блоке!&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:sniffer_egg"
+			id: "3F1BC26B5C5A7A61"
+			rewards: [{
+				id: "345E9769FF5372BD"
+				item: "minecraft:sniffer_egg"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "0F34C482695313D1"
+					item: {
+						Count: 1
+						id: "minecraft:brush"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3B6D81A98B2201E2"
+					item: "minecraft:sniffer_egg"
+					type: "item"
+				}
+			]
+			title: "Не только пчёлы?"
+			x: -8.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["71712B128F728BA3"]
+			description: [
+				"Когда-то полным-полно &6мусора&r плавало в &3реках и океанах&r. "
+				""
+				"Хотя сейчас его не так просто заметить, если снабдить &aдостаточно маленькую пчелу&r &aтщательно изготовленным визором&r, этого может хватить, чтобы откопать часть его."
+			]
+			entity_vis_size: 1.0f
+			id: "7AE3F5F52BB39099"
+			rewards: [{
+				id: "419C4A85A42EB002"
+				item: "kubejs:inconspicuous_visor"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2C5592FB2C68977B"
+				item: "kubejs:inconspicuous_visor"
+				type: "item"
+			}]
+			title: "Пчелиная наблюдательность"
+			x: -9.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3E645D5F929A8EA1"]
+			description: [
+				"Смеси — мощные предметы, которые можно использовать в &2полностью восстановленных частях Верхнего мира&r, чтобы менять биомы!"
+				""
+				"Смеси затрагивают область размером примерно 10x10 блоков и расходуются при использовании."
+			]
+			entity_vis_size: 1.0f
+			icon: {
+				Count: 1
+				id: "biomeblends:biome_blend"
+				tag: {
+					blend_type: "minecraft:cherry_grove"
+				}
+			}
+			id: "38D6FCB4CFF4DE0F"
+			rewards: [{
+				count: 32
+				id: "3B89BE9317C8AC02"
+				item: "wasteland:verdant_essence"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1328D10EA13AA7FD"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [{
+							Count: 1b
+							id: "biomeblends:biome_blend"
+						}]
+					}
+				}
+				match_nbt: false
+				title: "Любая смесь"
+				type: "item"
+			}]
+			title: "Смешение реальности"
+			x: 0.5d
+			y: 2.0d
+		}
+	]
+	title: "Снова за дело"
+}

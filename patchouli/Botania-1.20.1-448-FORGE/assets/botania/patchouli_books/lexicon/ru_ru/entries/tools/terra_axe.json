@@ -1,0 +1,17 @@
+{
+  "name": "Терратопор",
+  "category": "botania:tools",
+  "icon": "botania:terra_axe",
+  "advancement": "botania:main/terrasteel_pickup_lexicon",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Топор из террастали$(0) — это секира высочайшего качества, достижимого только с помощью $(l:basics/terrasteel)$(item)Террастали$(0)$(/l). Он может свалить целое дерево за раз, используя $(thing)ману$(0), чтобы одним махом разрубить все его брёвна и листья.$(p)Он не сделает этого, пока его пользователь приседает или имеет $(l:tools/temperance_stone)$(item)Камень сдержанности$(0)$(/l)."
+    },
+    {
+      "type": "crafting",
+      "text": "ЛЕСАААААААА",
+      "recipe": "botania:terra_axe"
+    }
+  ]
+}

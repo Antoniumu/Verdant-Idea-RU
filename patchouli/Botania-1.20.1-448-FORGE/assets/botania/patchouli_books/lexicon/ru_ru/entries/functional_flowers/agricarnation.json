@@ -1,0 +1,20 @@
+{
+  "name": "Агрогвоздика",
+  "category": "botania:functional_flowers",
+  "icon": "botania:agricarnation",
+  "advancement": "botania:main/runic_altar_pickup",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Медленный рост растений - это главная причина невозможности накормить толпу игроков. $(item)Агрогвоздика$(0) - цветок, который превращает $(thing)ману$(0) в натуральное удобрение, вызывающее ускоренный рост растений на ближайших грядках."
+    },
+    {
+      "type": "botania:petal_apothecary",
+      "text": "$(o)Grandola Vila Morena$()...",
+      "recipe": "botania:petal_apothecary/agricarnation"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "botania:floating_agricarnation": 1
+  }
+}

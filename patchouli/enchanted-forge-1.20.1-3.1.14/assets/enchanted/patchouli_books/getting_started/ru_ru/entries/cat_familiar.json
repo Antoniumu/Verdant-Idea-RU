@@ -1,0 +1,18 @@
+{
+  "name": "Кошка",
+  "icon": "enchanted:textures/patchouli/black_cat.png",
+  "category": "enchanted:familiars",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Кошки — самый распространённый фамильяр, которого можно встретить у ведьм. Кошка-фамильяр усиливает проклятия и их снятие.$(br2)Кошек можно найти и приручить в деревнях и болотных хижинах."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "enchanted:textures/patchouli/black_cat.png"
+      ]
+    }
+  ],
+  "read_by_default": true
+}

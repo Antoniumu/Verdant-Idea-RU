@@ -1,0 +1,16 @@
+{
+  "name": "Система Спектролиса",
+  "category": "botania:challenges",
+  "icon": "botania:spectrolus",
+  "read_by_default": true,
+  "advancement": "botania:main/mana_pool_pickup_lexicon",
+  "entry_color": "aa0000",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "quest",
+      "title": "Система Спектролиса",
+      "text": "Создайте систему, которая питает $(l:generating_flowers/spectrolus)Спектролис$(/l), генерируя ману. Помимо сырой маны, никакие предметы не могут вводиться вне системы. Бонусные очки, если он работает с эффективностью 100%, никогда не теряя ни одной шерсти."
+    }
+  ]
+}

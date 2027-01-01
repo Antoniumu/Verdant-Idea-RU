@@ -1,0 +1,28 @@
+{
+ "name": "Глицерин",
+ "icon": "pneumaticcraft:glycerol",
+ "category": "pneumaticcraft:renewables",
+ "advancement": "pneumaticcraft:ethanol",
+ "pages": [
+  {
+   "type": "text",
+   "text": "$(thing)Глицерин/$ — побочный продукт производства $(l:renewables/biodiesel)Биодизеля/$, но на деле это довольно полезное вещество само по себе. Его применение подробно описано на следующих страницах."
+  },
+  {
+   "type": "crafting",
+   "recipe": "pneumaticcraft:bandage",
+   "text": "$(thing)Бандажи/$ можно использовать, чтобы быстро восстановить 3 сердца здоровья. Быстро — но не мгновенно; бандаж нужно применять, удерживая правую кнопку мыши 2 секунды, и между применениями действует перезарядка в 8 секунд."
+  },
+  {
+   "type": "crafting",
+   "recipe": "pneumaticcraft:speed_upgrade_from_glycerol",
+   "text": "Вдвое больше выхода при использовании $(thing)Сахара/$, что может быть лучше? Это сэкономит вашу драгоценную $(l:components/lubricant)Смазку/$."
+  },
+  {
+   "type": "spotlight",
+   "item": "minecraft:furnace",
+   "title": "Как топливо",
+   "text": "$(thing)Глицерин/$ также является неплохим топливом, эквивалентным 4 $(thing)Доски/$ или половине куска $(thing)Угля/$."
+  }
+ ]
+}

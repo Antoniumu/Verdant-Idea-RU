@@ -1,0 +1,20 @@
+{
+  "category": "ars_nouveau:getting_started",
+  "icon": "ars_nouveau:source_gem",
+  "name": "Генерация мира",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "В мире может появиться несколько ресурсов, каждый из которых обладает своими собственными магическими свойствами. Арчвудские деревья бывают нескольких декоративных вариантов и могут использоваться для изготовления Жезлов. Ягоды Источника, найденные в Тайге, необходимы для создания зелий Восстановления Маны."
+    },
+    {
+      "type": "patchouli:relations",
+      "entries": [
+        "ars_nouveau:machines/imbuement_chamber",
+        "ars_nouveau:resources/archwood",
+        "ars_nouveau:resources/sourceberry"
+      ]
+    }
+  ],
+  "sortnum": 8
+}

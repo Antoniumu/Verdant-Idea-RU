@@ -1,0 +1,713 @@
+{
+	default_hide_dependency_lines: false
+	default_min_width: 250
+	default_quest_shape: "circle"
+	disable_toast: true
+	filename: "the_path_to_restoration"
+	group: ""
+	icon: {
+		Count: 1
+		id: "ftbquests:custom_icon"
+		tag: {
+			Icon: "ftblibrary:icons/globe"
+		}
+	}
+	id: "48E9F9FF774692BE"
+	images: [
+		{
+			height: 3.0d
+			image: "wasteland:textures/quest/ecostabilizer_multiblock.png"
+			rotation: 0.0d
+			width: 3.0d
+			x: -1.5d
+			y: -4.0d
+		}
+		{
+			height: 4.0d
+			image: "wasteland:textures/quest/improved_ecostabilizer_multiblock.png"
+			rotation: 0.0d
+			width: 4.0d
+			x: 3.5d
+			y: -4.5d
+		}
+		{
+			height: 4.0d
+			image: "wasteland:textures/quest/spreader_multiblock.png"
+			rotation: 0.0d
+			width: 2.0d
+			x: 12.0d
+			y: -4.5d
+		}
+	]
+	order_index: 1
+	progression_mode: "linear"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"0D37F5D9DB5CE56A"
+				"347AE91A5B800E0D"
+			]
+			description: ["Экостабилизатор не может работать в речных биомах."]
+			entity_vis_size: 1.0f
+			id: "05A6CF2C7A270662"
+			tasks: [{
+				icon: "wasteland:ecostabilizer"
+				id: "2031288FED7A39B0"
+				stat: "minecraft:play_time"
+				title: "Построить экостабилизатор"
+				type: "stat"
+				value: 1
+			}]
+			title: "Экостабилизатор"
+			x: -1.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"5F2C59B7EDBF7D79"
+				"679FA256DF5F0266"
+			]
+			entity_vis_size: 1.0f
+			icon: "wasteland:improved_ecostabilizer"
+			id: "5B44AE07ABE84720"
+			tasks: [{
+				icon: "wasteland:improved_ecostabilizer"
+				id: "2A56896BC184A722"
+				stat: "minecraft:play_time"
+				title: "Построить улучшенный экостабилизатор"
+				type: "stat"
+				value: 1
+			}]
+			title: "Улучшенный экостабилизатор"
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["14F2AE732873F6A1"]
+			entity_vis_size: 1.0f
+			id: "4EBA15870AEDBFBF"
+			tasks: [{
+				icon: "immersiveengineering:steel_fence"
+				id: "6616AEF5DAAEACCF"
+				title: "Построить распределитель"
+				type: "custom"
+			}]
+			title: "Распределители &4[СКОРО]"
+			x: 11.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"5B44AE07ABE84720"
+				"67DAC5B9A54DF15A"
+			]
+			description: ["Слабую эссенцию можно поместить во вкладку «Автоматизация» улучшенного экостабилизатора, чтобы медленно превращать ближайшие биомы в их восстанавливающийся вариант."]
+			entity_vis_size: 1.0f
+			icon: "wasteland:weak_essence"
+			id: "7EFEB1794FD55FE3"
+			tasks: [{
+				icon: "wasteland:weak_essence"
+				id: "745E6913748CF389"
+				stat: "minecraft:play_time"
+				title: "Создать и применить слабую эссенцию"
+				type: "stat"
+				value: 1
+			}]
+			title: "Восстанавливающиеся биомы"
+			x: 3.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["50D65241666D864F"]
+			description: ["Зелёную эссенцию можно поместить во вкладку «Автоматизация» улучшенного экостабилизатора, чтобы медленно превращать ближайшие биомы в их озеленённый вариант."]
+			entity_vis_size: 1.0f
+			icon: "wasteland:verdant_essence"
+			id: "4EA9164B52DD5E2B"
+			tasks: [
+				{
+					id: "2B4AC7DD05D8E91B"
+					item: "wasteland:verdant_essence"
+					type: "item"
+				}
+				{
+					biome: "#wasteland:verdant_biomes"
+					id: "37BB5374AA94594B"
+					type: "biome"
+				}
+			]
+			title: "Озеленённые биомы"
+			x: 8.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"05A6CF2C7A270662"
+				"58C64D12B0A8E71C"
+			]
+			entity_vis_size: 1.0f
+			id: "5F2C59B7EDBF7D79"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				advancement: "wasteland:ecostabilizer/groundwork_stage_completed"
+				criterion: ""
+				id: "529C4809D39A3D59"
+				title: "Выполнить все задания этапа подготовки"
+				type: "advancement"
+			}]
+			title: "Этап подготовки завершён"
+			x: 0.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7EFEB1794FD55FE3"]
+			description: ["Благодаря процветающей растительности район стал привлекательным для некоторых выживших диких животных. "]
+			entity_vis_size: 1.0f
+			id: "7F7185B452029CAB"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				advancement: "wasteland:ecostabilizer/biomass_stage_completed"
+				criterion: ""
+				id: "68CBE329DE833591"
+				title: "Выполнить все задания этапа биомассы"
+				type: "advancement"
+			}]
+			title: "Этап биомассы завершён"
+			x: 5.25d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7F7185B452029CAB"]
+			entity_vis_size: 1.0f
+			id: "50D65241666D864F"
+			rewards: [{
+				id: "25124285FA1795F4"
+				item: "plushie_buddies:plushie_frog"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				advancement: "wasteland:ecostabilizer/habitation_stage_completed"
+				criterion: ""
+				id: "60C4779C7AFEF624"
+				title: "Выполнить все задания этапа обитания"
+				type: "advancement"
+			}]
+			title: "Этап обитания завершён"
+			x: 7.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4EA9164B52DD5E2B"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "14F2AE732873F6A1"
+			rewards: [{
+				id: "6B67338AD0A6B97F"
+				item: "plushie_buddies:plushie_wolf"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				advancement: "wasteland:ecostabilizer/biosphere_stage_completed"
+				criterion: ""
+				id: "158A33AD6FC2E5FE"
+				title: "Выполнить все задания этапа биосферы"
+				type: "advancement"
+			}]
+			title: "Этап биосферы завершён"
+			x: 10.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"4DA31480AFF3B1C1"
+				"48659EB9BC56621B"
+				"306CA3859375E96E"
+				"0955A7F028576116"
+				"7661BBD385BE9775"
+			]
+			description: ["Ты... Ты сделал это!"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "ftblibrary:icons/globe"
+				}
+			}
+			id: "72DCC5E7AED6F885"
+			shape: "pentagon"
+			size: 1.5d
+			tasks: [{
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "ftblibrary:icons/globe"
+					}
+				}
+				id: "71102A225E7F2FD1"
+				stat: "minecraft:play_time"
+				title: "Полностью восстановить все экосистемы"
+				type: "stat"
+				value: 1
+			}]
+			title: "&#00CE61&lМ&#00CB67&lи&#00C86E&lр &#00C17B&lП&#00BE81&lо&#00BB87&lл&#00B88E&lн&#00B594&lо&#00AEA1&lс&#00ABA7&lт&#00A5B4&lь&#00A1B7&lю &#009DB9&lВ&#009ABC&lо&#0096BE&lс&#008EC3&lс&#008BC6&lт&#0087C8&lа&#0083CB&lн&#007FCD&lо&#007CD0&lв&#0078D2&lл&#0074D5&lен"
+			x: 5.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["70714FD334F50180"]
+			description: ["&9&lПолярные равнины&r"]
+			entity_vis_size: 1.0f
+			icon: "environmental:cartwheel"
+			id: "306CA3859375E96E"
+			rewards: [{
+				id: "1BE26011E6AC1658"
+				item: "plushie_buddies:plushie_polar_bear"
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				advancement: "wasteland:ecostabilizer/cold_ecosystem_biosphere"
+				criterion: ""
+				icon: "environmental:cartwheel"
+				id: "1466DEB6EC93DA57"
+				title: "Завершить этап биосферы в холодной экосистеме"
+				type: "advancement"
+			}]
+			title: "Восстановление холодной экосистемы: биосфера"
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["598BE93ECF38484C"]
+			description: ["&3&lГлубокое море&r"]
+			entity_vis_size: 1.0f
+			icon: "upgrade_aquatic:prismarine_coral"
+			id: "4DA31480AFF3B1C1"
+			rewards: [{
+				id: "4A66EAF41E06CA0C"
+				item: "plushie_buddies:plushie_dolphin"
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				advancement: "wasteland:ecostabilizer/marine_ecosystem_biosphere"
+				criterion: ""
+				icon: "upgrade_aquatic:prismarine_coral"
+				id: "2504E50FCFEA410D"
+				title: "Завершить этап биосферы в морской экосистеме"
+				type: "advancement"
+			}]
+			title: "Восстановление морской экосистемы: биосфера"
+			x: 8.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["21CEFEA5C9B4B0B4"]
+			description: ["&a&lГустой лес&r"]
+			entity_vis_size: 1.0f
+			icon: "minecraft:pale_oak_sapling"
+			id: "0955A7F028576116"
+			rewards: [{
+				id: "3496E0B5EF8EF4AE"
+				item: "plushie_buddies:plushie_horse"
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				advancement: "wasteland:ecostabilizer/temperate_ecosystem_biosphere"
+				criterion: ""
+				icon: "minecraft:pale_oak_sapling"
+				id: "4B6DD4CA5260C357"
+				title: "Завершить этап биосферы в умеренной экосистеме"
+				type: "advancement"
+			}]
+			title: "Восстановление умеренной экосистемы: биосфера"
+			x: 3.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["51B6703F9C416F04"]
+			description: ["&2&lДождевой лес&r"]
+			entity_vis_size: 1.0f
+			icon: "environmental:purple_hibiscus"
+			id: "7661BBD385BE9775"
+			rewards: [{
+				id: "27D2CB13C8C4DC96"
+				item: "plushie_buddies:plushie_panda"
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				advancement: "wasteland:ecostabilizer/tropical_ecosystem_biosphere"
+				criterion: ""
+				icon: "environmental:purple_hibiscus"
+				id: "63483644DBD2CD0D"
+				title: "Завершить этап биосферы в тропической экосистеме"
+				type: "advancement"
+			}]
+			title: "Восстановление тропической экосистемы: биосфера"
+			x: 5.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["252817FBFDB6A863"]
+			description: ["&6&lСаванна&r — уникальная среда, полная лугов и редколесий, на которых обитают огромные стада одних из самых крупных наземных животных."]
+			entity_vis_size: 1.0f
+			icon: "environmental:tasselflower"
+			id: "48659EB9BC56621B"
+			rewards: [{
+				id: "289FDAF7D5B82365"
+				item: "plushie_buddies:plushie_camel"
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				advancement: "wasteland:ecostabilizer/warm_ecosystem_biosphere"
+				criterion: ""
+				icon: "environmental:tasselflower"
+				id: "013EFD38235E7DDD"
+				title: "Завершить этап биосферы в тёплой экосистеме"
+				type: "advancement"
+			}]
+			title: "Восстановление тёплой экосистемы: биосфера"
+			x: 6.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7D105A55E6AEBBAC"]
+			entity_vis_size: 1.0f
+			id: "347AE91A5B800E0D"
+			tasks: [{
+				id: "21532979DA2756CC"
+				item: "minecraft:dirt"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5F2C59B7EDBF7D79"]
+			description: ["&a&lУмеренная экосистема&r всегда была полна лугов, водно-болотных угодий и первобытных лесов. Это создавало богатое биоразнообразие, но даже его не хватило, чтобы защитить её от катастрофы. "]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			icon: "minecraft:birch_sapling"
+			id: "49C6C7CF66C4D51D"
+			tasks: [{
+				advancement: "wasteland:ecostabilizer/temperate_ecosystem_groundwork"
+				criterion: ""
+				icon: "minecraft:birch_sapling"
+				id: "612C916D3EFEAD47"
+				title: "Завершить этап подготовки в умеренной экосистеме"
+				type: "advancement"
+			}]
+			title: "Восстановление умеренной экосистемы: подготовка"
+			x: 3.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5F2C59B7EDBF7D79"]
+			description: ["&9&lХолодная экосистема&r всегда казалась более медленной, но ограниченный доступ к солнечному свету вынудил её обитателей приспособиться и научиться в полной мере использовать короткое летнее окно."]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			icon: "minecraft:spruce_sapling"
+			id: "265ED8837CBF7A53"
+			tasks: [{
+				advancement: "wasteland:ecostabilizer/cold_ecosystem_groundwork"
+				criterion: ""
+				icon: "minecraft:spruce_sapling"
+				id: "2C7749FC04D7DF04"
+				title: "Завершить этап подготовки в холодной экосистеме"
+				type: "advancement"
+			}]
+			title: "Восстановление холодной экосистемы: подготовка"
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5F2C59B7EDBF7D79"]
+			description: ["&2&lТропическая экосистема&r была домом для самого большого разнообразия флоры и фауны, а густые джунгли стабилизировали климат, накапливая углерод."]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			icon: "minecraft:jungle_sapling"
+			id: "170D4B4C10FB65D8"
+			tasks: [{
+				advancement: "wasteland:ecostabilizer/tropical_ecosystem_groundwork"
+				criterion: ""
+				icon: "minecraft:jungle_sapling"
+				id: "10F3E2870BCBBF6F"
+				title: "Завершить этап подготовки в тропической экосистеме"
+				type: "advancement"
+			}]
+			title: "Восстановление тропической экосистемы: подготовка"
+			x: 5.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5F2C59B7EDBF7D79"]
+			description: ["&6&lТёплая экосистема&r не была слишком гостеприимной даже до катастрофы, но её чрезвычайно устойчивые флора и фауна могут оказаться очень полезными в процессе восстановления."]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			id: "67CC94B486B55BFA"
+			tasks: [{
+				advancement: "wasteland:ecostabilizer/warm_ecosystem_groundwork"
+				criterion: ""
+				icon: "minecraft:acacia_sapling"
+				id: "0D7AF934019BD5F5"
+				title: "Завершить этап подготовки в тёплой экосистеме"
+				type: "advancement"
+			}]
+			title: "Восстановление тёплой экосистемы: подготовка"
+			x: 6.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5F2C59B7EDBF7D79"]
+			description: ["&3&lМорская экосистема&r"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			id: "2EF1EC698497ED32"
+			tasks: [{
+				advancement: "wasteland:ecostabilizer/marine_ecosystem_groundwork"
+				criterion: ""
+				icon: "upgrade_aquatic:white_searocket"
+				id: "526E897F2CB69813"
+				title: "Завершить этап подготовки в морской экосистеме"
+				type: "advancement"
+			}]
+			title: "Восстановление морской экосистемы: подготовка"
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2EF1EC698497ED32"]
+			description: ["&3&lПобережье&r"]
+			entity_vis_size: 1.0f
+			icon: "minecraft:kelp"
+			id: "4FE536A7D52D0884"
+			tasks: [{
+				advancement: "wasteland:ecostabilizer/marine_ecosystem_biomass"
+				criterion: ""
+				icon: "minecraft:kelp"
+				id: "3BAE936746F39691"
+				title: "Завершить этап биомассы в морской экосистеме"
+				type: "advancement"
+			}]
+			title: "Восстановление морской экосистемы: биомасса"
+			x: 8.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4FE536A7D52D0884"]
+			description: ["&3&lКоралловый риф&r"]
+			entity_vis_size: 1.0f
+			icon: "minecraft:tube_coral"
+			id: "598BE93ECF38484C"
+			tasks: [{
+				advancement: "wasteland:ecostabilizer/marine_ecosystem_habitation"
+				criterion: ""
+				icon: "minecraft:tube_coral"
+				id: "6C21861EE5B43A19"
+				title: "Завершить этап обитания в морской экосистеме"
+				type: "advancement"
+			}]
+			title: "Восстановление морской экосистемы: обитание"
+			x: 8.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["67CC94B486B55BFA"]
+			description: [
+				"&6&lПустыня&r — очень суровая среда, но у неё всё ещё есть потенциал стать полной жизни!"
+				""
+				"Растения, такие как &aкактус&r, &aюкка&r и &aагава&r, которые можно здесь встретить, могут привлечь некоторых выживших животных."
+				"{@pagebreak}"
+				"Советы:"
+				"- используйте &6засушливое удобрение&r (создаётся из промышленного удобрения), чтобы быстро создавать большие участки песка."
+			]
+			entity_vis_size: 1.0f
+			id: "05230F46E0C6E3A8"
+			tasks: [{
+				advancement: "wasteland:ecostabilizer/warm_ecosystem_biomass"
+				criterion: ""
+				icon: "minecraft:cactus_flower"
+				id: "008258F2D85CB063"
+				title: "Завершить этап биомассы в тёплой экосистеме"
+				type: "advancement"
+			}]
+			title: "Восстановление тёплой экосистемы: биомасса"
+			x: 6.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["170D4B4C10FB65D8"]
+			description: [
+				"&2&lМангровые болота&r — уникальная среда, которая защищает побережья от штормов и отфильтровывает загрязнения."
+				""
+				"Растения, такие как &aводяной гиацинт&r, &aкусты светлячков&r и &aсиняя орхидея&r, процветают в этой среде."
+				"{@pagebreak}"
+				"Советы:"
+				"- используйте &6илистое удобрение&r (создаётся из промышленного удобрения), чтобы быстро создавать большие участки грязи."
+				"- &6смесь семян мангрового болота&r можно использовать как на суше, так и в воде!"
+			]
+			entity_vis_size: 1.0f
+			id: "12759CBF70BF32D3"
+			tasks: [{
+				advancement: "wasteland:ecostabilizer/tropical_ecosystem_biomass"
+				criterion: ""
+				icon: "environmental:mud_ball"
+				id: "1D8A81D175AB59F1"
+				title: "Завершить этап биомассы в тропической экосистеме"
+				type: "advancement"
+			}]
+			title: "Восстановление тропической экосистемы: биомасса"
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["265ED8837CBF7A53"]
+			description: ["&9&lТайга&r"]
+			entity_vis_size: 1.0f
+			icon: "environmental:dwarf_spruce"
+			id: "6AF448361A6761EF"
+			tasks: [{
+				advancement: "wasteland:ecostabilizer/cold_ecosystem_biomass"
+				criterion: ""
+				icon: "environmental:dwarf_spruce"
+				id: "3D3F5EE5EEC1BB7D"
+				title: "Завершить этап биомассы в холодной экосистеме"
+				type: "advancement"
+			}]
+			title: "Восстановление холодной экосистемы: биомасса"
+			x: 2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["49C6C7CF66C4D51D"]
+			description: ["&a&lЛуг&r"]
+			entity_vis_size: 1.0f
+			id: "51EC84174CECDBF9"
+			tasks: [{
+				advancement: "wasteland:ecostabilizer/temperate_ecosystem_biomass"
+				criterion: ""
+				icon: "minecraft:cornflower"
+				id: "29AA405240C8A9E3"
+				title: "Завершить этап биомассы в умеренной экосистеме"
+				type: "advancement"
+			}]
+			title: "Восстановление умеренной экосистемы: биомасса"
+			x: 3.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["12759CBF70BF32D3"]
+			description: ["&2&lБамбуковые джунгли&r"]
+			entity_vis_size: 1.0f
+			icon: "atmospheric:hot_monkey_brush"
+			id: "51B6703F9C416F04"
+			tasks: [{
+				advancement: "wasteland:ecostabilizer/tropical_ecosystem_habitation"
+				criterion: ""
+				icon: "atmospheric:hot_monkey_brush"
+				id: "20F654698648D867"
+				title: "Завершить этап обитания в тропической экосистеме"
+				type: "advancement"
+			}]
+			title: "Восстановление тропической экосистемы: обитание"
+			x: 5.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["6AF448361A6761EF"]
+			description: ["&9&lТундра&r"]
+			entity_vis_size: 1.0f
+			icon: "minecraft:red_shrub"
+			id: "70714FD334F50180"
+			tasks: [{
+				advancement: "wasteland:ecostabilizer/cold_ecosystem_habitation"
+				criterion: ""
+				icon: "minecraft:red_shrub"
+				id: "1B6E2E5B51051E77"
+				title: "Завершить этап обитания в холодной экосистеме"
+				type: "advancement"
+			}]
+			title: "Восстановление холодной экосистемы: обитание"
+			x: 2.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["05230F46E0C6E3A8"]
+			description: [
+				"&6&lБесплодные земли&r обычно считаются, мягко говоря, недружелюбными, но в пустоши они кажутся не такими уж плохими!"
+				"{@pagebreak}"
+				"Советы:"
+				"- используйте &6удобрение бесплодных земель&r (создаётся из промышленного удобрения), чтобы быстро создавать большие участки красного песка и терракоты. Красный песок появляется только на небольшой высоте, у уровня моря."
+			]
+			entity_vis_size: 1.0f
+			id: "252817FBFDB6A863"
+			tasks: [{
+				advancement: "wasteland:ecostabilizer/warm_ecosystem_habitation"
+				criterion: ""
+				icon: "atmospheric:firethorn"
+				id: "5B1B2E79D8BCF61A"
+				title: "Завершить этап обитания в тёплой экосистеме"
+				type: "advancement"
+			}]
+			title: "Восстановление тёплой экосистемы: обитание"
+			x: 6.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["51EC84174CECDBF9"]
+			description: ["&a&lБолото&r"]
+			entity_vis_size: 1.0f
+			id: "21CEFEA5C9B4B0B4"
+			tasks: [{
+				advancement: "wasteland:ecostabilizer/temperate_ecosystem_habitation"
+				criterion: ""
+				icon: "environmental:cattail"
+				id: "297B05E651C1C299"
+				title: "Завершить этап обитания в умеренной экосистеме"
+				type: "advancement"
+			}]
+			title: "Восстановление умеренной экосистемы: обитание"
+			x: 3.5d
+			y: 3.5d
+		}
+		{
+			description: [
+				"Начиная с версии 0.10 этапы восстановления «обитание» и «биосфера», а также все этапы восстановления морской экосистемы включают &cвременные задания и награды&r."
+				""
+				"Их содержимое будет полностью переработано в обновлении 0.11 вместе с другими изменениями и улучшениями поздней игры."
+			]
+			entity_vis_size: 1.0f
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "pneumaticcraft:textures/gui/icon/gui_warning.png"
+				}
+			}
+			id: "42B55915BEE0A68C"
+			size: 2.0d
+			tasks: [{
+				id: "0514C9D1341D9039"
+				title: "Понятно"
+				type: "checkmark"
+			}]
+			title: "&c&lПредупреждение о бета-версии"
+			x: 0.0d
+			y: 3.0d
+		}
+	]
+	title: "Обзор прогрессии"
+}

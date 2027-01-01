@@ -1,0 +1,15 @@
+{
+  "category": "ars_nouveau:rituals",
+  "icon": "ars_nouveau:ritual_sanctuary",
+  "name": "Святилище",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Запрещает враждебным мобам появляться естественным образом в радиусе 32 блоков. Дополните гнилой плотью, чтобы увеличить радиус на 1 каждой, до 128. Расходует источник раз в минуту, если в появлении отказано."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:ritual_sanctuary"
+    }
+  ]
+}

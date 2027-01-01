@@ -1,0 +1,15 @@
+{
+  "category": "ars_nouveau:rituals",
+  "icon": "ars_nouveau:ritual_harvest",
+  "name": "Урожай",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Накладывает эффект Сбора Урожая на близлежащие культуры. Потребляет источник каждый раз, когда собирается культура. Если рядом с жаровней находится инвентарь, предметы будут помещены в него до того, как упасть на землю."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:ritual_harvest"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Вспыхивающий чакрам",
+  "category": "botania:tools",
+  "icon": "botania:flare_chakram",
+  "entry_color": "aa00",
+  "advancement": "botania:main/elf_lexicon_pickup",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Огненный порошок$(0) и $(l:alfhomancy/elf_resources)$(item)Пыльца феи$(0)$(/l), применённые к $(l:tools/thorn_chakram)$(item)Шипастому чакраму$(0)$(/l), превращают уже мощное оружие в $(item)Вспыхивающий чакрам$(0).$(p)$(item)Вспыхивающий чакрам$(0) работает почти так же, как оригинальный $(l:tools/thorn_chakram)$(item)Шипастый чакрам$(0)$(/l), только ещё и поджигает мобов. В конце концов, бекон из одного только растительного вещества не приготовить, правда?"
+    },
+    {
+      "type": "crafting",
+      "text": "Она довольно освещен",
+      "recipe": "botania:flare_chakram"
+    }
+  ]
+}

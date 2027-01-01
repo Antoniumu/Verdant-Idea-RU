@@ -1,0 +1,15 @@
+{
+  "category": "ars_nouveau:rituals",
+  "icon": "ars_nouveau:ritual_fertility",
+  "name": "Плодородие",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "По возможности периодически размножайте близлежащих животных. Для проведения этого ритуала требуется Источник, и он не будет иметь эффекта, если поблизости находятся более 19 существ."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:ritual_fertility"
+    }
+  ]
+}

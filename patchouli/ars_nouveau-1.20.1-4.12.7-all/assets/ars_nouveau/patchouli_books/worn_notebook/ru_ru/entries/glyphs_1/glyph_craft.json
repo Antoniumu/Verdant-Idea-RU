@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_1",
+  "icon": "ars_nouveau:glyph_craft",
+  "name": "Крафт",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Открывает меню крафта."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_craft"
+    }
+  ],
+  "sortnum": 2
+}

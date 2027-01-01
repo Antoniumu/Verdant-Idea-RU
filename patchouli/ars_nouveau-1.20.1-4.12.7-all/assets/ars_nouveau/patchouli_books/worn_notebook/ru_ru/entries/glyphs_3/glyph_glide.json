@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_3",
+  "icon": "ars_nouveau:glyph_glide",
+  "name": "Скольжение",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Дает эффект Планирования, позволяя владельцу летать, как если бы он носил элитру. "
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_glide"
+    }
+  ],
+  "sortnum": 2
+}

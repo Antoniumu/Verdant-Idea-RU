@@ -1,0 +1,298 @@
+{
+	"name": "Беспилотный интерфейс",
+	"icon": "pneumaticcraft:drone_interface",
+	"category": "pneumaticcraft:machines",
+	"flag": "|mod:computercraft,mod:opencomputers",
+	"advancement": "pneumaticcraft:printed_circuit_board",
+	"pages": [
+		{
+			"type": "text",
+			"text": "Беспилотный интерфейс — это $(thing)периферия ComputerCraft/OpenComputers/$ , используемая для связи с $(l:tools/drone)Дронами/$. Для этого запрограммируйте $(item)Дрона/$ элементом пазла $(l:programming/computer_control)Управление с компьютера/$.$(p)Когда Дрон выполняет элемент Управления с компьютера, он попытается подключиться к $(ttcolor)$(t:Беспилотный интерфейс может одновременно подключаться только к одному дрону)доступному/$ $(item)Беспилотному интерфейсу/$ в области элемента пазла."
+		},
+		{
+			"type": "spotlight",
+			"item": "pneumaticcraft:drone_interface",
+			"text": "После подключения Дрон будет полностью управляться интерфейсом; точнее — методами Lua, вызываемыми на интерфейсе управляющим компьютером.$(p)Беспилотный интерфейс предоставляет длинный список методов Lua, все из которых описаны на следующих страницах."
+		},
+		{
+			"type": "text",
+			"title": "Пример",
+			"text": "Пример программы на Lua:$(br)$(#008)m = peripheral.wrap(\"right\")$(br)m.addArea(100, 64, 100, 120, 4, 120, \"Filled\")$(br)m.setAction(\"dig\")$(br)while not m.isActionDone()$(br)do$(br)  sleep(1)$(br)end$(br)m.clearArea()$(br)m.addArea(80, 65, 80)$(br)m.setAction(\"goto\")$(br)-- подождите завершения, как выше$(br)m.setAction(\"standby\")$(p)/$заставляет дрона выкопать большую область — все блоки в диапазоне (100,64,100)->(120,4,120) — а затем вернуться в (80, 65, 80) и перейти в ожидание."
+		},
+		{
+			"type": "text",
+			"title": "Пример (продолжение)",
+			"text": "Вы можете заметить, что программа на противоположной странице должна явно ждать завершения действий Dig (и Goto), прежде чем продолжать, в отличие от написания программ дрона через $(l:programming/programmer)Программатор/$. Это потому, что ваша программа на Lua для компьютера выполняется в отдельном потоке и не может напрямую взаимодействовать с миром; она просто говорит дрону, что делать дальше, и должна спрашивать дрона, закончил ли он."
+		},
+		{
+			"type": "text",
+			"title": "abortAction()",
+			"text": "$(#800)abortAction()/$$(p)Останавливает текущее выполняющееся действие."
+		},
+		{
+			"type": "text",
+			"title": "addArea()",
+			"text": "$(#800)addArea(<x1>,<y1>,<z1>)/$$(p)$(#800)addArea(<x1>,<y1>,<z1>,<x2>,<y2>,<z2>,<areaType>)/$$(p)Добавляет область к текущей сохранённой области Дрона. При использовании второго метода x1/y1/z1 представляют первую точку (которая была бы P1 для $(l:tools/gps_area_tool)Маркера GPS (область)/$ ), а x2/y2/z2 представляют вторую точку, или P2 Маркера GPS (область).$(p)getAreaTypes() можно использовать для перечисления допустимых типов областей."
+		},
+		{
+			"type": "text",
+			"text": "$(#800)addBlacklistItemFilter(<item/block name>, <useNBT>, <useModSimilarity>)/$$(p)Как и addWhitelistItemFilter(...), но для занесения предметов в чёрный список.",
+			"title": "addBlacklistItemFilter()"
+		},
+		{
+			"type": "text",
+			"title": "addBlacklistLiquidFilter()",
+			"text": "$(#800)addBlacklistLiquidFilter(<liquid name>)/$$(p)Как и addWhitelistLiquidFilter(...), но для занесения жидкостей в чёрный список."
+		},
+		{
+			"type": "text",
+			"title": "addBlacklistText()",
+			"text": "$(#800)addBlacklistText(<text>)/$$(p)Добавляет текст в список запрещённых текстов. Используется, например, для указания фильтра для действия «entity_attack»."
+		},
+		{
+			"type": "text",
+			"text": "$(#800)addWhitelistItemFilter(<item/block name>, <useNBT>, <useModSimilarity>)/$$(p)Действует как виджет $(l:programming/item_filter)Предметный фильтр/$ справа от другого виджета. Имя предмета/блока — это его регистрационное имя, например $(thing)pneumaticcraft:pressure_tube/$. Параметры 'useXXX' — это все логические значения, определяющие, какие фильтры будут использоваться (как в интерфейсе виджета Предметный фильтр).",
+			"title": "addWhitelistItemFilter()"
+		},
+		{
+			"title": "addWhitelistLiquidFilter()",
+			"text": "$(#800)addWhitelistLiquidFilter(<liquid name>)/$$(p)Действует так, как будто вы поместили элемент $l(:programming/liquid_filter)Жидкостный фильтр/$ справа от элемента. Нужно указать регистрационное имя жидкости (например, $(thing)minecraft:water/$).",
+			"type": "text"
+		},
+		{
+			"text": "$(#800)addWhitelistText(<text>)/$$(p)Добавляет текст в список разрешённых текстов. Это можно использовать, например, для указания фильтра сущностей для действия «entity_attack».",
+			"type": "text",
+			"title": "addWhitelistText()"
+		},
+		{
+			"title": "clearArea()",
+			"type": "text",
+			"text": "$(#800)clearArea()/$$(p)Очищает текущую сохранённую область."
+		},
+		{
+			"title": "clearBlacklistItemFilter()",
+			"type": "text",
+			"text": "$(#800)clearBlacklistItemFilter()/$$(p)Очищает все сохранённые фильтры предметов из чёрного списка."
+		},
+		{
+			"title": "clearBlacklistLiquidFilter()",
+			"text": "$(#800)clearBlacklistLiquidFilter()/$$(p)Очищает все сохранённые фильтры жидкостей из чёрного списка.",
+			"type": "text"
+		},
+		{
+			"text": "$(#800)clearBlacklistText()/$$(p)Очищает все сохранённые запрещённые тексты.",
+			"type": "text",
+			"title": "clearBlacklistText()"
+		},
+		{
+			"title": "clearWhitelistItemFilter()",
+			"text": "$(#800)clearWhitelistItemFilter()/$$(p)Очищает все сохранённые фильтры предметов из белого списка.",
+			"type": "text"
+		},
+		{
+			"type": "text",
+			"text": "$(#800)clearWhitelistLiquidFilter()/$$(p)Очищает все сохранённые фильтры жидкостей из белого списка.",
+			"title": "clearWhitelistLiquidFilter()"
+		},
+		{
+			"title": "clearWhitelistText()",
+			"text": "$(#800)clearWhitelistText()/$$(p)Очищает все сохранённые разрешённые тексты.",
+			"type": "text"
+		},
+		{
+			"title": "evaluateCondition()",
+			"text": "$(#800)evaluateCondition()/$$(p)Возвращает true/false. Используется только в $(l:programming/conditions)условиях/$. Возвращает true/false в зависимости от того, выполнено ли условие. Условия дрона можно проверять сразу после установки $(#800)setAction()/$ , но для условий не-дрона нужно дождаться, пока $(#800)isActionDone()/$ вернёт true, прежде чем результат $(#800)evaluateCondition()/$ станет полезен.",
+			"type": "text"
+		},
+		{
+			"type": "text",
+			"text": "$(#800)exitPiece()/$$(p)Останавливает элемент $(thing)Управление с компьютера/$ в Дроне и позволяет программе Дрона перейти к следующему элементу пазла в своей программе.",
+			"title": "exitPiece()"
+		},
+		{
+			"type": "text",
+			"title": "forgetTarget()",
+			"text": "$(#800)forgetTarget()/$$(p)Когда Дрон нацелился на сущность (при использовании действия «entity_attack»), это прекратит атаку на эту цель."
+		},
+		{
+			"text": "$(#800)getAction()/$$(p)Возвращает строку, представляющую последнее действие, установленное $(#800)setAction()/$. Возвращает $(thing)nil/$ , когда действие не установлено. Можно использовать, чтобы вызывать $(#800)isActionDone()/$ только когда этот метод не возвращает nil.",
+			"type": "text",
+			"title": "getAction()"
+		},
+		{
+			"title": "getAllActions()",
+			"type": "text",
+			"text": "$(#800)getAllActions()/$$(p)Возвращает таблицу всех текущих выбираемых действий (например, $(thing)pneumaticcraft:dig/$ или $(thing)pneumaticcraft:place'/$. Каждое из этих действий напрямую соответствует программируемому виджету, доступному в интерфейсе $(l:programming/programmer#ids)Программатора/$.$(p)Примечание: для действий, начинающихся с $(thing)pneumaticcraft:/$ (а это все действия по умолчанию), префикс $(thing)pneumaticcraft:/$ необязателен."
+		},
+		{
+			"title": "getAreaTypes()",
+			"text": "$(#800)getAreaTypes()/$$(p)Возвращает таблицу всех возможных типов областей (filled, frame, sphere...)",
+			"type": "text"
+		},
+		{
+			"title": "getDronePosition()",
+			"text": "$(#800)getDronePosition()/$$(p)Возвращает позицию x/y/z Дрона. Этот метод сохранён для исторической совместимости, и вместо него рекомендуется использовать новый метод $(#800)getDronePositionVec()/$.",
+			"type": "text"
+		},
+		{
+			"title": "getDronePositionVec()",
+			"text": "$(#800)getDronePosition()/$$(p)Возвращает таблицу координат x/y/z Дрона. Отдельные значения можно легко извлечь с помощью полей .x, .y и .z, например $(#800)xpos = getDronePosition().x/$.",
+			"type": "text"
+		},
+		{
+			"title": "getUpgrades()",
+			"type": "text",
+			"text": "$(#800)getUpgrades(<upgrade>)/$$(p)Возвращает число вставленных улучшений заданного типа.$(p)Имя улучшения можно узнать, наведя мышь на любой предмет улучшения PneumaticCraft с включённой расширенной информацией (F3+H) и взяв имя предмета без части '_upgrade'.$(p)Например, для $(thing)pneumaticcraft:speed_upgrade/$ имя — «speed»."
+		},
+		{
+			"type": "text",
+			"title": "getVariable()",
+			"text": "$(#800)getVariable(<variable name>)/$$(p)Возвращает значение переменной этого Дрона (x, y и z). Также можно получить $(l:programming/variables#global)глобальные/$ (# в префиксе) и $(l:programming/variables#special)специальные/$ переменные ($ в префиксе)."
+		},
+		{
+			"type": "text",
+			"title": "hideArea()",
+			"text": "$(#800)hideArea()/$$(p)Прекращает подсветку области, сохранённой в Дроне, в мире, как показано $(#800)showArea()/$."
+		},
+		{
+			"type": "text",
+			"title": "isActionDone()",
+			"text": "$(#800)isActionDone()/$$(p)Возвращает true, если текущее действие завершено (например, «goto» прибыл в целевую точку, «inventory import» больше не может импортировать, «dig» выкопал каждый возможный блок...)"
+		},
+		{
+			"type": "text",
+			"title": "isConnectedToDrone()",
+			"text": "$(#800)isConnectedToDrone()/$$(p)Возвращает true, если Дрон подключился к этому Беспилотному интерфейсу (когда программа Дрона достигла элемента ComputerCraft и установила соединение)."
+		},
+		{
+			"type": "text",
+			"title": "removeArea()",
+			"text": "$(#800)removeArea(<x1>,<y1>,<z1>,<x2>,<y2>,<z2>,<areaType>)/$$(p)Удаляет область из текущей сохранённой области (эквивалентно занесению области в чёрный список)."
+		},
+		{
+			"type": "text",
+			"title": "setAction()",
+			"text": "$(#800)setAction(<action>)/$$(p)Устанавливает действие для Дрона. Это должно быть одно из действий, возвращаемых $(#800)getAllActions()/$; они напрямую соответствуют программируемым виджетам в интерфейсе $(l:programming/programmer)Программатора/$ , который показывает имя действия в подсказках виджетов при включённом F3+H.$(p)Обратите внимание: когда префикс равен $(thing)pneumaticcraft:/$ , этот префикс необязателен."
+		},
+		{
+			"type": "text",
+			"title": "setBlockOrder()",
+			"text": "$(#800)setBlockOrder(<\"closest\"/\"highToLow\"/\"lowToHigh\">)/$$(p)Устанавливает порядок установки/копания для Дрона."
+		},
+		{
+			"type": "text",
+			"title": "setCanSteal()",
+			"text": "$(#800)setCanSteal(<true/false>)/$$(p)Когда используется действие «pickup_item», это управляет тем, разрешено ли дронам воровать предметы, которые они обычно должны оставлять в покое, например предметы на конвейерной ленте $(thing)Immersive Engineering/$.$(p)По умолчанию — 'false': дроны не будут пытаться воровать предметы."
+		},
+		{
+			"type": "text",
+			"title": "setCheckLineOfSight()",
+			"text": "$(#800)setCheckLineOfSight(<true/false>)/$$(p)Когда используется действие «entity_attack», это управляет тем, будут ли дроны атаковать любую цель в своей области или только цели с прямой видимостью.$(p)По умолчанию — 'false'; прямая видимость не проверяется."
+		},
+		{
+			"type": "text",
+			"title": "setCount()",
+			"text": "$(#800)setCount(<amount>)/$$(p)Настраивает максимальное число предметов, обрабатываемых действиями импорта / экспорта / сброса, а также используется для количества, с которым сравнивается при проверках условий."
+		},
+		{
+			"type": "text",
+			"title": "setCraftingGrid()",
+			"text": "$(#800)setCraftingGrid(<item/block name>, <item/block name>, ...(9x))/$$(p)Настраивает сетку крафта так, что при использовании действия «crafting» будет использоваться этот рецепт. Нужно указать все 9 предметов, составляющих рецепт; для пустых мест укажите $(thing)nil/$. Формат именования предметов такой же, как для фильтров предметов."
+		},
+		{
+			"type": "text",
+			"title": "setDropStraight()",
+			"text": "$(#800)setDropStraight(<true/false>)/$$(p)Когда текущим действием является «drop_item», это определяет, будет ли предмет сброшен со случайной скоростью (как ванильный Раздатчик), или прямо вниз."
+		},
+		{
+			"type": "text",
+			"title": "setEmittingRedstone()",
+			"text": "$(#800)setEmittingRedstone(<strength>)/$$(p)Устанавливает силу сигнала редстоуна, излучаемого при текущем действии «emit_redstone»."
+		},
+		{
+			"type": "text",
+			"title": "setIsAndFunction()",
+			"text": "$(#800)setIsAndFunction(<true/false>)/$$(p)Используется только в условиях. Когда значение true, все проверяемые блоки должны удовлетворять требованиям условия (>=10 и т.д.)."
+		},
+		{
+			"type": "text",
+			"title": "setMaxActions()",
+			"text": "$(#800)setMaxActions(<amount>)/$$(p)Устанавливает максимальное число действий, выполняемых над блоками, прежде чем действие будет считаться «завершённым». Это применимо к действиям «place», «dig» и «block_right_click». Обязательно также вызовите $(#800)setUseMaxActions(true)/$ , чтобы включить использование этого."
+		},
+		{
+			"type": "text",
+			"text": "$(#800)setOperator(<\"=\" / \">=\" / \"<=\">)/$$(p)Используется только в условиях. Указывает, проверяет ли условие равное количество (=), равное или большее (>=) или равное или меньшее (<=). Количество можно установить с помощью $(#800)setCount()/$.",
+			"title": "setOperator()"
+		},
+		{
+			"title": "setPlaceFluidBlocks()",
+			"type": "text",
+			"text": "$(#800)setPlaceFluidBlocks(<true/false>)/$$(p)Используется только в действии «liquid_export»; если установлено true, Дрону будет разрешено размещать блоки жидкости в мире. По умолчанию 'false' разрешает экспортировать жидкости только в жидкостные резервуары."
+		},
+		{
+			"title": "setRenameString()",
+			"text": "$(#800)setRenameString(<name>)/$$(p)Устанавливает имя, которым будет назван Дрон при использовании действия «rename».",
+			"type": "text"
+		},
+		{
+			"type": "text",
+			"title": "setRequiresTool()",
+			"text": "$(#800)setRequiresTool(<true/false>)/$$(p)Настраивает, требуется ли Дрону инструмент при выполнении действий «dig» и «harvest». Без инструмента Дрон не будет пытаться выполнять эти действия."
+		},
+		{
+			"type": "text",
+			"title": "setRightClickType()",
+			"text": "$(#800)setRightClickType(\"click_item\" / \"click_block\")/$$(p)Когда текущим действием является «block_right_click», это управляет тем, должна ли дрону использоваться логика клика удерживаемого предмета (например, использовать $(item)Огниво/$), или пытаться активировать целевой блок (например, переключить $(item)Рычаг/$). По умолчанию — «click_item»."
+		},
+		{
+			"type": "text",
+			"title": "setSide()",
+			"text": "$(#800)setSide(<side>, <accessible>)/$$(p)Устанавливает, доступна ли конкретная сторона. Используется в действиях «inventory_import» и «inventory_export», чтобы задать, к какой стороне инвентаря Дрон может получить доступ. Также используется для действия «place», чтобы определить, как размещать блок."
+		},
+		{
+			"title": "setSides()",
+			"text": "$(#800)setSides(<down>, <up>, <north>, <south>, <east>, <west>)/$$(p)То же, что выше, но одним методом для установки всех сторон сразу; метод принимает шесть логических параметров.",
+			"type": "text"
+		},
+		{
+			"type": "text",
+			"title": "setSignText()",
+			"text": "$(#800)setSignText(<line1>, <line2>, ..., <lineN>)/$$(p)Устанавливает текст, который будет отправляться Табличкам и табличкам для умных фраз при использовании действия $(thing)edit_sign/$."
+		},
+		{
+			"title": "setSneaking()",
+			"text": "$(#800)setSneaking(<true/false>)/$$(p)Используется только в действии «block_right_click»; устанавливает, приседает ли фальшивый игрок при правом клике.",
+			"type": "text"
+		},
+		{
+			"type": "text",
+			"text": "$(#800)setUseCount(<true/false>)/$$(p)Устанавливает, есть ли у Дрона максимальное число импортируемых /экспортируемых / сбрасываемых предметов. Если значение true, обязательно также вызовите $(#800)setCount()/$.",
+			"title": "setUseCount()"
+		},
+		{
+			"title": "setUseMaxActions()",
+			"type": "text",
+			"text": "$(#800)setUseMaxActions(<true/false>)/$$(p)Устанавливает, есть ли у Дрона максимальное число действий, выполняемых над одним блоком за раз, прежде чем команда будет считаться «завершённой». Применимо к действиям «place», «dig» и «block_right_click». Если значение true, обязательно также вызовите $(#800)setMaxActions()/$."
+		},
+		{
+			"text": "$(#800)setVariable(<variable name>, <x>, <y>, <z>)/$$(p)Устанавливает $(l:programming/variables)переменную/$ этого Дрона в заданные координаты X/Y/Z. Можно также устанавливать $(l:programming/variables#global)глобальные переменные/$.",
+			"type": "text",
+			"title": "setVariable()"
+		},
+		{
+			"text": "$(#800)setVariable(<variable name>, <boolean>)/$$(p)Устанавливает $(l:programming/coordinate_operator)переменную/$ этого Дрона. 'true' эквивалентно передаче (1,0,0), а 'false' эквивалентно передаче (0,0,0).",
+			"type": "text",
+			"title": "setVariable()"
+		},
+		{
+			"type": "text",
+			"title": "showArea()",
+			"text": "$(#800)showArea()/$$(p)Покажет текущую сохранённую область с помощью того же рендерера области, который используется, если нажать $(thing)Показать область/$ в интерфейсе параметров программируемого виджета. $(#800)hideArea()/$ можно использовать, чтобы скрыть такие области."
+		},
+		{
+			"type": "crafting",
+			"text": "Создание беспилотного интерфейса",
+			"recipe": "pneumaticcraft:drone_interface"
+		}
+	]
+}

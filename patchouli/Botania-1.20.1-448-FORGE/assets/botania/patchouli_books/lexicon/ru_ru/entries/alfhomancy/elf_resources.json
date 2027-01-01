@@ -1,0 +1,76 @@
+{
+  "name": "Ресурсы Эльфхейма",
+  "category": "botania:alfhomancy",
+  "icon": "botania:dragonstone",
+  "entry_color": "aa00",
+  "priority": true,
+  "advancement": "botania:main/elf_lexicon_pickup",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(thing)Эльфхейм$(0) хранит множество ценных ресурсов. К сожалению, большинство из них довольно редки из-за соперничества между различными $(thing)эльфийскими$(0) кланами. Эльфы, с которыми вы вступили в контакт, заинтересованы в обмене на ресурсы, присущие их землям, такие как $(item)Древесина мечтаний$(0), $(item)Элементиум$(0), $(item)Пыльца феи$(0) и $(item)Камни дракона$(0)."
+    },
+    {
+      "type": "botania:elven_trade",
+      "text": "$(item)Древесина мечтаний$(0) также можно превратить в декоративные блоки — так же, как и $(l:misc/decorative_blocks)$(item)Жизнедерево$(0)$(/l).",
+      "recipes": "botania:elven_trade/dreamwood"
+    },
+    {
+      "type": "crafting",
+      "title": "Ветки Древа Мечтаний",
+      "recipe": "botania:dreamwood_twig",
+      "recipe2": "botania:dreamwood_wand",
+      "text": "Посох эльфийского леса"
+    },
+    {
+      "type": "botania:elven_trade",
+      "text": "Обмен $(item)Элементия$(0)",
+      "recipes": [
+        "botania:elven_trade/elementium",
+        "botania:elven_trade/elementium_block"
+      ]
+    },
+    {
+      "type": "botania:elven_trade",
+      "text": "Обмен $(item)Пыльцы фей$(0)",
+      "recipes": [
+        "botania:elven_trade/pixie_dust"
+      ]
+    },
+    {
+      "type": "botania:elven_trade",
+      "text": "Обмен $(item)Драконьего камня$(0)",
+      "recipes": [
+        "botania:elven_trade/dragonstone",
+        "botania:elven_trade/dragonstone_block"
+      ]
+    },
+    {
+      "type": "text",
+      "text": "А $(thing)эльфы$(0) также положили глаз на тот самый шикарный белый материал из $(thing)Незера$(0) — $(item)незер-кварц$(0): тот, что есть в их мире, отдаёт зеленью. Функционально этот кварц ничем не отличается от других видов кварца, в том числе от обычного $(item)незер-кварца$(0) и любых его декоративных разновидностей."
+    },
+    {
+      "type": "botania:elven_trade",
+      "text": "Обмен $(item)Эльфийского кварца$(0)",
+      "recipes": "botania:elven_trade/elf_quartz"
+    },
+    {
+      "type": "text",
+      "text": "У $(thing)Эльфхейма$(0) есть и собственный вариант $(item)стекла$(0) — $(item)эльфийское стекло$(0). Оно довольно прозрачно, а его узор выглядит по-разному в зависимости от того, где оно установлено.$(p)$(thing)Эльфы$(0) выменяют его на $(l:mana/pool)$(item)манастекло$(0)$(/l)."
+    },
+    {
+      "type": "botania:elven_trade",
+      "text": "Обмен $(item)Эльфийского стекла$(0)",
+      "recipes": "botania:elven_trade/elf_glass"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "botania:elementium_nugget": 3,
+    "botania:elf_quartz": 7,
+    "botania:chiseled_elf_quartz": 7,
+    "botania:elf_quartz_slab": 7,
+    "botania:elf_quartz_stairs": 7,
+    "botania:elf_quartz_pillar": 7,
+    "botania:elf_glass_pane": 9
+  }
+}

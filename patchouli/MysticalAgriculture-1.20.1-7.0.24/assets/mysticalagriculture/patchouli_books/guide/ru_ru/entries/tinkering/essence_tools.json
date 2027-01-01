@@ -1,0 +1,17 @@
+{
+  "name": "Инструменты из эссенции",
+  "category": "mysticalagriculture:tinkering",
+  "icon": "mysticalagriculture:inferium_pickaxe",
+  "sortnum": 250,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Улучшение ваших алмазных* инструментов эссенцией повышает их прочность и скорость копания. Это также позволяет устанавливать на них $(l:tinkering/augments)расширения$(). $(br2)Инструменты из эссенции можно чинить на наковальне соответствующим слитком эссенции. У каждого инструмента есть 1 слот для расширения."
+    },
+    {
+      "type": "crafting",
+      "title": "Создание",
+      "recipe": "mysticalagriculture:gear/inferium_pickaxe"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_1",
+  "icon": "ars_nouveau:wololo",
+  "name": "Воло-оло",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Изменяет цвет сущности или совместимого блока на цвет заклинания."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:wololo"
+    }
+  ],
+  "sortnum": 2
+}

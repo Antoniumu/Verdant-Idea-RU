@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:armor",
+  "icon": "ars_nouveau:thread_spellpower",
+  "name": "Сила заклинания",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Наносит все больший урон от заклинаний с каждым уровнем."
+    },
+    {
+      "type": "ars_nouveau:apparatus_recipe",
+      "recipe": "ars_nouveau:thread_spellpower"
+    }
+  ],
+  "sortnum": 99
+}

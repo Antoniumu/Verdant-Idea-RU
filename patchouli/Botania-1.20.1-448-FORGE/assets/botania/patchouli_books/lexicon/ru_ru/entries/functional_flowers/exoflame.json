@@ -1,0 +1,20 @@
+{
+  "name": "Экзопламя",
+  "category": "botania:functional_flowers",
+  "icon": "botania:exoflame",
+  "advancement": "botania:main/runic_altar_pickup",
+  "pages": [
+    {
+      "type": "text",
+      "text": "В отличие от своего $(thing)генерирующего$(0) аналога, $(item)Экзопламя$(0) использует $(thing)ману$(0) для выработки тепла.$(p)Все $(item)Печи$(0) рядом с активным $(item)Экзопламенем$(0) получают топливо и ускорение в работе."
+    },
+    {
+      "type": "botania:petal_apothecary",
+      "text": "$(o)Но нам не стоит никуда быстро$().",
+      "recipe": "botania:petal_apothecary/exoflame"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "botania:floating_exoflame": 1
+  }
+}

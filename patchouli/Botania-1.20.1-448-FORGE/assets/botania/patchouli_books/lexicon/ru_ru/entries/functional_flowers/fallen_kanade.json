@@ -1,0 +1,20 @@
+{
+  "name": "Павший Канадэ",
+  "category": "botania:functional_flowers",
+  "icon": "botania:fallen_kanade",
+  "advancement": "botania:main/runic_altar_pickup",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Павший Канадэ$(0) это цветок с ангельскими свойствами. При использовании $(thing)маны$(0) из ближайшего $(thing)Бассейна маны$(0), он даст эффект регенерации любому ближайшему к нему $(thing)игроку$(0)."
+    },
+    {
+      "type": "botania:petal_apothecary",
+      "text": "$(o)Ручной соник, версия четыре$().",
+      "recipe": "botania:petal_apothecary/fallen_kanade"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "botania:floating_fallen_kanade": 1
+  }
+}

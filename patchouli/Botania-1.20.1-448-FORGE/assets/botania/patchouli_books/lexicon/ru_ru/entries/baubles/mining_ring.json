@@ -1,0 +1,17 @@
+{
+  "name": "Кольцо шахтёра",
+  "category": "botania:baubles",
+  "icon": "botania:mining_ring",
+  "advancement": "botania:main/mana_pool_pickup_lexicon",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Кольцо шахтёра$(0) позволяет игроку добывать руду быстрее. Когда оно экипировано и $(thing)Маны$(0) в инвентаре достаточно, игрок получает эффект $(thing)Ускорение II$(0). $(thing)Мана$(0) используется пока игрок машет рукой или экипированным предметом, будь то для нападения, добычи или просто так."
+    },
+    {
+      "type": "crafting",
+      "text": "Копай копай дыру",
+      "recipe": "botania:mining_ring"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Капсула для опыта",
+  "category": "mysticalagriculture:souls",
+  "icon": "mysticalagriculture:experience_capsule",
+  "sortnum": 106,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Капсулы для опыта используются для накопления опыта для создания семян опыта. $(br2)Чтобы собирать опыт, просто держите несколько капсул опыта в инвентаре и подбирайте сферы опыта."
+    },
+    {
+      "type": "crafting",
+      "title": "Создание",
+      "recipe": "mysticalagriculture:experience_capsule"
+    }
+  ]
+}

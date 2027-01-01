@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_3",
+  "icon": "ars_nouveau:glyph_summon_vex",
+  "name": "Призвать Векса",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вызывает трех союзников Вексов, которые атакуют врагов поблизости. Эти Вексы живут недолго, пока не начнут получать урон, но это время можно продлить с помощью дополнения Продления времени."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_summon_vex"
+    }
+  ],
+  "sortnum": 2
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Медумон",
+  "category": "botania:functional_flowers",
+  "icon": "botania:medumone",
+  "advancement": "botania:main/runic_altar_pickup",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Медумон$(0) - цветок, который полностью останавливает мобов.$(p)Пока он получает $(thing)Ману$(0), он заморозит всех мобов в радиусе 6 блоков."
+    },
+    {
+      "type": "botania:petal_apothecary",
+      "text": "$(o)Остановись там, преступная сволочь",
+      "recipe": "botania:petal_apothecary/medumone"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "botania:floating_medumone": 1
+  }
+}

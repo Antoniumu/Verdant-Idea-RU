@@ -1,0 +1,7 @@
+install-backup-1/
+rcon-password.txt
+qa/shots/
+build-tools/test-out/
+build-tools/final-out/test-out/
+*.log
+__pycache__/

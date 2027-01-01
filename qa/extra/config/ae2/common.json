@@ -1,0 +1,123 @@
+{
+  "general": {
+    "unsupportedDeveloperTools": false,
+    "matterCannonBlockDamage_comment": "Разрешает материальной пушке разрушать блоки.",
+    "matterCannonBlockDamage": true,
+    "tinyTntBlockDamage_comment": "Разрешает крохотному динамиту разрушать блоки.",
+    "tinyTntBlockDamage": true,
+    "channels_comment": "Изменяет пропускную способность каналов у кабелей в AE2.",
+    "channels": "default",
+    "spatialAnchorEnableRandomTicks_comment": "Должны ли пространственные якоря форсировать случайные тики чанков и появление сущностей.",
+    "spatialAnchorEnableRandomTicks": true
+  },
+  "automation": {
+    "formationPlaneEntityLimit": 128
+  },
+  "facades": {
+    "allowBlockEntities_comment": "Не поддерживается: разрешает добавлять блок-сущности в белый список фасадов. Может работать, может иметь проблемы с рендером или повредить ваш мир. ИСПОЛЬЗУЙТЕ НА СВОЙ РИСК.",
+    "allowBlockEntities": false
+  },
+  "craftingCPU": {
+    "craftingCalculationTimePerTick": 5,
+    "craftingSimulatedExtraction_comment": "Если true: моделировать извлечение всего содержимого сети при запуске расчёта задания крафта. Если false: использовать кэшированный список доступного содержимого (как в терминалах). Включение может работать немного лучше, но значительно снизит производительность.",
+    "craftingSimulatedExtraction": false
+  },
+  "crafting": {
+    "disassemblyCrafting_comment": "Разрешает разбирать блоки крафта shift-кликом с ними в руке.",
+    "disassemblyCrafting": true,
+    "growthAccelerator_comment": "Число тиков между двумя тиками ускорителя роста кристаллов",
+    "growthAccelerator": 10
+  },
+  "spatialio": {
+    "spatialPowerMultiplier": 1250.0,
+    "spatialPowerExponent": 1.35
+  },
+  "logging": {
+    "blockUpdateLog": false,
+    "packetLog": false,
+    "craftingLog": false,
+    "debugLog": false,
+    "gridLog": false,
+    "chunkLoggerTrace_comment": "Включает логирование трассировки стека для отладочной команды загрузки чанков",
+    "chunkLoggerTrace": false
+  },
+  "battery": {
+    "chargerChargeRate_comment": "Множитель скорости зарядки зарядного устройства, применяемый к скорости зарядки заряжаемых предметов. 2 — всё заряжается вдвое быстрее. 0.5 — вдвое медленнее.",
+    "chargerChargeRate": 1.0,
+    "wirelessTerminal": 1600000,
+    "chargedStaff": 8000,
+    "entropyManipulator": 200000,
+    "portableCell": 20000,
+    "colorApplicator": 20000,
+    "matterCannon": 200000
+  },
+  "worldGen": {
+    "spawnPressesInMeteorites": true,
+    "spawnFlawlessOnly": false
+  },
+  "wireless": {
+    "wirelessBaseCost": 8.0,
+    "wirelessCostMultiplier": 1.0,
+    "wirelessBaseRange": 16.0,
+    "wirelessBoosterRangeMultiplier": 1.0,
+    "wirelessBoosterExp": 1.5,
+    "wirelessHighWirelessCount": 64.0,
+    "wirelessTerminalDrainMultiplier": 1.0
+  },
+  "PortableCells": {
+    "allowDisassembly_comment": "Разрешает разбирать переносные ячейки на ингредиенты рецепта shift+правым кликом",
+    "allowDisassembly": true
+  },
+  "PowerRatios": {
+    "ForgeEnergy": 0.5,
+    "UsageMultiplier": 1.0,
+    "GridEnergyStoragePerNode_comment": "Сколько энергии может хранить внутренний буфер сети на один подключённый к сети узел.",
+    "GridEnergyStoragePerNode": 25.0,
+    "CrystalResonanceGeneratorRate_comment": "Сколько энергии генератор резонанса кристаллов вырабатывает за тик.",
+    "CrystalResonanceGeneratorRate": 20.0,
+    "p2pTunnelEnergyTax_comment": "Стоимость транспортировки энергии через энергетический туннель P2P, выраженная коэффициентом от объёма транспортируемой энергии.",
+    "p2pTunnelEnergyTax": 0.025,
+    "p2pTunnelTransportTax_comment": "Стоимость транспортировки предметов/жидкостей через туннели P2P, выраженная в энергии AE за эквивалентную операцию шины ввода-вывода для транспортируемого типа объекта (т. е. предметы = за 1 предмет, жидкости = за 125 мб).",
+    "p2pTunnelTransportTax": 0.025
+  },
+  "Condenser": {
+    "MatterBalls": 256,
+    "Singularity": 256000
+  },
+  "tickRates": {
+    "_comment": "Настройки вибрационной камеры",
+    "InterfaceMin": 5,
+    "InterfaceMax": 120,
+    "ImportBusMin": 5,
+    "ImportBusMax": 40,
+    "ExportBusMin": 5,
+    "ExportBusMax": 60,
+    "AnnihilationPlaneMin": 2,
+    "AnnihilationPlaneMax": 120,
+    "METunnelMin": 5,
+    "METunnelMax": 20,
+    "InscriberMin": 1,
+    "InscriberMax": 20,
+    "ChargerMin": 10,
+    "ChargerMax": 10,
+    "IOPortMin": 1,
+    "IOPortMax": 5,
+    "VibrationChamberMin": 10,
+    "VibrationChamberMax": 40,
+    "StorageBusMin": 5,
+    "StorageBusMax": 60,
+    "ItemTunnelMin": 5,
+    "ItemTunnelMax": 60,
+    "LightTunnelMin": 5,
+    "LightTunnelMax": 60
+  },
+  "vibrationChamber": {
+    "_comment": "Settings for the Vibration Chamber",
+    "baseEnergyPerFuelTick_comment": "Энергия AE, вырабатываемая за тик горения топлива (напоминание: уголь = 1600, блок угля = 16000, лава = 20000 тиков горения)",
+    "baseEnergyPerFuelTick": 5.0,
+    "minEnergyPerGameTick_comment": "Минимальное количество AE/t, до которого вибрационная камера может замедляться, когда энергия тратится впустую.",
+    "minEnergyPerGameTick": 4,
+    "baseMaxEnergyPerGameTick_comment": "Максимальное количество AE/t, которое вибрационная камера может вырабатывать за тик, когда вся энергия полностью потребляется.",
+    "baseMaxEnergyPerGameTick": 40
+  }
+}

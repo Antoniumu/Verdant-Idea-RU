@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_1",
+  "icon": "ars_nouveau:glyph_sensitive",
+  "name": "Чувствительность",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Заставляет формы нацеливаться на блоки, на которые они обычно не могут нацелиться. Снаряд и Орбита нацелены на траву, а Прикосновение - на жидкости и воздух. Изменяет нацеливание некоторых эффектов."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_sensitive"
+    }
+  ],
+  "sortnum": 3
+}

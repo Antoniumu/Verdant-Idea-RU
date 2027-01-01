@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_1",
+  "icon": "ars_nouveau:glyph_dispel",
+  "name": "Отпущение",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Снимает с цели все эффекты зелья. При использовании на ведьме с половиной здоровья, ведьма исчезнет в обмен на осколок Викси. Отпущение позволяет прирученным питомцам вернуться в их талисманы."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_dispel"
+    }
+  ],
+  "sortnum": 2
+}

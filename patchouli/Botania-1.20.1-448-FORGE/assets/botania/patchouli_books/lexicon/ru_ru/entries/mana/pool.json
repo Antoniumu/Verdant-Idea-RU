@@ -1,0 +1,94 @@
+{
+  "name": "Бассейн маны",
+  "category": "botania:mana",
+  "icon": "botania:mana_pool",
+  "priority": true,
+  "advancement": "botania:main/pure_daisy_pickup",
+  "turnin": "botania:main/mana_pool_pickup_lexicon",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Бассейн маны$(0), проще говоря, — это хранилище для $(thing)маны$(0).$(p)Он принимает ману от $(l:mana/spreader)$(item)Распространителей маны$(0)$(/l), и любые соседние бассейны будут автоматически заполняться из него.$(p)Всей $(thing)Функциональной флоре$(0) требуется находящийся рядом $(item)Бассейн маны$(0), чтобы черпать из него энергию."
+    },
+    {
+      "type": "text",
+      "text": "$(item)Бассейны маны$(0) бывают двух типов: более слабый, $(item)Разбавленный$(0) вариант, который хранит очень небольшое количество $(thing)маны$(0), и $(item)Обычный$(0) вариант, который хранит в сто раз больше разбавленного.$(p)Когда в других местах говорится «Бассейн маны», имеется в виду обычный."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание $(item)Бассейна маны$(0).",
+      "recipe": "botania:mana_pool"
+    },
+    {
+      "type": "crafting",
+      "text": "Создание $(item)Бассейна разбавленной маны$(0)",
+      "recipe": "botania:diluted_pool"
+    },
+    {
+      "type": "text",
+      "text": "$(item)Бассейн разбавленной маны$(0) может быть полезен как небольшой буфер для цветка или системы, которая использует немного $(thing)маны$(0), поскольку обычный бассейн хранит её $(o)много$(). Благодаря этому показания $(thing)маны$(0) для обычного бассейна будут не очень точны: из-за его масштаба отображаемая полоска на обычном бассейне будет расти очень медленно."
+    },
+    {
+      "type": "text",
+      "text": "Если бросить определённые ресурсы в $(item)Бассейн маны$(0), они напитаются $(thing)маной$(0) из бассейна, превратившись в более магически полезные формы, такие как $(item)Слитки манастали$(0) или $(item)Жемчуг маны$(0).$(p)$(thing)Посох Леса$(0) может считывать уровень $(thing)маны$(0) в бассейне, подобно $(l:mana/spreader)$(item)Распространителю маны$(0)$(/l). $(item)Компаратор из редстоуна$(0) также может выдавать сигнал в зависимости от процента заполнения."
+    },
+    {
+      "type": "text",
+      "text": "Слитки $(item)манастали$(0), как и прочие слитки, можно превратить в блоки или самородки при помощи обычного верстака.$(p)Для красоты Вы можете нажать ПКМ по $(item)Бассейну$(0) любым $(item)Цветочным порошком$(0), чтобы покрасить его в один из шестнадцати цветов. Удобно в качестве украшения, а также для того, чтобы различать бассейны."
+    },
+    {
+      "type": "botania:mana_infusion",
+      "heading": "Манасталь",
+      "text": "Создание $(item)Манастали$(0)",
+      "recipes": [
+        "botania:mana_infusion/manasteel",
+        "botania:mana_infusion/manasteel_block"
+      ]
+    },
+    {
+      "type": "botania:mana_infusion",
+      "text": "Создание $(item)Жемчуга маны$(0)",
+      "recipes": "botania:mana_infusion/mana_pearl"
+    },
+    {
+      "type": "botania:mana_infusion",
+      "text": "Создание $(item)Маналмазов$(0)",
+      "recipes": [
+        "botania:mana_infusion/mana_diamond",
+        "botania:mana_infusion/mana_diamond_block"
+      ]
+    },
+    {
+      "type": "botania:mana_infusion",
+      "text": "Создание $(item)Порошка маны$(0)",
+      "recipes": [
+        "botania:mana_infusion/mana_powder_dust",
+        "botania:mana_infusion/mana_powder_dye"
+      ]
+    },
+    {
+      "type": "botania:mana_infusion",
+      "text": "Наполнение $(item)Манастекла$(0): прозрачное бесшовное стекло",
+      "recipes": "botania:mana_infusion/mana_glass"
+    },
+    {
+      "type": "botania:mana_infusion",
+      "text": "Наполнение $(item)нити$(0) маной",
+      "recipes": "botania:mana_infusion/mana_string"
+    },
+    {
+      "type": "crafting",
+      "text": "Использование $(item)Мананити$(0) для создания $(item)Паутины$(0)",
+      "recipe": "botania:cobweb"
+    },
+    {
+      "type": "botania:mana_infusion",
+      "text": "Ну просто космическое печенье!",
+      "recipes": "botania:mana_infusion/mana_cookie"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "botania:manasteel_nugget": 6,
+    "botania:mana_glass_pane": 11
+  }
+}

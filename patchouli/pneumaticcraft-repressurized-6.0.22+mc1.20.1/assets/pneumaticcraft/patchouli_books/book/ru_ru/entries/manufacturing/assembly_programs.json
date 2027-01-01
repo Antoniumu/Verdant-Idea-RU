@@ -1,0 +1,18 @@
+{
+  "name": "Сборочные программы",
+  "icon": "pneumaticcraft:assembly_program_laser",
+  "category": "pneumaticcraft:manufacturing",
+  "advancement": "pneumaticcraft:printed_circuit_board",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(thing)Сборочные программы/$ необходимо вставлять в $(l:manufacturing/assembly_system)сборочный контроллер/$, чтобы указать ему, какую операцию нужно выполнить. Их нельзя создать, их можно только получить в обмен: либо у $(thing)жителей-механиков/$, либо через $(l:tools/amadron_tablet)планшет Amadron/$."
+    },
+    {
+      "type": "spotlight",
+      "title": "Сверление и прожиг",
+      "item": "pneumaticcraft:assembly_program_drill_laser",
+      "text": "$(item)Сборочная программа: Сверление & Прожиг/$ немного особенная. Она не обрабатывает отдельно рецепты сверления и лазера; вместо этого она даёт единый метод для двухэтапных рецептов, включающих этапы сверления $(italic)и/$ прожига, например для $(l:tubes/pressure_tubes#advanced)продвинутых напорных труб/$."
+    }
+  ]
+}

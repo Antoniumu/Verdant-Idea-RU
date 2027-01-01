@@ -1,0 +1,38 @@
+{
+	"name": "Основные материалы",
+	"icon": "pneumaticcraft:ingot_iron_compressed",
+	"category": "pneumaticcraft:base_concepts",
+	"pages": [
+		{
+			"type": "text",
+			"text": "$(pncr) не создаёт в мире лишних руд. Чтобы начать, вам понадобятся лишь $(item)Слитки железа/$ , которые вы превратите в $(item)Слитки сжатого железа$() , используемые во многих рецептах мода.$(p)Для этого бросьте $(item)Слитки железа/$ на землю и устройте поблизости взрыв. $(item)ТНТ/$ подойдёт, но подойдёт и любой другой взрыв."
+		},
+		{
+			"type": "image",
+			"images": [
+				"pneumaticcraft:textures/patchouli/compressed_iron.png"
+			],
+			"text": "$(italic)      Отойдите назад/$"
+		},
+		{
+			"type": "spotlight",
+			"anchor": "compressed_iron_ingot",
+			"item": "pneumaticcraft:ingot_iron_compressed",
+			"text": "Предупреждение: побочным эффектом взрыва вы потеряете около 20% слитков. Чтобы избежать этого, $(item)слитки сжатого железа/$ можно также крафтить в $(l:manufacturing/pressure_chamber)Барокамере/$. Однако, чтобы скрафтить саму $(thing)Барокамеру/$ , вам понадобятся $(item)Слитки сжатого железа/$ , так что некоторая начальная потеря неизбежна."
+		},
+		{
+			"type": "pneumaticcraft:pressure_chamber",
+			"recipe": "pneumaticcraft:pressure_chamber/compressed_iron_ingot"
+		},
+		{
+			"type": "crafting",
+			"anchor": "compressed_iron_block",
+			"recipe": "pneumaticcraft:compressed_iron_block_from_ingot",
+			"text": "$(item)Блок сжатого железа/$ — отличный $(l:base_concepts/heat)Проводник тепла/$ , его можно использовать, чтобы предоставить больше граней для присоединения $(l:machines/heat_sink)Радиаторов/$ к машинам, производящим тепло. Однако см. также $(l:machines/heat_pipe)Тепловые трубы/$."
+		},
+		{
+			"type": "pneumaticcraft:pressure_chamber",
+			"recipe": "pneumaticcraft:pressure_chamber/compressed_iron_block"
+		}
+	]
+}

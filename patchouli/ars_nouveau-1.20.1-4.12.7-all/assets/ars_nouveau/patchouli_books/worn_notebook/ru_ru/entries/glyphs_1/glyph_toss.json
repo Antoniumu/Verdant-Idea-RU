@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_1",
+  "icon": "ars_nouveau:glyph_toss",
+  "name": "Бросок",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Заставляет заклинателя поместить предмет из своего инвентаря в определенное место. Если этот глиф используется на инвентаре, предмет будет пытаться быть вставленным в него."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_toss"
+    }
+  ],
+  "sortnum": 2
+}

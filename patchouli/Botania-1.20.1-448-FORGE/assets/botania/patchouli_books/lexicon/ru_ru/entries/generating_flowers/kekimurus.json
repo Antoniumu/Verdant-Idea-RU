@@ -1,0 +1,21 @@
+{
+  "name": "Кикиморус",
+  "category": "botania:generating_flowers",
+  "icon": "botania:kekimurus",
+  "entry_color": "aa00",
+  "advancement": "botania:main/elf_lexicon_pickup",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Тортик$(0) это восхитительно, каждый любит его, включая цветы.$(p)$(item)Кикиморус$(0) один из любителей $(item)Тортов$(0), и съест любой, который будет расположен рядом, перерабатывая полученные калории в $(thing)Ману$(0)."
+    },
+    {
+      "type": "botania:petal_apothecary",
+      "text": "$(o)топ кек$()",
+      "recipe": "botania:petal_apothecary/kekimurus"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "botania:floating_kekimurus": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:armor",
+  "icon": "ars_nouveau:thread_amethyst_golem",
+  "name": "Аметистовый голем",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Даёт 15%% сопротивления отбрасыванию за каждый уровень."
+    },
+    {
+      "type": "ars_nouveau:apparatus_recipe",
+      "recipe": "ars_nouveau:thread_amethyst_golem"
+    }
+  ],
+  "sortnum": 99
+}

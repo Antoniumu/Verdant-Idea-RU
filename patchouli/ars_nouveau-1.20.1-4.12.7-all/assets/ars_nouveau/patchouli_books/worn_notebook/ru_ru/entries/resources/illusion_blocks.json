@@ -1,0 +1,39 @@
+{
+  "category": "ars_nouveau:resources",
+  "icon": "ars_nouveau:ghostweave",
+  "name": "Блоки иллюзий",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Mirrorweave может воспроизводить внешний вид любого блока, который используется на нем. Эти блоки будут иметь те же коллизии и освещение, что и их реплицированный блок. Sense Magic раскроет иллюзию. Все блоки иллюзий также можно использовать в качестве рамок для порталов. Направление света на блок иллюзий позволит ему излучать свет."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:mirrorweave"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Falseweave обладает теми же свойствами, что и Mirrorweave, но через него можно пройти, как через воздух. Sense Magic сделает блок невидимым, открывая любые скрытые пути."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:falseweave"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Призрачная ткань обладает теми же свойствами, что и Зеркальная ткань, но ее можно превратить в невидимую стену, наложив на нее Невидимость. Использование Dispel снова откроет блок. Sense Magic заставит блок снова стать твердым."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:ghostweave"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Skyweave отобразит скайбокс того измерения, в котором он находится. Чтобы переключить скайбокс и показать фасад, примените к нему Dispel. Фасад может быть установлен в другой блок, например Mirrorweave."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:sky_block"
+    }
+  ]
+}

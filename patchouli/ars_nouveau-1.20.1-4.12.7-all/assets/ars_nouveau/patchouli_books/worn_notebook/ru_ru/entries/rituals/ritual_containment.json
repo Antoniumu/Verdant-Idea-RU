@@ -1,0 +1,15 @@
+{
+  "category": "ars_nouveau:rituals",
+  "icon": "ars_nouveau:ritual_containment",
+  "name": "Удержание",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Захватывает ближайшую сущность и помещает ее в любые расположенные рядом Удерживающие кувшины. После первого захвата для продолжения этого ритуала требуется дополнительный Источник. Мобы и кувшины должны находиться в пределах 3 блоков от Жаровни."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:ritual_containment"
+    }
+  ]
+}

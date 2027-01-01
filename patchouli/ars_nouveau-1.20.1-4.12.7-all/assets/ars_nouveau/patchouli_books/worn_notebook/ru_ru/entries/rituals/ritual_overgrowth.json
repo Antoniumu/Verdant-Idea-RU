@@ -1,0 +1,15 @@
+{
+  "category": "ars_nouveau:rituals",
+  "icon": "ars_nouveau:ritual_overgrowth",
+  "name": "Гипертрофия",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Иногда в области вокруг него возникают блоки костной муки. Для работы этого ритуала требуется Источник. Если его дополнить костяным блоком, то этот ритуал заставит детенышей животных расти быстрее."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:ritual_overgrowth"
+    }
+  ]
+}

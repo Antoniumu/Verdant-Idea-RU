@@ -1,0 +1,19 @@
+{
+  "name": "Виджет «Условие для Дрона - Существо»",
+  "icon": "pneumaticcraft:textures/progwidgets/condition_drone_entity_piece.png",
+  "category": "pneumaticcraft:widget_cond",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Это виджет $(l:programming/conditions)условия/$.$(p)Виджет $(thing)«Условие для Дрона - Существо»/$ позволяет проверить сущность, которую этот $(l:tools/drone)дрон/$ в данный момент переносит. Можно добавить необязательный виджет $(l:programming/text)«Текст»/$ с $(l:base_concepts/entity_filter)фильтром сущностей/$, чтобы фильтровать проверяемую сущность. Без виджета $(thing)«Текст»/$ условие будет истинным, если переносится $(italic)любая/$ сущность."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/condition_drone_entity_piece.png"
+      ],
+      "text": "$(italic)Виджет «Условие для Дрона - Существо»/$"
+    }
+  ]
+}

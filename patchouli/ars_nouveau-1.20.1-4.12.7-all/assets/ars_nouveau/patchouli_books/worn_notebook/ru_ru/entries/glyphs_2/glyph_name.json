@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_2",
+  "icon": "ars_nouveau:glyph_name",
+  "name": "Имя",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Присваивает имя существу после заданного имени заклинания. Можно переопределить тегом имени в хотбаре."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_name"
+    }
+  ],
+  "sortnum": 2
+}

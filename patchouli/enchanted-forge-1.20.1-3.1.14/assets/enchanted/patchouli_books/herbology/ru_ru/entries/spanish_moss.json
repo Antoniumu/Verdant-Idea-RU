@@ -1,0 +1,29 @@
+{
+  "name": "Испанский мох",
+  "icon": "enchanted:textures/block/spanish_moss.png",
+  "category": "enchanted:mutated_plants",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Эпифитное цветковое растение, похожее на мох или лишайник, растущее на деревьях в тропическом или субтропическом климате. Испанский мох часто используется при создании поппет.$(br2)Его следует собирать ножницами, чтобы сохранить целым.$(br2)$(bold)Получение:$()$(br)Мутируется из мелких растений."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "enable_visualize": false,
+      "multiblock": {
+        "mapping": {
+          "0": "enchanted:spanish_moss[south=true]"
+        },
+        "pattern": [
+          [
+            "0"
+          ],
+          [
+            " "
+          ]
+        ]
+      }
+    }
+  ],
+  "read_by_default": true
+}

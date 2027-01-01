@@ -1,0 +1,17 @@
+{
+  "name": "Зачарователь",
+  "category": "mysticalagriculture:souls",
+  "icon": "mysticalagriculture:enchanter",
+  "sortnum": 110,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Зачарователь — это блок, позволяющий зачаровывать инструменты и броню с помощью различных материалов для создания и эссенции опыта. $(br2)Зачарователь может накладывать зачарования как на книги, так и на инструменты и броню, подобно наковальне."
+    },
+    {
+      "type": "crafting",
+      "title": "Создание",
+      "recipe": "mysticalagriculture:enchanter"
+    }
+  ]
+}

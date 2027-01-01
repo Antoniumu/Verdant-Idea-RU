@@ -1,0 +1,21 @@
+{
+	"name": "Продвинутая воздушная канистра",
+	"icon": "pneumaticcraft:reinforced_air_canister",
+	"category": "pneumaticcraft:components",
+	"advancement": "pneumaticcraft:advanced_pressure_tube",
+	"pages": [
+		{
+			"type": "text",
+			"text": "Как и её младший собрат — $(l:components/air_canister)Воздушная канистра/$ , $(thing)Продвинутая воздушная канистра/$ хранит воздух и может заряжаться и разряжаться на $(l:machines/charging_station)Станции заправки/$. Однако у неё увеличенный объём 6000mL, и её можно зарядить до 20 бар (она не взорвётся)."
+		},
+		{
+			"type": "text",
+			"text": "Интересный способ использования $(thing)Продвинутой воздушной канистры/$ — как массовое хранилище воздуха в сочетании с инвентарём, например сундуком, и $(l:tubes/pressure_tubes)Напорной трубой/$ с $(l:tubes/charging_module)Зарядным модулем/$. Это может стать ещё интереснее с $(l:machines/aerial_interface)Воздушным интерфейсом/$ и (ванильным) $(thing)Сундуком Края/$..."
+		},
+		{
+			"type": "crafting",
+			"text": "Создание продвинутой воздушной канистры",
+			"recipe": "pneumaticcraft:reinforced_air_canister"
+		}
+	]
+}

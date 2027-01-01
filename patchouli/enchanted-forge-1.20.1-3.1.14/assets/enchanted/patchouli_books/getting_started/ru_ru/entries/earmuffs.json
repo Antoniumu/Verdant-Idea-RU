@@ -1,0 +1,16 @@
+{
+  "name": "Наушники",
+  "icon": "enchanted:earmuffs",
+  "category": "enchanted:tools",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Наушники дают некоторую защиту от врагов, использующих звуковые атаки, например крики, и их можно считать просто необходимыми при обращении с мандрагорами и банши."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "enchanted:earmuffs"
+    }
+  ],
+  "read_by_default": true
+}

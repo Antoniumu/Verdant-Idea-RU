@@ -1,0 +1,15 @@
+{
+  "category": "ars_nouveau:equipment",
+  "icon": "ars_nouveau:amulet_of_mana_regen",
+  "name": "Амулет регенерации маны",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Незначительно увеличивает восстановление маны."
+    },
+    {
+      "type": "ars_nouveau:apparatus_recipe",
+      "recipe": "ars_nouveau:amulet_of_mana_regen"
+    }
+  ]
+}

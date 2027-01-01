@@ -1,0 +1,1590 @@
+{
+	default_hide_dependency_lines: false
+	default_min_width: 250
+	default_quest_shape: ""
+	filename: "chapter_3"
+	group: "588E31E1F63967F1"
+	icon: "minecraft:egg"
+	id: "1A9854FCF8097C89"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["1D30D62E46B7D1F9"]
+			description: ["Кабели готовы, теперь пора построить МЭ-регулятор. Это главная часть сети хранения, соединяющая все машины по каналам."]
+			entity_vis_size: 1.0f
+			id: "70132B74049682B4"
+			rewards: [{
+				count: 8
+				id: "6C80F625961C3BAA"
+				item: "ae2:certus_quartz_crystal"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1D8D48C7E5BA3DCD"
+				item: "ae2:controller"
+				type: "item"
+			}]
+			title: "Новая сеть"
+			x: 3.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["63C725E4D3A725F0"]
+			description: ["Получить пресс-матрицы было несложно. Теперь пора сделать &eвырезатель&r и процессоры. Процессоры — важная часть компонентов хранения, поэтому лучше сделать несколько уже сейчас."]
+			entity_vis_size: 1.0f
+			icon: "ae2:inscriber"
+			id: "0B509BD6DE1B74ED"
+			rewards: [{
+				count: 8
+				id: "66F601F18B61633B"
+				item: "ae2:printed_silicon"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "47A8358BC3981A88"
+					item: "ae2:calculation_processor"
+					type: "item"
+				}
+				{
+					id: "296D4C500B5EE961"
+					item: "ae2:engineering_processor"
+					type: "item"
+				}
+				{
+					id: "5C09B5D98D418974"
+					item: "ae2:logic_processor"
+					type: "item"
+				}
+			]
+			title: "Мощность обработки"
+			x: 1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["736F3BA4ECF46938"]
+			description: ["Любой рецепт, помещённый в поставщик шаблонов, сначала нужно закодировать на пустой шаблон. Это делается в терминале кодирования шаблонов."]
+			entity_vis_size: 1.0f
+			icon: "ae2:blank_pattern"
+			id: "5A096D17B4D868F9"
+			rewards: [{
+				count: 4
+				id: "614C6979ED4B05F2"
+				item: "ae2:blank_pattern"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "49A77DBE53ABC0CE"
+					item: "ae2:pattern_encoding_terminal"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "1873E46621E281B8"
+					item: { Count: 8, id: "ae2:blank_pattern" }
+					type: "item"
+				}
+			]
+			title: "Обработка шаблонов"
+			x: 4.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["281F7EFB760AC770"]
+			description: ["Чтобы система МЭ могла что-либо создавать, она должна знать рецепты. Поставщики шаблонов сами ничего не создают, но могут снабжать предметами из шаблонов изготовления, а также принимать созданные предметы в систему. "]
+			entity_vis_size: 1.0f
+			id: "736F3BA4ECF46938"
+			rewards: [{
+				count: 8
+				id: "55DAE449290C9F22"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			tasks: [{
+				id: "565B798EC30B315E"
+				item: "ae2:pattern_provider"
+				type: "item"
+			}]
+			title: "Место для шаблонов"
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A096D17B4D868F9"]
+			description: ["Любой рецепт, закодированный как рецепт изготовления, можно создавать с помощью молекулярных сборщиков. К каждому поставщику шаблонов можно подключить 6 таких сборщиков, и они не используют каналы."]
+			entity_vis_size: 1.0f
+			id: "65BB0A3B3C91936D"
+			rewards: [{
+				count: 8
+				id: "064380E722F83E34"
+				item: "ae2:certus_quartz_crystal"
+				type: "item"
+			}]
+			tasks: [{
+				id: "79F43881E76C2177"
+				item: "ae2:molecular_assembler"
+				type: "item"
+			}]
+			title: "Лёгкая сборка"
+			x: 5.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["0B509BD6DE1B74ED"]
+			description: ["Многие рецепты также требуют флюисовых кристаллов. Чтобы их получить, сначала сделайте &eзарядник&r, куда можно поместить &aистинный кварц&r, чтобы зарядить его. Когда он заряжен, останется смешать &aзаряженный кристалл истинного кварца&r, &aредстоун&r и &aкварц Незера&r в &3воде&r."]
+			entity_vis_size: 1.0f
+			icon: "ae2:charger"
+			id: "7492F213370043E0"
+			rewards: [{
+				count: 8
+				id: "70AB377F0477126C"
+				item: "ae2:fluix_crystal"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "37E8173312E7B7D6"
+					item: "ae2:charged_certus_quartz_crystal"
+					type: "item"
+				}
+				{
+					id: "43FF81D06ED729C2"
+					item: "ae2:fluix_crystal"
+					type: "item"
+				}
+			]
+			title: "Зарядка кристаллов"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7492F213370043E0"]
+			description: ["Теперь, когда все компоненты доступны, неплохо бы сделать кабели. У флюисовых кабелей 8 каналов, каждый из которых можно использовать для подключения машины МЭ к регулятору."]
+			entity_vis_size: 1.0f
+			id: "1D30D62E46B7D1F9"
+			rewards: [{
+				count: 4
+				id: "5F520C6A0588D124"
+				item: "ae2:fluix_crystal"
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "6F266C8439331E68"
+				item: "ae2:fluix_glass_cable"
+				type: "item"
+			}]
+			title: "Флюисовые кабели"
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["70132B74049682B4"]
+			description: ["Регулятор готов, и что дальше? Первое, что стоит сделать, — МЭ-дисковод. По умолчанию он ничего не хранит, но у него 10 слотов, которые можно заполнить ячейками хранения."]
+			entity_vis_size: 1.0f
+			id: "2E4BECB06BC738BE"
+			rewards: [{
+				count: 8
+				id: "68D40DCAE985A15B"
+				item: "ae2:certus_quartz_crystal"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7F4058AEE732C6BE"
+				item: "ae2:drive"
+				type: "item"
+			}]
+			title: "Десять в одном"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["309F57738234FA4A"]
+			description: ["Кажется, каждый рецепт изготовления становится всё сложнее и занимает всё больше времени. Пора наконец заняться нормальной автоматизацией крафта. Хранилище для изготовления — это процессор, необходимый для любого автокрафта. Подключить можно несколько хранилищ, но можно сделать и одно побольше."]
+			entity_vis_size: 1.0f
+			id: "281F7EFB760AC770"
+			rewards: [{
+				count: 4
+				id: "1E8D0B43DFEF1427"
+				item: "ae2:certus_quartz_crystal"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2E2B8E483ACDDE89"
+				item: "ae2:1k_crafting_storage"
+				type: "item"
+			}]
+			title: "Процессор изготовления"
+			x: 4.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["281F7EFB760AC770"]
+			description: ["Каким бы большим ни было хранилище для изготовления, оно может обрабатывать только по одному предмету за раз. Блоки совместной обработки позволяют обрабатывать больше предметов одновременно, поэтому стоит обзавестись несколькими."]
+			entity_vis_size: 1.0f
+			id: "0F50153CF8A63CF5"
+			rewards: [{
+				count: 4
+				id: "00AF80D97F505DB1"
+				item: "ae2:certus_quartz_crystal"
+				type: "item"
+			}]
+			tasks: [{
+				id: "533FFDF751548F01"
+				item: "ae2:crafting_accelerator"
+				type: "item"
+			}]
+			title: "Многопоточность"
+			x: 5.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2E4BECB06BC738BE"]
+			description: ["Чтобы легко просматривать предметы, хранящиеся в системе, и брать их оттуда, нужен терминал изготовления. Конечно, можно обойтись обычным терминалом, но зачем усложнять крафт?"]
+			entity_vis_size: 1.0f
+			id: "37BEA95ECD16976B"
+			rewards: [{
+				count: 4
+				id: "1A71C640C9FC6B18"
+				item: "ae2:fluix_crystal"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7760549E54433C89"
+				item: "ae2:crafting_terminal"
+				type: "item"
+			}]
+			title: "Терминалы"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2E4BECB06BC738BE"]
+			description: ["У каждой предметной ячейки хранения 63 слота для разных типов предметов, но количество хранимых байт различается. Если собрать что-то вроде массового хранилища, даже ячеек на 1k может хватить. Если нет, лучше сделать ячейки побольше."]
+			entity_vis_size: 1.0f
+			id: "309F57738234FA4A"
+			rewards: [{
+				count: 8
+				id: "214D1D9768467ED2"
+				item: "ae2:certus_quartz_crystal"
+				type: "item"
+			}]
+			tasks: [{
+				id: "327957DE65DCB0E6"
+				item: {
+					Count: 1
+					id: "ae2:item_storage_cell_1k"
+					tag: { }
+				}
+				type: "item"
+			}]
+			title: "Сундук получше"
+			x: 3.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["37BEA95ECD16976B"]
+			description: ["Надоело постоянно бегать к терминалу изготовления? Тогда стоит обзавестись беспроводной версией: работает она так же, но хранится в инвентаре! Чтобы она заработала, подключите её к беспроводной точке доступа. А с усилителями точка будет покрывать большую область."]
+			entity_vis_size: 1.0f
+			icon: "ae2:wireless_crafting_terminal"
+			id: "7A37EE57084138A9"
+			rewards: [{
+				count: 8
+				id: "6798CF349DE89CDE"
+				item: "ae2:fluix_crystal"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "474072B04FE79A9D"
+					item: "ae2:wireless_access_point"
+					type: "item"
+				}
+				{
+					id: "7EF638F22046AB89"
+					item: "ae2:wireless_crafting_terminal"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4312442354CE2C30"
+					item: { Count: 4, id: "ae2:wireless_booster" }
+					type: "item"
+				}
+			]
+			title: "Снова в сети"
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["736F3BA4ECF46938"]
+			description: ["МЭ-интерфейс напоминает сундук, который старается поддерживать определённое количество выбранных предметов. Он сам не вставляет и не забирает предметы, так что для этого нужен другой способ."]
+			entity_vis_size: 1.0f
+			id: "1B8A8F031BEEB264"
+			rewards: [{
+				count: 8
+				id: "33C29451C6E64C9A"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			tasks: [{
+				id: "06187710EC21C1B8"
+				item: "ae2:interface"
+				type: "item"
+			}]
+			title: "Лёгкий доступ"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1B8A8F031BEEB264"]
+			description: ["Шины хранения можно использовать, чтобы подключать внешние хранилища к системе МЭ. Это очень полезно, если не хочется переносить все сундуки и ящики в ячейки хранения."]
+			entity_vis_size: 1.0f
+			id: "504682A4F55067D4"
+			rewards: [{
+				count: 8
+				id: "60377694DC4FDCB3"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			tasks: [{
+				id: "473B3C30E303F595"
+				item: "ae2:storage_bus"
+				type: "item"
+			}]
+			title: "Интеграция хранилища"
+			x: 6.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1B8A8F031BEEB264"]
+			description: ["Шина импорта может забирать предметы из инвентарей, а шина экспорта — вставлять предметы в инвентари. Это очень полезно, если нужен постоянный поток предметов или просто нужно вставлять предметы в систему."]
+			entity_vis_size: 1.0f
+			icon: "ae2:import_bus"
+			id: "3F57B88008C5A6E4"
+			rewards: [{
+				count: 4
+				id: "4C697A3AFD18CCBB"
+				item: "ae2:fluix_crystal"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6EF592BB00F90512"
+					item: "ae2:import_bus"
+					type: "item"
+				}
+				{
+					id: "56AA261A6E835D26"
+					item: "ae2:export_bus"
+					type: "item"
+				}
+			]
+			title: "Импорт \\& Экспорт"
+			x: 6.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7BEE2C80EE684373"]
+			description: ["Иногда трудно подключить некоторые машины к системе, поэтому стоит обзавестись несколькими P2P-туннелями. Главное — не забыть настроить их картой памяти."]
+			entity_vis_size: 1.0f
+			icon: "ae2:me_p2p_tunnel"
+			id: "785E841D9A13B363"
+			rewards: [{
+				count: 4
+				id: "7819949D77AA799F"
+				item: "ae2:fluix_crystal"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 2L
+					id: "5314DE9BC76FDED2"
+					item: "ae2:me_p2p_tunnel"
+					type: "item"
+				}
+				{
+					id: "19F3110CE30D0C03"
+					item: {
+						Count: 1
+						id: "ae2:memory_card"
+						tag: { }
+					}
+					type: "item"
+				}
+			]
+			title: "Беспроводное соединение"
+			x: 4.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7A37EE57084138A9"]
+			description: ["Хотите получить доступ к системе отовсюду? Карта квантового моста это позволяет, хотя может обойтись недёшево."]
+			entity_vis_size: 1.0f
+			id: "3FF3805E0353469B"
+			rewards: [{
+				count: 8
+				id: "3198FE1788FB805C"
+				item: "ae2:fluix_crystal"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2F4AA3A30A0F652D"
+				item: "ae2wtlib:quantum_bridge_card"
+				type: "item"
+			}]
+			title: "Всегда на связи"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1D30D62E46B7D1F9"]
+			description: ["Раздражает считать каналы или обнаруживать их нехватку? Больше не придётся! Умные кабели позволяют легко проверить, сколько каналов сейчас используется, а у плотных кабелей их сразу 32!"]
+			entity_vis_size: 1.0f
+			icon: "ae2:fluix_smart_cable"
+			id: "7BEE2C80EE684373"
+			rewards: [{
+				count: 4
+				id: "68C6580E69A59106"
+				item: "ae2:fluix_crystal"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "273386DEB12AFD28"
+					item: "ae2:fluix_smart_cable"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6F6DF409F0E549AF"
+					item: "ae2:fluix_smart_dense_cable"
+					type: "item"
+				}
+			]
+			title: "Умная проводка"
+			x: 3.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3F57B88008C5A6E4"]
+			description: [
+				"Хотите автоматически размещать или разрушать блоки? Эти плоскости как раз для этого! "
+				""
+				"Плоскость уничтожения может разрушать блоки и подбирать предметы. Её также можно зачаровать чарами для кирки."
+				""
+				"Плоскость формирования может размещать блоки и выбрасывать предметы."
+			]
+			entity_vis_size: 1.0f
+			icon: "ae2:formation_plane"
+			id: "0EB8F204AE1D88BD"
+			rewards: [{
+				count: 4
+				id: "3F26649D01735154"
+				item: "ae2:fluix_crystal"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "7D98F305F26DE2DA"
+					item: "ae2:annihilation_plane"
+					type: "item"
+				}
+				{
+					id: "269B08C48FB05BF8"
+					item: "ae2:formation_plane"
+					type: "item"
+				}
+			]
+			title: "Блоки в предметы, предметы в блоки"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0D21C2AE9517DC9B"]
+			description: ["Последовательный сборщик можно использовать для автокрафта предметов за счёт энергии."]
+			entity_vis_size: 1.0f
+			id: "204C796D9235A47D"
+			rewards: [{
+				id: "37E391BD94769EEA"
+				item: "thermal:machine_frame"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0368B7C39018229B"
+				item: "thermal:machine_crafter"
+				type: "item"
+			}]
+			title: "Улучшенный автокрафт"
+			x: -4.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2558ED04354353B5"]
+			description: ["Каркас машины — самая базовая основа любой машины Thermal."]
+			entity_vis_size: 1.0f
+			id: "79F6A56E937E1C12"
+			rewards: [{
+				count: 8
+				id: "5D3965A426E7FC51"
+				item: "thermal:steel_ingot"
+				type: "item"
+			}]
+			tasks: [{
+				id: "79C0D6CD96D20D10"
+				item: "thermal:machine_frame"
+				type: "item"
+			}]
+			x: -7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7E725B5FF3B9ECE8"]
+			description: ["Смеситель жидкостей позволяет превращать латекс в резину в твёрдой форме. Затем резину можно переплавить в вулканизированную резину, у которой много применений в машинах."]
+			entity_vis_size: 1.0f
+			id: "572C8401F6807F6C"
+			rewards: [{
+				count: 8
+				id: "2C63AAC40AC4C9DF"
+				item: "thermal:rubber"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3A2912B516B93CDF"
+				item: "thermal:cured_rubber"
+				type: "item"
+			}]
+			title: "Вулканизация"
+			x: -9.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["42D12DACA7AFEC63"]
+			description: ["Латекс можно добывать из деревьев с помощью древесного экстрактора. Это важнейший компонент резины."]
+			entity_vis_size: 1.0f
+			id: "7E725B5FF3B9ECE8"
+			rewards: [{
+				id: "3F0495C683826D02"
+				item: "thermal:device_tree_extractor"
+				type: "item"
+			}]
+			tasks: [{
+				id: "157316B7869CA6CA"
+				item: "thermal:device_tree_extractor"
+				type: "item"
+			}]
+			title: "Латекс"
+			x: -9.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["46FB107C9EC7F326"]
+			description: ["Измельчитель может перерабатывать сырьё в пыль, с шансом на дополнительный выход."]
+			entity_vis_size: 1.0f
+			id: "6EF1B0E7B25022DF"
+			rewards: [{
+				id: "0D1889F8EC1AE5D0"
+				item: "thermal:machine_frame"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4AB6183FE49E4403"
+				item: "thermal:machine_pulverizer"
+				type: "item"
+			}]
+			title: "Обработка руды"
+			x: -3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7206BF3CB73BECE8"]
+			description: ["Иногда одного умения что-то сделать недостаточно. Мультисервопресс — элегантная альтернатива прессу для металла: он намного компактнее, и его можно улучшать."]
+			entity_vis_size: 1.0f
+			id: "18ED3369E297414C"
+			rewards: [{
+				id: "641EF37C5B4CDBFB"
+				item: "thermal:machine_frame"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4234FAC483ABFDB1"
+				item: "thermal:machine_press"
+				type: "item"
+			}]
+			title: "Компактный пресс"
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["79F6A56E937E1C12"]
+			description: ["Редстоуновая печь может переплавлять предметы за счёт потока редстоуна."]
+			entity_vis_size: 1.0f
+			id: "4E98BA87B8EB00F3"
+			optional: true
+			rewards: [{
+				id: "12DEF6ADFF1DC9D9"
+				item: "thermal:machine_frame"
+				type: "item"
+			}]
+			tasks: [{
+				id: "203C6DC8115B07CA"
+				item: "thermal:machine_furnace"
+				type: "item"
+			}]
+			title: "Редстоуновая печь"
+			x: -8.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1CE8900DB122F5AF"]
+			description: ["Каркас машины годится только для самых базовых машин. Для продвинутых машин нужны материалы намного лучше — например, упрочнённые интегральные компоненты."]
+			entity_vis_size: 1.0f
+			id: "0D21C2AE9517DC9B"
+			rewards: [{
+				count: 8
+				id: "3D5AE23AA0F5EDBE"
+				item: "thermal:invar_ingot"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0395553DACC92A08"
+				item: "thermal:upgrade_augment_1"
+				type: "item"
+			}]
+			title: "Инварный каркас"
+			x: -5.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["45F4646844F3D492"]
+			description: ["Сигналум — это сплав, который можно получить только в индукционной печи. Он намного лучше инвара и подходит для более продвинутых машин."]
+			entity_vis_size: 1.0f
+			id: "46FB107C9EC7F326"
+			rewards: [{
+				count: 8
+				id: "22A52899BD98597A"
+				item: "thermal:signalum_ingot"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4ABFAFD02CB72ADD"
+				item: "thermal:upgrade_augment_2"
+				type: "item"
+			}]
+			title: "Усиленный каркас"
+			x: -3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3A05B71DFEB3739A"]
+			description: ["Эндериум — лучший сплав, который можно получить в машинах Thermal. Он нужен для печатной платы высокой мощности."]
+			entity_vis_size: 1.0f
+			id: "7206BF3CB73BECE8"
+			rewards: [{
+				count: 4
+				id: "07898D2B781BD369"
+				item: "thermal:enderium_ingot"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3F34F197FCA47F30"
+				item: "thermal:upgrade_augment_3"
+				type: "item"
+			}]
+			title: "Сила эндериума"
+			x: -0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0D21C2AE9517DC9B"]
+			description: ["Индукционная печь — это улучшенная плавильня сплавов, способная выплавлять сплавы сразу из 3 предметов."]
+			entity_vis_size: 1.0f
+			id: "45F4646844F3D492"
+			rewards: [{
+				id: "50105F3EF6599D44"
+				item: "thermal:machine_frame"
+				type: "item"
+			}]
+			tasks: [{
+				id: "65B19518B96BDDE5"
+				item: "thermal:machine_smelter"
+				type: "item"
+			}]
+			title: "Лучшие сплавы"
+			x: -4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7206BF3CB73BECE8"]
+			description: ["Фитогенный инсолятор хорошо подходит для выращивания некоторых растений, но для сельскохозяйственных культур его использовать нельзя."]
+			entity_vis_size: 1.0f
+			id: "75FE68F221F13813"
+			rewards: [{
+				id: "29D4ABC021E88879"
+				item: "thermal:machine_frame"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7BE876C9FC424679"
+				item: "thermal:machine_insolator"
+				type: "item"
+			}]
+			title: "Компактное фермерство"
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["572C8401F6807F6C"]
+			description: ["Базовую печатную плату можно улучшить до высокотемпературной печатной платы, которая гораздо устойчивее к температуре. "]
+			entity_vis_size: 1.0f
+			id: "2558ED04354353B5"
+			rewards: [{
+				count: 4
+				id: "6531C0F517969240"
+				item: "pncepcb:high_temp_unassembled_pcb"
+				type: "item"
+			}]
+			tasks: [{
+				id: "63A33C1EFDB655A1"
+				item: "pncepcb:high_temp_finished_pcb"
+				type: "item"
+			}]
+			title: "Тепловая защита"
+			x: -8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["6EF1B0E7B25022DF"]
+			description: ["Магмовый тигель — это машина, которая может расплавлять предметы в жидкую форму."]
+			entity_vis_size: 1.0f
+			id: "407B0481966BCA85"
+			rewards: [{
+				id: "6E86B314D81515AC"
+				item: "thermal:machine_frame"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6450F22DB865B2E3"
+				item: "thermal:machine_crucible"
+				type: "item"
+			}]
+			title: "Плавление предметов"
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["407B0481966BCA85"]
+			description: ["Охладитель может превращать жидкости в предметы, а также насыщать сплавы жидкостями."]
+			entity_vis_size: 1.0f
+			id: "3A05B71DFEB3739A"
+			rewards: [{
+				id: "10C273E263AA6E84"
+				item: "thermal:machine_frame"
+				type: "item"
+			}]
+			tasks: [{
+				id: "603C611DD9608C8E"
+				item: "thermal:machine_chiller"
+				type: "item"
+			}]
+			title: "Охлаждение жидкостей"
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3D4FCBFE92ECE77B"]
+			description: ["Кристаллизатор можно использовать, чтобы получать кристаллы из воды и различных видов пыли."]
+			entity_vis_size: 1.0f
+			id: "1CE8900DB122F5AF"
+			rewards: [{
+				id: "4AF51952178CC6D8"
+				item: "thermal:machine_frame"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6A8C57A4C9DE3644"
+				item: "thermal:machine_crystallizer"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["79F6A56E937E1C12"]
+			description: ["Пиролизёр — это машина, обрабатывающая предметы при очень высоких температурах."]
+			entity_vis_size: 1.0f
+			id: "3D4FCBFE92ECE77B"
+			rewards: [{
+				id: "6BA07D452A9BDD57"
+				item: "thermal:machine_frame"
+				type: "item"
+			}]
+			tasks: [{
+				id: "37E5EF1F6EF0C94F"
+				item: "thermal:machine_pyrolyzer"
+				type: "item"
+			}]
+			x: -6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3D4FCBFE92ECE77B"]
+			description: ["&6Атомный реконструктор&r использует энергию, чтобы &aпреобразовывать различные предметы&r, особенно минералы."]
+			entity_vis_size: 1.0f
+			id: "05B1D39E63429641"
+			rewards: [{
+				count: 8
+				id: "1AC596837A6DD8BB"
+				item: "actuallyadditions:black_quartz"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5A12E0BE86DE82B0"
+				item: "actuallyadditions:atomic_reconstructor"
+				type: "item"
+			}]
+			x: -6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["05B1D39E63429641"]
+			description: ["&6Кристаллы&r, созданные с помощью атомного реконструктора, можно усилить с помощью &6зарядника&r."]
+			entity_vis_size: 1.0f
+			icon: "actuallyadditions:empowerer"
+			id: "4B93AA37635DC904"
+			rewards: [{
+				count: 16
+				id: "61CCF18B7CDDB46F"
+				item: "actuallyadditions:black_quartz"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "4EC2FA10506AC95F"
+					item: "actuallyadditions:empowerer"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "0419CAB71C51C6C7"
+					item: { Count: 4, id: "actuallyadditions:display_stand" }
+					type: "item"
+				}
+			]
+			x: -6.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["05B1D39E63429641"]
+			description: [
+				"&6Лазеры&r можно использовать для &6беспроводной передачи&r!"
+				""
+				"Подключать их нужно с помощью &aлазерного ключа&r."
+			]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			icon: "actuallyadditions:laser_relay"
+			id: "6FEBB74CE63DD4DF"
+			optional: true
+			rewards: [{
+				count: 2
+				id: "4580D677774E4265"
+				item: "actuallyadditions:laser_relay"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 2L
+					id: "7CAE15CC8968975B"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "actuallyadditions:laser_relay"
+								}
+								{
+									Count: 1b
+									id: "actuallyadditions:laser_relay_fluids"
+								}
+								{
+									Count: 1b
+									id: "actuallyadditions:laser_relay_item"
+								}
+							]
+						}
+					}
+					title: "Любое лазерное реле"
+					type: "item"
+				}
+				{
+					id: "255F0DE994FA0725"
+					item: {
+						Count: 1
+						id: "actuallyadditions:laser_wrench"
+						tag: { }
+					}
+					type: "item"
+				}
+			]
+			title: "Лазеры"
+			x: -4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["45F4646844F3D492"]
+			description: [
+				"&6Сигналум&r можно использовать для создания &6более совершенных кабелей&r, способных передавать ещё больше. "
+				""
+				"Настраивать эти кабели можно с помощью &aконфигуратора&r. "
+			]
+			entity_vis_size: 1.0f
+			icon: "mekanism:basic_universal_cable"
+			id: "348D4F9718838BE8"
+			rewards: [{
+				count: 16
+				id: "5BFEDEED8D4560E8"
+				item: "mekanism:basic_universal_cable"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 16L
+					id: "11F57E2CEC413615"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "mekanism:basic_universal_cable"
+								}
+								{
+									Count: 1b
+									id: "mekanism:basic_mechanical_pipe"
+								}
+								{
+									Count: 1b
+									id: "mekanism:basic_pressurized_tube"
+								}
+								{
+									Count: 1b
+									id: "mekanism:basic_logistical_transporter"
+								}
+								{
+									Count: 1b
+									id: "mekanism:basic_thermodynamic_conductor"
+								}
+							]
+						}
+					}
+					title: "Любой базовый кабель"
+					type: "item"
+				}
+				{
+					id: "75DACE7BADA667BD"
+					item: "mekanism:configurator"
+					type: "item"
+				}
+			]
+			title: "Лучшие кабели"
+			x: -5.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["75FD12942A606F3E"]
+			description: ["Обычный распространитель маны работает довольно медленно, особенно когда нужно переместить много маны. Эльфийский распространитель маны работает заметно быстрее, так что попробовать стоит. "]
+			entity_vis_size: 1.0f
+			id: "4845C3814D5F3B29"
+			rewards: [{
+				count: 8
+				id: "23B52249CE382EA4"
+				item: "botania:elementium_ingot"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0A591305B8DFB229"
+				item: "botania:elven_spreader"
+				type: "item"
+			}]
+			title: "Распространяем больше маны"
+			x: -1.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["637F2B86FAFF8458"]
+			description: [
+				"Эльфийские материалы хороши, но есть кое-что получше. Духов Гайи можно использовать для создания ещё более мощных распространителей и артефактов."
+				""
+				"Чтобы их получить, нужно построить алтарь с маяком и 4 пилонами Гайи, а затем использовать слиток террастали на маяке. Начнётся бой, и в случае победы выпадут духи Гайи."
+			]
+			entity_vis_size: 1.0f
+			icon: "botania:gaia_pylon"
+			id: "209F12591250D16F"
+			rewards: [{
+				count: 4
+				id: "268816C95D2CBAC6"
+				item: "botania:life_essence"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "7265991C2A3D11DE"
+					item: "botania:gaia_pylon"
+					type: "item"
+				}
+				{
+					entity: "botania:doppleganger"
+					entity_use_tag: false
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: false
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					icon: "botania:life_essence"
+					id: "3E19F3DD55CF0498"
+					title: "Убейте Стража Гайи"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "Битва с духами"
+			x: 0.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["209F12591250D16F"]
+			description: ["Первый бой прошёл успешно, но, похоже, предстоит ещё один. На этот раз вместо террастали понадобится слиток духа Гайи."]
+			entity_vis_size: 1.0f
+			icon: "botania:gaia_ingot"
+			id: "42C67344DB37BC23"
+			rewards: [{
+				count: 8
+				id: "317AF8D6F355424F"
+				item: "botania:life_essence"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "670E7D0EE4BC9B84"
+					item: "botania:gaia_ingot"
+					type: "item"
+				}
+				{
+					id: "4D79C395970E382A"
+					item: "botania:dice"
+					type: "item"
+				}
+			]
+			title: "Полная сила Гайи"
+			x: 1.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["6A87706B9FF0A830"]
+			description: [
+				"&eКрай&r — странное измерение за пределами человеческого понимания. Кто знает, может, там есть хотя бы &eкакая-то жизнь&r?"
+				""
+				"&eРамки портала в Край&r &eнаправлены&r, то есть портал &cоткроется только&r, если они установлены в &eправильном направлении&r. Чтобы установить их правильно, &aвстаньте в центре&r портала во время установки."
+			]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			icon: "minecraft:end_portal_frame"
+			id: "2EFF071AF3FEE318"
+			rewards: [{
+				id: "6FD90457B6BE0F14"
+				item: "minecraft:dragon_head"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 12L
+					id: "70A24C8EC81DA7A1"
+					item: "minecraft:end_portal_frame"
+					type: "item"
+				}
+				{
+					count: 12L
+					id: "759E31E6319860EE"
+					item: { Count: 12, id: "minecraft:ender_eye" }
+					type: "item"
+				}
+			]
+			title: "Тревожное пространство"
+			x: 2.5d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"2EFF071AF3FEE318"
+				"209F12591250D16F"
+			]
+			description: ["&eКрылатая тиара&r, созданная из &aдухов Гайи&r и &aвоздуха Края&r, обладает интересной способностью: &eполётом&r. Полёт стоит &bманы&r и &eограничен по времени&r, но это всё равно очень полезный предмет."]
+			entity_vis_size: 1.0f
+			id: "1D6D0DED53F66C1F"
+			rewards: [{
+				count: 8
+				id: "14941EB6FACD96DC"
+				item: "botania:elementium_ingot"
+				type: "item"
+			}]
+			tasks: [{
+				id: "05546305BB6CB329"
+				item: {
+					Count: 1
+					id: "botania:flight_tiara"
+					tag: {
+						variant: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Полёт высоко"
+			x: 1.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["4845C3814D5F3B29"]
+			description: ["Чтобы в полной мере воспользоваться &bманой&r, вам нужны &eдухи Гайи&r. Для этого, однако, сначала нужно &eсразиться&r с &eИссушителем&r."]
+			entity_vis_size: 1.0f
+			icon: "minecraft:nether_star"
+			id: "637F2B86FAFF8458"
+			rewards: [{
+				count: 2
+				id: "6E81D5C379EA3993"
+				item: "minecraft:wither_skeleton_skull"
+				type: "item"
+			}]
+			tasks: [
+				{
+					entity: "minecraft:wither"
+					entity_use_tag: false
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: false
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					icon: "minecraft:nether_star"
+					id: "1D54857A3DACC975"
+					title: "Убить Иссушителя"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "630ED13727AA4294"
+					item: "minecraft:beacon"
+					type: "item"
+				}
+			]
+			title: "Вот это звезда"
+			x: -0.5d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"4EA204B2488F20C1"
+				"01F308423DB7876D"
+			]
+			description: ["Ух ты! Эльфы поделились огромным количеством бесценных знаний. И это ещё не всё: они хотят торговать! Материалы, которые они предлагают, кажутся весьма полезными, так почему бы не обзавестись некоторыми?"]
+			entity_vis_size: 1.0f
+			icon: "botania:elementium_ingot"
+			id: "75FD12942A606F3E"
+			rewards: [{
+				count: 8
+				id: "5688C4CA02553316"
+				item: "botania:elementium_ingot"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 16L
+					id: "3B19C964FB6A011C"
+					item: "botania:elementium_ingot"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "0F6C5EC1DCBE46F0"
+					item: "botania:pixie_dust"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "1768B512DB28BD20"
+					item: "botania:dreamwood_log"
+					type: "item"
+				}
+			]
+			title: "Расширенные торговые пути"
+			x: -2.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["76859CD938E06888"]
+			description: ["Портал, похоже, слишком слаб, чтобы переносить живых существ. К счастью, предметы переносить можно, а значит, возможен контакт с эльфами. Будем надеяться, что отправка им Лексикона Ботании заставит их поделиться своими знаниями. "]
+			entity_vis_size: 1.0f
+			id: "4EA204B2488F20C1"
+			rewards: [{
+				count: 2
+				id: "133C71B0D55D71CB"
+				item: "botania:blacker_lotus"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6EFD1BC263F3D383"
+				item: {
+					Count: 1
+					id: "botania:lexicon"
+					tag: {
+						"botania:elven_unlock": 1b
+					}
+				}
+				match_nbt: true
+				type: "item"
+				weak_nbt_match: true
+			}]
+			title: "Делиться — значит заботиться"
+			x: -2.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["2114E594FBF8CB6E"]
+			description: ["Террасталь мощна. Она может выглядеть как обычный слиток, но её силы, похоже, хватает на создание портала. В Лексиконе Ботании достаточно сведений, чтобы его построить, так что стоит заглянуть туда."]
+			entity_vis_size: 1.0f
+			icon: "botania:natura_pylon"
+			id: "76859CD938E06888"
+			rewards: [
+				{
+					count: 4
+					id: "6C75B126C7063D67"
+					item: "botania:mana_pearl"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "2CAEF57E59942333"
+					item: "botania:mana_diamond"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5373F7A469F106AC"
+					item: "botania:blacker_lotus"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "496E51E64FC7F6F2"
+					item: "botania:natura_pylon"
+					type: "item"
+				}
+				{
+					id: "0B2F516CA7F1DE26"
+					item: "botania:alfheim_portal"
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "38F7EAE7B77494D1"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "botania:glimmering_livingwood_logs"
+						}
+					}
+					title: "3x Светящееся бревно жизнедерева"
+					type: "item"
+				}
+			]
+			title: "Связь с эльфами"
+			x: -3.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["04023EF3235A96EB"]
+			description: [
+				"В Лексиконе Ботании рассказывается о полезном, но сложном сплаве — террастали. Получить её можно только на наземной агломерационной плите, для работы которой нужно небольшое шахматное основание из лазуритовых блоков и жизнекамня. "
+				""
+				"Чтобы создать слиток террастали, бросьте на плиту жемчуг маны, слиток манастали и маналмаз и подайте на неё ОЧЕНЬ МНОГО маны с помощью искр. Для этого поставьте искру на плиту, а вторую — на бассейн маны поблизости."
+			]
+			entity_vis_size: 1.0f
+			icon: "botania:terrasteel_ingot"
+			id: "2114E594FBF8CB6E"
+			rewards: [
+				{
+					count: 3
+					id: "6F40E747BCD2A782"
+					item: "botania:manasteel_ingot"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "386909C5B7C4E5DE"
+					item: "botania:mana_pearl"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "21F1A693F203AAE2"
+					item: "botania:mana_diamond"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "26807BA131235404"
+					item: "botania:terra_plate"
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "63976B59F698D354"
+					item: { Count: 5, id: "botania:livingrock" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5821B602EB033726"
+					item: { Count: 4, id: "minecraft:lapis_block" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "0F1230A2995577DA"
+					item: { Count: 2, id: "botania:spark" }
+					type: "item"
+				}
+			]
+			title: "Здесь нет радиации"
+			x: -4.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["75FD12942A606F3E"]
+			description: ["Сборочный ящик — очень удобный предмет для простых рецептов, например для изготовления большинства ресурсов из эссенций. Когда все слоты предметов заполнятся, сборочный ящик мгновенно попытается создать и выдать предмет. Поскольку для некоторых рецептов нужны пустые слоты, можно щёлкнуть правой кнопкой с шаблоном изготовления, и красные слоты будут пропущены."]
+			entity_vis_size: 1.0f
+			icon: "botania:crafty_crate"
+			id: "541293A07DA4B582"
+			rewards: [{
+				count: 8
+				id: "79F9A80FA2312834"
+				item: "botania:dreamwood_log"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "74ADA93035958D01"
+					item: "botania:crafty_crate"
+					type: "item"
+				}
+				{
+					id: "14D1A2AC2782027C"
+					item: "botania:pattern_donut"
+					type: "item"
+				}
+			]
+			title: "Хитрый крафт"
+			x: -2.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["35DAF111740A8579"]
+			description: ["&6Ритуал каучукового дерева&r можно использовать, чтобы получить &aсаженцы каучукового дерева&r."]
+			entity_vis_size: 1.0f
+			id: "42D12DACA7AFEC63"
+			rewards: [{
+				count: 3
+				id: "0E6824771A6F3FE9"
+				item: "thermal:rubberwood_sapling"
+				type: "item"
+			}]
+			tasks: [{
+				id: "20B0E0E3BDAE1FDC"
+				item: "thermal:rubberwood_sapling"
+				type: "item"
+			}]
+			title: "Липкие палочки"
+			x: -10.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["79975339A927E2AF"]
+			description: ["Запасов почти не осталось, но есть хотя бы несколько пресс-матриц. Они могут пригодиться позже, так почему бы не взять несколько."]
+			entity_vis_size: 1.0f
+			icon: "ae2:silicon_press"
+			id: "63C725E4D3A725F0"
+			rewards: [{
+				count: 8
+				id: "6340DC16208B47B3"
+				item: "minecraft:emerald"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "777A3F32FD903661"
+					item: "ae2:calculation_processor_press"
+					type: "item"
+				}
+				{
+					id: "395F06ABE04C55CB"
+					item: "ae2:engineering_processor_press"
+					type: "item"
+				}
+				{
+					id: "2B7B08652680A480"
+					item: "ae2:logic_processor_press"
+					type: "item"
+				}
+				{
+					id: "299CB983B3692A3C"
+					item: "ae2:silicon_press"
+					type: "item"
+				}
+			]
+			title: "Нет в наличии"
+			x: 0.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7992E56DED3E38D4"]
+			description: [
+				"Печатные платы (PCB) — начало новой эры. Несмотря на безграничные возможности, у них есть недостаток: теперь вдруг всё требует гораздо больше обработки."
+				""
+				"К счастью, сборку можно использовать, чтобы упростить некоторые процессы. С её помощью также можно создать кое-что, что без неё было бы невозможно."
+			]
+			entity_vis_size: 1.0f
+			icon: "pneumaticcraft:assembly_io_unit_export"
+			id: "69C26AE20B21EFD2"
+			rewards: [{
+				count: 8
+				id: "3EDE3E4C04585438"
+				item: "pneumaticcraft:plastic"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "22C285AA1D2F5EEB"
+					item: "pneumaticcraft:assembly_controller"
+					type: "item"
+				}
+				{
+					id: "6E523E3CA585E156"
+					item: "pneumaticcraft:assembly_platform"
+					type: "item"
+				}
+				{
+					id: "5688D9A732DEA1AD"
+					item: "pneumaticcraft:assembly_io_unit_import"
+					type: "item"
+				}
+				{
+					id: "397218DE76269EEA"
+					item: "pneumaticcraft:assembly_io_unit_export"
+					type: "item"
+				}
+				{
+					id: "584BF0EB042C1C69"
+					item: "pneumaticcraft:assembly_laser"
+					type: "item"
+				}
+				{
+					id: "14088273CEC07B25"
+					item: "pneumaticcraft:assembly_drill"
+					type: "item"
+				}
+			]
+			title: "Автоматизированная сборка"
+			x: -6.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["4DC3A6F0E0BA6166"]
+			description: ["Более совершенные трубы также можно использовать для продвинутых компрессоров. Они могут создавать намного более высокое давление, но выделяют тепло, поэтому их нужно охлаждать."]
+			entity_vis_size: 1.0f
+			icon: "pneumaticcraft:flux_compressor"
+			id: "4C51CAA0EDD7260D"
+			rewards: [{
+				count: 16
+				id: "12520B76A6EF7114"
+				item: "pneumaticcraft:advanced_pressure_tube"
+				type: "item"
+			}]
+			tasks: [{
+				id: "70B97A6569AF1D25"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "pneumaticcraft:advanced_air_compressor"
+							}
+							{
+								Count: 1b
+								id: "pneumaticcraft:advanced_liquid_compressor"
+							}
+							{
+								Count: 1b
+								id: "pneumaticcraft:flux_compressor"
+							}
+						]
+					}
+				}
+				title: "Любой продвинутый компрессор"
+				type: "item"
+			}]
+			title: "Продвинутое сжатие"
+			x: -6.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["69C26AE20B21EFD2"]
+			description: ["Становится очевидно, что 5 бар уже недостаточно. Более совершенные трубы выдерживают более высокое давление, а значит, их можно использовать с более новыми машинами."]
+			entity_vis_size: 1.0f
+			id: "4DC3A6F0E0BA6166"
+			rewards: [{
+				count: 20
+				id: "5186B4F549AE1EC0"
+				item: "pneumaticcraft:pressure_chamber_valve"
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "5EDB13CB0DADF579"
+				item: "pneumaticcraft:advanced_pressure_tube"
+				type: "item"
+			}]
+			title: "Больше давления"
+			x: -6.0d
+			y: -6.0d
+		}
+	]
+	title: "Что было раньше"
+}

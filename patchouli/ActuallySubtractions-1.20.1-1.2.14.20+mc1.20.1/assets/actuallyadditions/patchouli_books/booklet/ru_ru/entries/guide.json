@@ -1,0 +1,27 @@
+{
+  "category": "actuallyadditions:getting_started",
+  "icon": "actuallyadditions:textures/item/youtube.png",
+  "name": "Видео-инструктаж",
+  "pages": [
+    {
+      "type": "patchouli:link",
+      "link_text": "Видео BootyToast",
+      "text": "Если вы хотите увидеть <imp>визуальное представление<r> того, как <item>Actually Additions<r> работает, вы можете посмотреть видео, <item>Booty Toast<r> (знаем, ужасное имя). <n>В его видео описаны основы и основные элементы мода, однако они <imp>немного устаревшие<r> и не покрывают всего контента. Но это всё равно <imp>хорошее описание модификации<r>",
+      "url": "https://www.youtube.com/watch?v=fhjz0Ew56pM"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "<n>Его видео охватывает большую часть основного контента мода, однако оно <imp>немного устарело<r> и не раскрывает всё. Тем не менее, это всё равно <imp>отличное знакомство с модом<r>."
+    },
+    {
+      "type": "patchouli:link",
+      "link_text": "Видео BootyToast",
+      "text": "Также есть <imp>плейлист<r> содержащий <imp>обзоры<r> <item>Direwolf20<r>. Эти немного новее, чем другие видео, однако они <imp>гораздо дольше<r> и предоставляют больший объём информации. Таким образом, у вас есть выбор: более быстрое введение слева или более подробное и подробное введение внизу.",
+      "url": "https://www.youtube.com/playlist?list=PLJeFZ64pT89MrTRZYzD_rtHFajPVlt6cF"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "слева или более длинное и подробное знакомство ниже."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_2",
+  "icon": "ars_nouveau:glyph_explosion",
+  "name": "Взрыв",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вызывает взрыв на локации. Усиление увеличивает урон и размер на небольшую величину, в то время как Урон по Площади увеличивает размер взрыва на большую величину, но не урон."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_explosion"
+    }
+  ],
+  "sortnum": 2
+}

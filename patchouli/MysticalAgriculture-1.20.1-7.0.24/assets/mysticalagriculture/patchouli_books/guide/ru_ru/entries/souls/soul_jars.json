@@ -1,0 +1,17 @@
+{
+  "name": "Банки для душ",
+  "category": "mysticalagriculture:souls",
+  "icon": "mysticalagriculture:soul_jar",
+  "sortnum": 104,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Банки для душ используются вместе с $(l:souls/soulium_dagger)соулиевым кинжалом$() для сбора душ мобов. Заполненные банки для душ можно использовать для создания $(l:basics/resource_crops)ресурсовых культур$() для соответствующего существа. $(br2)Банки для душ также можно заполнять трофеями мобов с помощью $(l:machines/soul_extractor)Извлекателя душ$()."
+    },
+    {
+      "type": "crafting",
+      "title": "Создание",
+      "recipe": "mysticalagriculture:soul_jar"
+    }
+  ]
+}

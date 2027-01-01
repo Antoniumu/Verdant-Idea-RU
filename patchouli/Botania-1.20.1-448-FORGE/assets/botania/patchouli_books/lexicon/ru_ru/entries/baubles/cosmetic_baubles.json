@@ -1,0 +1,182 @@
+{
+  "name": "Косметические безделушки",
+  "category": "botania:baubles",
+  "icon": "botania:cosmetic_black_bowtie",
+  "priority": true,
+  "advancement": "botania:main/flower_pickup_lexicon",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Множество $(item)Косметических безделушек$(0) доступно для изменения внешнего вида любых $(thing)Безделушек$(0), которые носит игрок. Их можно носить отдельно или совместить с другой $(thing)Безделушкой$(0); в этом случае вторая $(thing)Безделушка$(0) сохранит свои функции, но приобретёт внешний вид $(item)Косметической безделушки$(0). $(thing)Косметическую безделушку$(0) можно снять, поместив изменённую $(thing)Безделушку$(0) обратно в сетку крафта."
+    },
+    {
+      "type": "text",
+      "text": "$(thing)Косметические безделушки$(0) создаются путём оплетения лепестка определённого цвета вокруг $(l:mana/pool)$(item)Мананити$(0)$(/l); странным образом, созданный предмет часто не имеет отношения к цвету лепестка.$(p)Точные механизмы этого процесса плохо известны — создаётся впечатление, что тот, кто их разработал, не потрудился разработать более продуманную систему. Или что-то в этом роде. Кто знает."
+    },
+    {
+      "type": "crafting",
+      "text": "Они классные",
+      "recipe": "botania:cosmetic_black_bowtie"
+    },
+    {
+      "type": "crafting",
+      "text": "Мои вкусы... весьма специфичны",
+      "recipe": "botania:cosmetic_black_tie"
+    },
+    {
+      "type": "crafting",
+      "text": "Как неприятно",
+      "recipe": "botania:cosmetic_red_glasses"
+    },
+    {
+      "type": "crafting",
+      "text": "В Калосе холодно",
+      "recipe": "botania:cosmetic_puffy_scarf"
+    },
+    {
+      "type": "crafting",
+      "text": "Они показывают какие-то откровения?",
+      "recipe": "botania:cosmetic_engineer_goggles"
+    },
+    {
+      "type": "crafting",
+      "text": "Замолчи, Александр и Траян",
+      "recipe": "botania:cosmetic_eyepatch"
+    },
+    {
+      "type": "crafting",
+      "text": "Глаз должен быть скрыт",
+      "recipe": "botania:cosmetic_wicked_eyepatch"
+    },
+    {
+      "type": "crafting",
+      "text": "Не для бобовых ростков",
+      "recipe": "botania:cosmetic_red_ribbons"
+    },
+    {
+      "type": "crafting",
+      "text": "Лучший цвет",
+      "recipe": "botania:cosmetic_pink_flower_bud"
+    },
+    {
+      "type": "crafting",
+      "text": "Слишком сильно наклоняя зонт",
+      "recipe": "botania:cosmetic_polka_dotted_bows"
+    },
+    {
+      "type": "crafting",
+      "text": "Клуб соседей",
+      "recipe": "botania:cosmetic_blue_butterfly"
+    },
+    {
+      "type": "crafting",
+      "text": "Мяу~",
+      "recipe": "botania:cosmetic_cat_ears"
+    },
+    {
+      "type": "crafting",
+      "text": "Не зазнавайся",
+      "recipe": "botania:cosmetic_witch_pin"
+    },
+    {
+      "type": "crafting",
+      "text": "Становись злее!",
+      "recipe": "botania:cosmetic_devil_tail"
+    },
+    {
+      "type": "crafting",
+      "text": "Nudistoooooooooo",
+      "recipe": "botania:cosmetic_kamui_eye"
+    },
+    {
+      "type": "crafting",
+      "text": "(вставьте отсылку здесь)",
+      "recipe": "botania:cosmetic_googly_eyes"
+    },
+    {
+      "type": "crafting",
+      "text": "Больше прячься",
+      "recipe": "botania:cosmetic_four_leaf_clover"
+    },
+    {
+      "type": "crafting",
+      "text": "Мне нужно ваше время",
+      "recipe": "botania:cosmetic_clock_eye"
+    },
+    {
+      "type": "crafting",
+      "text": "Такой редкий",
+      "recipe": "botania:cosmetic_unicorn_horn"
+    },
+    {
+      "type": "crafting",
+      "text": "О, привет, Локи",
+      "recipe": "botania:cosmetic_devil_horns"
+    },
+    {
+      "type": "crafting",
+      "text": "Бросьте вызов!",
+      "recipe": "botania:cosmetic_hyper_plus"
+    },
+    {
+      "type": "crafting",
+      "text": "Представляем!",
+      "recipe": "botania:cosmetic_botanist_emblem"
+    },
+    {
+      "type": "crafting",
+      "text": "Напоминает мне загадку",
+      "recipe": "botania:cosmetic_ancient_mask"
+    },
+    {
+      "type": "crafting",
+      "text": "Вы встретили ужасную судьбу, не так ли?",
+      "recipe": "botania:cosmetic_eerie_mask"
+    },
+    {
+      "type": "crafting",
+      "text": "Спасибо за золото, незнакомец",
+      "recipe": "botania:cosmetic_alien_antenna"
+    },
+    {
+      "type": "crafting",
+      "text": "Ого, цвета",
+      "recipe": "botania:cosmetic_anaglyph_glasses"
+    },
+    {
+      "type": "crafting",
+      "text": "За кого ты меня принимаешь",
+      "recipe": "botania:cosmetic_orange_shades"
+    },
+    {
+      "type": "crafting",
+      "text": "Ничего подозрительного здесь нету",
+      "recipe": "botania:cosmetic_groucho_glasses"
+    },
+    {
+      "type": "crafting",
+      "text": "С их помощью я могу летать",
+      "recipe": "botania:cosmetic_thick_eyebrows"
+    },
+    {
+      "type": "crafting",
+      "text": "Не является частью Испании",
+      "recipe": "botania:cosmetic_lusitanic_shield"
+    },
+    {
+      "type": "crafting",
+      "text": "Теперь Вы тоже можете верить",
+      "recipe": "botania:cosmetic_tiny_potato_mask"
+    },
+    {
+      "type": "crafting",
+      "text": "Забирайся на топчак, angbadang",
+      "recipe": "botania:cosmetic_questgiver_mark"
+    },
+    {
+      "type": "crafting",
+      "text": "Действительно заставляет задуматься",
+      "recipe": "botania:cosmetic_thinking_hand"
+    }
+  ]
+}

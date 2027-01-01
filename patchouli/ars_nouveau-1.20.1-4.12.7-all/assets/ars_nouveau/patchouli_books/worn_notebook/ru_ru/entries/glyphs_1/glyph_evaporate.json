@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_1",
+  "icon": "ars_nouveau:glyph_evaporate",
+  "name": "Испарение",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Удаляет жидкости в области. Может быть расширен за счет Урона по Площади."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_evaporate"
+    }
+  ],
+  "sortnum": 2
+}

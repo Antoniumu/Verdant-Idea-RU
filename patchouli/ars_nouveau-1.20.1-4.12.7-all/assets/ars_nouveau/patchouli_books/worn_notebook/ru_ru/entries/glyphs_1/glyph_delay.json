@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_1",
+  "icon": "ars_nouveau:glyph_delay",
+  "name": "Задержка",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Задерживает на несколько мгновений разложение эффектов, наложенных справа от этого заклинания. Задержка может быть увеличена с помощью дополнения Продления Времени или уменьшена с помощью Уменшения Продолжительности."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_delay"
+    }
+  ],
+  "sortnum": 2
+}

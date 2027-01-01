@@ -1,0 +1,23 @@
+{
+  "name": "Кольцо маны",
+  "category": "botania:baubles",
+  "icon": "botania:mana_ring",
+  "advancement": "botania:main/mana_pool_pickup_lexicon",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Если надеть $(l:mana/mana_tablet)$(item)Планшет маны$(0)$(/l) на кольцо из $(item)Манастали$(0), планшет станет носимым. $(item)Кольцо маны$(0) работает точно так же, как его компонент-планшет, но его также можно носить как $(thing)безделушку$(0).$(p)Если улучшить кольцо, покрыв его слитком $(l:basics/terrasteel)$(item)Террастали$(0)$(/l), оно сможет хранить примерно в четыре раза больше $(thing)маны$(0)."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание кольца",
+      "recipe": "botania:mana_ring"
+    },
+    {
+      "type": "crafting",
+      "text": "Улучшение кольца",
+      "recipe": "botania:mana_ring_greater",
+      "advancement": "botania:main/terrasteel_pickup_lexicon"
+    }
+  ]
+}

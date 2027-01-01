@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_1",
+  "icon": "ars_nouveau:glyph_pull",
+  "name": "Притяжение",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Притягивает цель ближе к кастующему. При использовании на блоках они становятся падающими блоками с движением в сторону блока, в который был нанесен удар. Чувствительность не позволит этому заклинанию притягивать блоки."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_pull"
+    }
+  ],
+  "sortnum": 2
+}

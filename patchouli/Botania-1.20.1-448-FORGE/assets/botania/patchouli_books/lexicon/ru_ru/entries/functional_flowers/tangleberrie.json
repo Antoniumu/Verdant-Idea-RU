@@ -1,0 +1,20 @@
+{
+  "name": "Путоягода",
+  "category": "botania:functional_flowers",
+  "icon": "botania:tangleberrie",
+  "advancement": "botania:main/runic_altar_pickup",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Путоягода$(0) это цветок, который, поглощая небольшое количество $(thing)маны$(0), будет удерживать любых ближайших животных или монстров в пределах определенного радиуса вокруг цветка, не давая им выйти за его пределы."
+    },
+    {
+      "type": "botania:petal_apothecary",
+      "text": "$(o)Запутанная, храбрая и замёрзшая$().",
+      "recipe": "botania:petal_apothecary/tangleberrie"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "botania:floating_tangleberrie": 1
+  }
+}

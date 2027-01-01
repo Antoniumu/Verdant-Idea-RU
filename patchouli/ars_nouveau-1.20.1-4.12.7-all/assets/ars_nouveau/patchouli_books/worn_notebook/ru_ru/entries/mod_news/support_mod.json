@@ -1,0 +1,24 @@
+{
+  "category": "ars_nouveau:mod_news",
+  "icon": "ars_nouveau:starbuncle_charm",
+  "name": "Поддержка Ars Nouveau!",
+  "pages": [
+    {
+      "type": "patchouli:link",
+      "link_text": "Патреон",
+      "text": "Присоединяйтесь к Ars Nouveau на patreon и получите особую роль в Discord, создайте собственный том, получайте мерчи и многое другое!",
+      "url": "https://www.patreon.com/arsnouveau"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "ars_nouveau:lily",
+      "text": "Покровители могут позвать Лилию, верную спутницу, виляющую хвостом."
+    },
+    {
+      "type": "patchouli:link",
+      "link_text": "Магазин Redbubble!",
+      "text": "Поддержите Ars Nouveau через наш магазин Redbubble! Приобретайте новейшие товары с тематикой призывов, включая наклейки, кружки и многое другое!",
+      "url": "https://www.redbubble.com/people/Gootastic/explore?page=1&sortOrder=recent"
+    }
+  ]
+}

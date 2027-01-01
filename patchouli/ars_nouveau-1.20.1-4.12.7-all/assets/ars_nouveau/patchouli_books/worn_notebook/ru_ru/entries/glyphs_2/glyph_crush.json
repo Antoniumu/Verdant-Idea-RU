@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_2",
+  "icon": "ars_nouveau:glyph_crush",
+  "name": "Дробление",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Превращает камень в гравий, а гравий в песок. Также измельчает цветы для получения бонусного красителя. Полную поддержку рецептов смотрите в JEI. Также наносит вред существам и наносит дополнительный урон водоплавающим существам."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_crush"
+    }
+  ],
+  "sortnum": 2
+}

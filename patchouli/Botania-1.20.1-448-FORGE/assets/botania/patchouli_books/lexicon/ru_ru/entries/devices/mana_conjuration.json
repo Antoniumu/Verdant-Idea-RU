@@ -1,0 +1,76 @@
+{
+  "name": "МаноКолдовство",
+  "category": "botania:devices",
+  "icon": "botania:conjuration_catalyst",
+  "entry_color": "aa00",
+  "advancement": "botania:main/elf_lexicon_pickup",
+  "pages": [
+    {
+      "type": "text",
+      "text": "По аналогии с $(thing)алхимическим катализатором$(0) существует также катализатор для $(thing)колдовства$(0) — магии клонирования простых ресурсов из чистой $(thing)маны$(0). Колдовство выполняется похоже на $(l:devices/mana_alchemy)$(item)алхимию$(0)$(/l): нужный предмет бросают в $(l:mana/pool)$(item)Бассейн маны$(0)$(/l) с катализатором, прикреплённым снизу."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание колдовского катализатора",
+      "recipe": "botania:conjuration_catalyst"
+    },
+    {
+      "type": "botania:mana_infusion",
+      "text": "Заклинать $(item)Красную пыль$(0)",
+      "recipes": "botania:mana_infusion/redstone_dupe"
+    },
+    {
+      "type": "botania:mana_infusion",
+      "text": "Заклинать $(item)Светящуюся пыль$(0)",
+      "recipes": "botania:mana_infusion/glowstone_dupe"
+    },
+    {
+      "type": "botania:mana_infusion",
+      "text": "Заклинать $(item)Кварц$(0)",
+      "recipes": "botania:mana_infusion/quartz_dupe"
+    },
+    {
+      "type": "botania:mana_infusion",
+      "text": "Заклинать $(item)Уголь$(0)",
+      "recipes": "botania:mana_infusion/coal_dupe"
+    },
+    {
+      "type": "botania:mana_infusion",
+      "text": "Заклинать $(item)Снежок$(0)",
+      "recipes": "botania:mana_infusion/snowball_dupe"
+    },
+    {
+      "type": "botania:mana_infusion",
+      "text": "Заклинать $(item)Адский камень$(0)",
+      "recipes": "botania:mana_infusion/netherrack_dupe"
+    },
+    {
+      "type": "botania:mana_infusion",
+      "text": "Заклинать $(item)Песок душ$(0)",
+      "recipes": "botania:mana_infusion/soul_sand_dupe"
+    },
+    {
+      "type": "botania:mana_infusion",
+      "text": "Заклинать $(item)Гравий$(0)",
+      "recipes": "botania:mana_infusion/gravel_dupe"
+    },
+    {
+      "type": "botania:mana_infusion",
+      "heading": "Листья",
+      "text": "Заклинать $(item)Листья$(0)",
+      "recipes": [
+        "botania:mana_infusion/oak_leaves_dupe",
+        "botania:mana_infusion/spruce_leaves_dupe",
+        "botania:mana_infusion/birch_leaves_dupe",
+        "botania:mana_infusion/jungle_leaves_dupe",
+        "botania:mana_infusion/acacia_leaves_dupe",
+        "botania:mana_infusion/dark_oak_leaves_dupe"
+      ]
+    },
+    {
+      "type": "botania:mana_infusion",
+      "text": "Заклинать $(item)Траву$(0)",
+      "recipes": "botania:mana_infusion/grass"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+ "name": "Модуль зарядки",
+ "icon": "pneumaticcraft:charging_module",
+ "category": "pneumaticcraft:tubes",
+ "advancement": "pneumaticcraft:pressure_tube",
+ "pages": [
+  {
+   "type": "text",
+   "text": "Этот трубный модуль позволяет заряжать (или разряжать) накачиваемые предметы в инвентаре, на который он смотрит, например сундук с вашими пневматическими инструментами или $(l:components/air_canister)Воздушные канистры/$ для передачи воздуха на дальние расстояния (возможно, через какую-нибудь систему эндер-инвентаря).$(p)Этот модуль также можно направить на $(l:machines/aerial_interface)Воздушный интерфейс/$, чтобы заряжать предметы в собственном инвентаре игрока."
+  },
+  {
+   "type": "spotlight",
+   "item": "pneumaticcraft:module_expansion_card",
+   "text": "Применение $(l:tubes/module_expansion_card)Карты расширения модуля/$ к Модулю зарядки увеличивает скорость зарядки модуля с 10 мЛ/тик (на предмет) до 100 мЛ/тик (на предмет)"
+  },
+  {
+   "type": "crafting",
+   "text": "Создание Модуля зарядки",
+   "recipe": "pneumaticcraft:charging_module"
+  }
+ ]
+}

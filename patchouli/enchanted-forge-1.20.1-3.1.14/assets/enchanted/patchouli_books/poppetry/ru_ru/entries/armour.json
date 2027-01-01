@@ -1,0 +1,17 @@
+{
+  "name": "Броня",
+  "icon": "enchanted:armour_poppet",
+  "category": "enchanted:infusing_poppets",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Доспешные поппеты защищают надетую на владельца броню, когда она ломается.$(br2)$(bold)Прочный$() Одно дополнительное использование.$(br)$(bold)Насыщенный$() Возвращает броне полную прочность"
+    },
+    {
+      "type": "enchanted:spinning_wheel_recipe",
+      "recipe": "enchanted:spinning/armour_poppet"
+    }
+  ],
+  "read_by_default": true,
+  "priority": false
+}

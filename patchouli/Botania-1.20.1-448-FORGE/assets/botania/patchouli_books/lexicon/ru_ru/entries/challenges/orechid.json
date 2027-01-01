@@ -1,0 +1,16 @@
+{
+  "name": "Автоматизация Рудноцвета",
+  "category": "botania:challenges",
+  "icon": "botania:orechid",
+  "read_by_default": true,
+  "advancement": "botania:main/mana_pool_pickup_lexicon",
+  "entry_color": "ffaa00",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "quest",
+      "title": "Автоматизация Рудноцвета",
+      "text": "Создайте систему, которая позволит полностью автоматизировать $(l:functional_flowers/orechid)Рудноцвет$(/l). Бонусные баллы, если результат плавится и сортируется."
+    }
+  ]
+}

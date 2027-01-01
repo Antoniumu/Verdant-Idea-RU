@@ -1,0 +1,23 @@
+{
+  "name": "Виджет «Ярлык»",
+  "icon": "pneumaticcraft:textures/progwidgets/label_piece.png",
+  "category": "pneumaticcraft:widget_flow",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Этот виджет целиком сосредоточен на $(l:programming/flow_control)потоке программы/$. Ярлык определяет точку в программе, к которой могут перейти виджеты $(l:programming/jump)«Перейти»/$ и $(l:programming/conditions)условий/$. К этому виджету необходимо подключить виджет $(l:programming/text)«Текст»/$, чтобы дать ему имя. Любые переходы/условия с виджетом $(thing)«Текст»/$ с этим именем затем будут переходить к этому ярлыку."
+    },
+    {
+      "type": "text",
+      "text": "Виджет $(thing)«Ярлык»/$ можно использовать для создания $(italic)ветви/$ в потоке программы (при использовании $(l:programming/conditions)условий/$) или просто для наглядной организации разделов программы, размещая их рядом. Полезный совет: отметьте флажок $(bold)Показать поток/$ в левом нижнем углу GUI $(l:programming/programmer)программатора/$; он покажет линии, соединяющие виджеты $(thing)Перейти/Условие/Ярлык/$ с одинаковыми именами."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/label_piece.png"
+      ],
+      "text": "$(italic)Виджет «Ярлык»/$"
+    }
+  ]
+}

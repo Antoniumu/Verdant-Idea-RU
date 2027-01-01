@@ -1,0 +1,23 @@
+{
+  "category": "ars_nouveau:machines",
+  "icon": "ars_nouveau:scryers_crystal",
+  "name": "Кристалл Провидца",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Можно использовать для просмотра, как если бы вы стояли там. Щелкните ПКМ, чтобы войти в камеру, или привяжите камеру к Свитку Провидца, используя Пустой Пергамент на блоке. Свиток Провидца позволит вам получить удаленный доступ к блоку через Око Провидца. "
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:scryers_crystal"
+    },
+    {
+      "type": "patchouli:relations",
+      "entries": [
+        "ars_nouveau:equipment/enchanters_eye",
+        "ars_nouveau:machines/scryer_scroll",
+        "ars_nouveau:machines/scryers_oculus"
+      ]
+    }
+  ]
+}

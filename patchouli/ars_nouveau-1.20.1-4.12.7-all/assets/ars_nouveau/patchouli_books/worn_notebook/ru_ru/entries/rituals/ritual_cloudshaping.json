@@ -1,0 +1,15 @@
+{
+  "category": "ars_nouveau:rituals",
+  "icon": "ars_nouveau:ritual_cloudshaping",
+  "name": "Образование Облаков",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Этот ритуал может изменить погоду в одно мгновение. По умолчанию этот ритуал устанавливает ясную погоду. Дополнение с помощью пороха вызовет дождь, а блока лазурита - бурю."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:ritual_cloudshaping"
+    }
+  ]
+}

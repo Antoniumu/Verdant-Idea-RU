@@ -1,0 +1,19 @@
+{
+  "name": "Виджет «Условие - Уровень освещения»",
+  "icon": "pneumaticcraft:textures/progwidgets/condition_light_piece.png",
+  "category": "pneumaticcraft:widget_cond",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Это виджет $(l:programming/conditions)условия/$.$(p)Виджет $(thing)«Условие - Уровень освещения»/$ позволяет (дистанционно) проверить, соответствует ли уровень освещения блока(ов) в подключённом виджете $(l:programming/area)«Область»/$ настроенному порогу освещения."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/condition_light_piece.png"
+      ],
+      "text": "$(italic)Виджет «Условие - Уровень освещения»/$"
+    }
+  ]
+}

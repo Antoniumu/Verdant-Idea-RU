@@ -1,0 +1,16 @@
+{
+  "name": "Плетёная связка",
+  "icon": "enchanted:wicker_bundle",
+  "category": "enchanted:crafting_materials",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Саженцы можно связать вместе, чтобы создать плетёную связку."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "enchanted:wicker_bundle"
+    }
+  ],
+  "read_by_default": true
+}

@@ -1,0 +1,10 @@
+{
+  "itemfilters.variants": "Варианты [%d]",
+  "itemfilters.help_text.variants": "Tab, колесо мыши, ↑/↓: изменить выделение\nEnter: выбрать выделенное",
+  "itemfilters.help_text.filter": "Фильтр (ПКМ для очистки)",
+  "itemfilters.help_text.nbt": "Строка NBT\n▶ например: { text:\"hello\", value: 1, active: true }",
+  "itemfilters.help_text.weak_nbt": "Слабая строка NBT\n▶ например: { text:\"hello\", value: 1, active: true }\n▶ Проверяются только указанные поля NBT (все остальные поля предмета игнорируются)",
+  "itemfilters.help_text.regex": "Регулярное выражение\n Сопоставляется с ID предмета\n▶ например: \"^minecraft:\" соответствует всем ванильным предметам",
+  "itemfilters.help_text.max_count": "Максимальный размер стака\n▶ Можно также указывать операторы сравнения, например: \"<64\" или \">=16\"",
+  "itemfilters.help_text.damage": "Урон предмета\n▶ Можно также указывать операторы сравнения, например: \"<10\" или \">=5\"\n и необязательно в процентах, например: \">50%\""
+}

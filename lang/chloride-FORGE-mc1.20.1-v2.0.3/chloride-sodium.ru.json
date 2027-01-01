@@ -1,0 +1,6 @@
+{
+  "sodium.options.search": "Поиск",
+  "sodium.options.search.hint": "Поиск...",
+  "sodium.options.open_external_page_button": "Открыть",
+  "sodium.options.fullscreen_resolution.tooltip": "Разрешение и частота обновления, на которые переключается монитор в полноэкранном режиме. Изменение может занять некоторое время и может помешать другим программам.\n\nТолько Windows и macOS позволяют игре выбирать их."
+}

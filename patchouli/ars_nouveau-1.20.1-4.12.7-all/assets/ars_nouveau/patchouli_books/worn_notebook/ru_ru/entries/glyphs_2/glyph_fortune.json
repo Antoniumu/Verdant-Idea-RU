@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_2",
+  "icon": "ars_nouveau:glyph_fortune",
+  "name": "Удача",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Увеличивает шанс выпадения лута с мобов, убитых Уроном, и блоков, добытых Разрушением. Не может быть совмещен с Извлечением."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_fortune"
+    }
+  ],
+  "sortnum": 3
+}

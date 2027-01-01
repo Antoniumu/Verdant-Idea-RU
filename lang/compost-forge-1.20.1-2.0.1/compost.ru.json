@@ -1,0 +1,12 @@
+{
+  "commands.compost.config.reload": "Конфигурация Compost перезагружена",
+  "commands.compost.config.reset": "Конфигурация Compost сброшена к значениям по умолчанию",
+  "commands.compost.composition.query": "%s: шанс %d%% — %s %s",
+  "commands.compost.composition.add": "Добавлен %s: шанс %d%% — %s %s",
+  "commands.compost.composition.remove": "Удалён %s: шанс %d%% — %s %s",
+  "commands.compost.composition.modify": "Изменён %s: шанс %d%% — %s %s",
+  "commands.compost.composition.tooltip": "Ограничено мирами: %s\nЕсли пусто — используется глобально!",
+  "commands.compost.composition.unknown": "Неизвестная композиция '%s'",
+  "commands.compost.composition.world.unknown": "Неизвестный мир '%s'",
+  "container.compost.composter": "Компостер"
+}

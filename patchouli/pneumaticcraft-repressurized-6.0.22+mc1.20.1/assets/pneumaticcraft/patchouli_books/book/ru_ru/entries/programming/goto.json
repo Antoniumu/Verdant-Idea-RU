@@ -1,0 +1,19 @@
+{
+  "name": "Виджет «Лететь в локацию»",
+  "icon": "pneumaticcraft:textures/progwidgets/goto_piece.png",
+  "category": "pneumaticcraft:widget_interact",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(thing)Лететь в локацию/$ довольно прост: $(l:tools/drone)дрон/$ перейдёт к ближайшей достижимой точке в указанной $(l:programming/area)области/$.$(p)Этот виджет завершает работу $(ttcolor)$(t:Виджет можно настроить на немедленное завершение; правый клик открывает GUI настройки)когда дрон достигнет области/$, или когда эта область недостижима."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/goto_piece.png"
+      ],
+      "text": "$(italic)Виджет «Лететь в локацию»/$"
+    }
+  ]
+}

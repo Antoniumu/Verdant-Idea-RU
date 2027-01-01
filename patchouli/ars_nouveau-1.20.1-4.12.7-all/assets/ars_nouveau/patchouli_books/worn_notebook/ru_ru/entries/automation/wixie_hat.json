@@ -1,0 +1,15 @@
+{
+  "category": "ars_nouveau:automation",
+  "icon": "ars_nouveau:wixie_hat",
+  "name": "Шляпа Викси",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Позволяет Звездоухам переносить зелья. Надев шляпу Викси, используйте Жезл Владычества, чтобы соединить их между Кувшинами для зелий."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:wixie_hat"
+    }
+  ]
+}

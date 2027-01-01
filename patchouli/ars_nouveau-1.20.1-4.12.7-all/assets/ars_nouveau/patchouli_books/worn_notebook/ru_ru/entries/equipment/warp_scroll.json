@@ -1,0 +1,22 @@
+{
+  "category": "ars_nouveau:equipment",
+  "icon": "ars_nouveau:warp_scroll",
+  "name": "Варп-свиток",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Свиток, который можно использовать один раз, чтобы телепортироваться в записанное место. Однако телепортация через измерения невозможна. Можно использовать для телепортации других сущностей, если держать начертанный свиток в вытянутой руке и сотворить на существо заклинание Скачок."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:warp_scroll"
+    },
+    {
+      "type": "patchouli:relations",
+      "entries": [
+        "ars_nouveau:equipment/stable_warp_scroll",
+        "ars_nouveau:machines/warp_portal"
+      ]
+    }
+  ]
+}

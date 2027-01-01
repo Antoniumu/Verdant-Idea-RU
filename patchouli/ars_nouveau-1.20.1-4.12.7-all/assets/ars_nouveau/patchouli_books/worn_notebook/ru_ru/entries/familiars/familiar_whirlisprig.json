@@ -1,0 +1,15 @@
+{
+  "category": "ars_nouveau:familiars",
+  "icon": "ars_nouveau:familiar_whirlisprig",
+  "name": "Вертявка, Фамильяр",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вертявки уменьшают стоимость глифов Элементаля Земли в два раза и дают бонус к насыщению при потреблении пищи. Можно получить, если провести Ритуал Привязки рядом с Вертявкой."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "ars_nouveau:familiar_whirlisprig"
+    }
+  ]
+}

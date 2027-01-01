@@ -1,0 +1,17 @@
+{
+  "name": "Переработчики семян",
+  "category": "mysticalagriculture:machines",
+  "icon": "mysticalagriculture:seed_reprocessor",
+  "sortnum": 202,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Переработчики семян используются для преобразования лишних семян в соответствующие им эссенции. Они работают на твёрдом топливе и имеют внутренний буфер накопления энергии."
+    },
+    {
+      "type": "crafting",
+      "title": "Создание",
+      "recipe": "mysticalagriculture:seed_reprocessor"
+    }
+  ]
+}

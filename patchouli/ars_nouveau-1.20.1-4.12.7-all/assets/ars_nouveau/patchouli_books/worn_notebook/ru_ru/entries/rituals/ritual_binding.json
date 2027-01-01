@@ -1,0 +1,15 @@
+{
+  "category": "ars_nouveau:rituals",
+  "icon": "ars_nouveau:ritual_binding",
+  "name": "Привязка",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ритуал Привязки превращает близлежащих существ в Скрипты Привязки, используемые для вызова Фамильяра. Для получения дополнительной информации смотрите Фамильяры."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:ritual_binding"
+    }
+  ]
+}

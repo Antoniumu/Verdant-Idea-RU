@@ -1,0 +1,22 @@
+{
+  "category": "ars_nouveau:machines",
+  "icon": "ars_nouveau:scryers_oculus",
+  "name": "Око Провидца",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Позволяет вам удаленно получать доступ к Кристаллам Провидца. Для использования, поместите Свитоки Провидца на близлежащие пъедесталы и взаимодействуйте с Оком, чтобы выбрать, к какому из Кристаллом Провидца вы хотели бы получить доступ. Кристаллы Провидца должны быть загружены в чанке."
+    },
+    {
+      "type": "ars_nouveau:apparatus_recipe",
+      "recipe": "ars_nouveau:scryers_oculus"
+    },
+    {
+      "type": "patchouli:relations",
+      "entries": [
+        "ars_nouveau:machines/scryer_scroll",
+        "ars_nouveau:machines/scryers_crystal"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Пропитка метлы",
+  "icon": "enchanted:enchanted_broomstick",
+  "category": "enchanted:infusion",
+  "pages": [
+    {
+      "type": "enchanted:rite_description",
+      "rite_name": "Пропитка метлы",
+      "text": "Напитать обычную метлу силой полёта, позволяя ведьме или колдуну летать на ней.$(br2)Управление по умолчанию: WASD, Пробел/LControl и C/V."
+    },
+    {
+      "type": "enchanted:rite_requirements",
+      "rite": "enchanted:infusion_broom"
+    }
+  ],
+  "read_by_default": true
+}

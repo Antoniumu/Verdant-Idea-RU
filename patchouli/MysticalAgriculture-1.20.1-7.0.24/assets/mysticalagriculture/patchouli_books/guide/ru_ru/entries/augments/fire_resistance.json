@@ -1,0 +1,12 @@
+{
+  "name": "Огнестойкость (Расширение)",
+  "category": "mysticalagriculture:augments",
+  "icon": "mysticalagriculture:fire_resistance_augment",
+  "sortnum": 309,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Огнестойкость — это расширение для брони, дающее владельцу Огнестойкость, пока надета броня."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Алтарь наполнения",
+  "category": "mysticalagriculture:basics",
+  "icon": "mysticalagriculture:infusion_altar",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Алтарь наполнения — это структура для создания, которая $(bold)обычно$() используется для создания семян Mystical Agriculture. Структура состоит из 1 Алтаря наполнения и 8 пьедесталов наполнения. $(br2)Когда рецепт будет разложен, просто активируйте алтарь палочкой или сигналом редстоуна."
+    },
+    {
+      "type": "crafting",
+      "title": "Создание",
+      "recipe": "mysticalagriculture:infusion_altar",
+      "recipe2": "mysticalagriculture:infusion_pedestal"
+    },
+    {
+      "type": "text",
+      "text": "Установка Алтаря наполнения в мире покажет, куда ставить пьедесталы. $(br2)$(l:https://blakesmods.com/wiki/mysticalagriculture/guides/creating-seeds)Нажмите здесь для подробного руководства по использованию Алтаря наполнения.$()"
+    }
+  ]
+}

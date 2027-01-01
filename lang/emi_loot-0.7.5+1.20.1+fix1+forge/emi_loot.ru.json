@@ -1,0 +1,7 @@
+{
+  "emi_loot.emi_loot_config.chanceDecimalPlaces": "Количество знаков после запятой для шансов",
+  "emi_loot.emi_loot_config.chanceDecimalPlaces.desc": "Сколько знаков после запятой показывать для шансов или весов (5.123%, 5.1%, 5% и т. д.)",
+  "emi_loot.condition.thundering_true": "Выпадает, когда идёт гроза",
+  "emi_loot.condition.thundering_false": "Выпадает, когда грозы нет",
+  "emi_loot.entity_predicate.type_specific.cat.minecraft:british": "британской"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Огненный рудноцвет",
+  "category": "botania:functional_flowers",
+  "icon": "botania:orechid_ignem",
+  "entry_color": "aa00",
+  "advancement": "botania:main/elf_lexicon_pickup",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(l:functional_flowers/orechid)$(item)Рудноцвет$(0)$(/l) — прекрасный цветок; способность создавать сырые руды из $(thing)маны$(0) и $(thing)камня$(0) может стать большим подспорьем в жизни любого оседлого ботаника. Однако он не умеет создавать руды более $(thing)незерского$(0) типа. Исправить это просто: переставив несколько лепестков, вы получите $(item)Огненный рудноцвет$(0), который вместо этого создаёт $(thing)незерские$(0) руды в $(item)Незерраке$(0). Цветок должен находиться в измерении $(thing)Незера$(0), чтобы работать."
+    },
+    {
+      "type": "botania:petal_apothecary",
+      "text": "$(o)Здесь становится жарко$().",
+      "recipe": "botania:petal_apothecary/orechid_ignem"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "botania:floating_orechid_ignem": 1
+  }
+}

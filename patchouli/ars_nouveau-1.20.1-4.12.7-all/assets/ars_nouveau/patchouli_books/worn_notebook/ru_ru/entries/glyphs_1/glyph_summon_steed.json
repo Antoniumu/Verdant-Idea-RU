@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_1",
+  "icon": "ars_nouveau:glyph_summon_steed",
+  "name": "Призвать Жеребца",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вызывает оседланную лошадь, которая исчезает через несколько минут. Урон по площади увеличит количество вызываемых, а Продления Времени увеличит продолжительность призыва. Применяет Немочь Вызова на заклинателя, и нельзя творить под действием этой Немочи."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_summon_steed"
+    }
+  ],
+  "sortnum": 2
+}

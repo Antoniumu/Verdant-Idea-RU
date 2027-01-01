@@ -1,0 +1,23 @@
+{
+  "name": "Конские вирусы",
+  "category": "botania:tools",
+  "icon": "botania:virus_necrodermal",
+  "entry_color": "aa00",
+  "advancement": "botania:main/elf_lexicon_pickup",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Объединение определённых ингредиентов может создать тип вируса, изменяющий генетический состав лошадиной жизни.$(p)Использование одного из таких вирусов на $(thing)Лошади$(0) изменит её генетический код, превратив её в $(thing)Зомби$(0)-лошадь или $(thing)Скелет лошади$(0) и сильно расширив при этом способности $(thing)Лошади$(0)."
+    },
+    {
+      "type": "crafting",
+      "text": "Здесь нет пони",
+      "recipe": "botania:virus_necrodermal"
+    },
+    {
+      "type": "crafting",
+      "text": "Здесь тоже нет",
+      "recipe": "botania:virus_nullodermal"
+    }
+  ]
+}

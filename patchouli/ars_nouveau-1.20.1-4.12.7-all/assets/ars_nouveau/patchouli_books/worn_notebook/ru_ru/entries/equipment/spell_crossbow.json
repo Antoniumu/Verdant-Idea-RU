@@ -1,0 +1,27 @@
+{
+  "category": "ars_nouveau:equipment",
+  "icon": "ars_nouveau:spell_crossbow",
+  "name": "Арбалет чародея",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Арбалет, на который можно нанести заклинание. Стоимость заклинания в мане будет вычтена при зарядке лука, если присутствует мана. Арбалеты чародея могут использовать специальные стрелы-аугменты для усиления своих заклинаний."
+    },
+    {
+      "type": "ars_nouveau:apparatus_recipe",
+      "recipe": "ars_nouveau:spell_crossbow"
+    },
+    {
+      "type": "ars_nouveau:imbuement_recipe",
+      "recipe": "ars_nouveau:imbuement_amplify_arrow"
+    },
+    {
+      "type": "ars_nouveau:imbuement_recipe",
+      "recipe": "ars_nouveau:imbuement_pierce_arrow"
+    },
+    {
+      "type": "ars_nouveau:imbuement_recipe",
+      "recipe": "ars_nouveau:imbuement_split_arrow"
+    }
+  ]
+}

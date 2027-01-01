@@ -1,0 +1,17 @@
+{
+  "name": "Освящение",
+  "icon": "minecraft:feather",
+  "category": "enchanted:creature",
+  "pages": [
+    {
+      "type": "enchanted:rite_description",
+      "rite_name": "Освящение",
+      "text": "Не позволять монстрам входить в круг. $(br2)Хотя барьер эффективен, он отнюдь не непроницаем. На высокой скорости монстр может отскочить внутрь круга. $(br2)Требует дополнительно 3 силы в тик"
+    },
+    {
+      "type": "enchanted:rite_requirements",
+      "rite": "enchanted:sanctity"
+    }
+  ],
+  "read_by_default": true
+}

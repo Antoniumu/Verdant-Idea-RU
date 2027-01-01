@@ -1,0 +1,34 @@
+{
+  "name": "Мандрагоры",
+  "icon": "enchanted:textures/item/mandrake_root.png",
+  "category": "enchanted:common_plants",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Мандрагоры — группа многолетних травянистых растений с длинными корнями, напоминающими пастернак.$(br2)Крики этого растения могут ранить или убить. Надевайте наушники и собирайте урожай ночью, чтобы снизить риск.$(br2)$(bold)Получение:$()$(br)Известно, что выпадает из высокой травы"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "enable_visualize": false,
+      "multiblock": {
+        "mapping": {
+          "0": "enchanted:mandrake[age=4]"
+        },
+        "pattern": [
+          [
+            "0"
+          ],
+          [
+            " "
+          ]
+        ]
+      }
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "enchanted:earmuffs",
+      "text": "Ношение наушников защитит от криков мандрагоры."
+    }
+  ],
+  "read_by_default": true
+}

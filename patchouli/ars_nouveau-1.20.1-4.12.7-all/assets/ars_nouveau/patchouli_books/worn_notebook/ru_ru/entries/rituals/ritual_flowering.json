@@ -1,0 +1,15 @@
+{
+  "category": "ars_nouveau:rituals",
+  "icon": "ars_nouveau:ritual_flowering",
+  "name": "Цветение",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Заселяет близлежащую территорию цветами и травой. Аугментация исходным камнем увеличит радиус на 1 для каждого камня. Аугментация песком заменит цветы на Кактусы и Мертвые кусты."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:ritual_flowering"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Знакомство с безделушками",
+  "category": "botania:baubles",
+  "icon": "botania:cosmetic_questgiver_mark",
+  "priority": true,
+  "sortnum": -10,
+  "flag": "mod:trinkets",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(thing)Безделушки$(0) (также известные как $(thing)диковинки$(0), $(thing)амулеты$(0) или $(thing)фенечки$(0)) — это аксессуары, при ношении дающие всевозможные эффекты."
+    },
+    {
+      "type": "image",
+      "text": "$(thing)Экран Безделушек$(0)",
+      "images": [
+        "botania:textures/gui/entries/trinkets.png"
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Учтите: если какой-либо другой мод использует систему $(thing)безделушек$(0), слоты снаряжения придётся делить и с $(thing)безделушками$(0) того мода."
+    }
+  ]
+}

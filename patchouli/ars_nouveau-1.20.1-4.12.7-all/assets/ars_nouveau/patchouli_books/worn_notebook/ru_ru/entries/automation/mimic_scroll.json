@@ -1,0 +1,27 @@
+{
+  "category": "ars_nouveau:automation",
+  "icon": "ars_nouveau:mimic_scroll",
+  "name": "Имитационый свиток",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Предоставляет список предметов для автоматизации связанных сущностей. Когда этот свиток прикреплен к инвентарю, сущности будут вставлять только те предметы, которые уже существуют в инвентаре. Чтобы прикрепить свиток, поместите предметный фрейм на инвентарь и положите в него имитационный свиток."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:blank_parchment",
+      "recipe2": "ars_nouveau:mimic_scroll"
+    },
+    {
+      "type": "patchouli:relations",
+      "entries": [
+        "ars_nouveau:automation/deny_scroll",
+        "ars_nouveau:automation/allow_scroll",
+        "ars_nouveau:automation/dominion_wand",
+        "ars_nouveau:automation/starbuncle_charm",
+        "ars_nouveau:machines/storage_lectern",
+        "ars_nouveau:machines/item_detector"
+      ]
+    }
+  ]
+}

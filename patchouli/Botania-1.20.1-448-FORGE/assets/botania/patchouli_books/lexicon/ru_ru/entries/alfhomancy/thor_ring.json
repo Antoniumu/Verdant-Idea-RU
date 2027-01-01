@@ -1,0 +1,17 @@
+{
+  "name": "Кольцо Тора",
+  "category": "botania:alfhomancy",
+  "icon": "botania:thor_ring",
+  "entry_color": "aa00aa",
+  "advancement": "botania:challenge/thor_ring",
+  "flag": "botania:relics",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Одно из трёх мифических колец $(thing)Асов$(0), $(item)Кольцо Тора$(0) наделяет своего носителя силой Бога Грома. При ношении оно значительно увеличивает область действия $(l:tools/terra_pick)$(item)Землекрушителя$(0)$(/l)."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "botania:thor_ring": 0
+  }
+}

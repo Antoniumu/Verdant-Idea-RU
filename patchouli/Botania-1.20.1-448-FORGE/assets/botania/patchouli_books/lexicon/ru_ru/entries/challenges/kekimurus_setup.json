@@ -1,0 +1,16 @@
+{
+  "name": "Система Кикиморуса",
+  "category": "botania:challenges",
+  "icon": "botania:kekimurus",
+  "read_by_default": true,
+  "advancement": "botania:main/mana_pool_pickup_lexicon",
+  "entry_color": "aa00aa",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "quest",
+      "title": "Система Кикиморуса",
+      "text": "Полностью автоматизируйте $(l:generating_flowers/kekimurus)Кикиморус$(/l), каждая часть системы должна быть автоматизированной и самоподдерживающейся. Бонусные очки, если используется только один сборочный ящик."
+    }
+  ]
+}

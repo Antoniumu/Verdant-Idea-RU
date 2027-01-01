@@ -1,0 +1,21 @@
+{
+  "category": "ars_nouveau:getting_started",
+  "icon": "ars_nouveau:warp_scroll",
+  "name": "Безделушки",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Предметы и безделушки могут расширить ваш кастинг и дать уникальные баффы. Для усиления каста вы можете создать Кольцо Скидки или амулет Восстановления Маны. Для путешествий обратитесь к Поясу Левитации, а для повышения эффективности добычи - к Кувшину Пустоты."
+    },
+    {
+      "type": "patchouli:relations",
+      "entries": [
+        "ars_nouveau:equipment/ring_of_greater_discount",
+        "ars_nouveau:equipment/jar_of_light",
+        "ars_nouveau:equipment/void_jar",
+        "ars_nouveau:equipment/warp_scroll"
+      ]
+    }
+  ],
+  "sortnum": 11
+}

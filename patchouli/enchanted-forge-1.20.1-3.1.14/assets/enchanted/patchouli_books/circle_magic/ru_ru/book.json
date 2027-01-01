@@ -1,0 +1,11 @@
+{
+  "name": "Колдовство: Круговая магия",
+  "landing_text": "$(bold)Введение$()$(br)Круговая магия — это практика использования меловых кругов или других материалов в сочетании с фокусирующими предметами для сбора магической энергии из окружающей среды и достижения задуманного эффекта. В этой книге подробно описаны некоторые полезные обряды и ритуалы.",
+  "version": 1,
+  "show_progress": false,
+  "creative_tab": "enchanted:main",
+  "model": "patchouli:book_purple",
+  "book_texture": "patchouli:textures/gui/book_purple.png",
+  "filler_texture": "enchanted:textures/patchouli/empty_128.png",
+  "use_resource_pack": true
+}

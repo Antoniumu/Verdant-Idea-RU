@@ -1,0 +1,19 @@
+{
+  "name": "Виджет «Очистить»",
+  "icon": "pneumaticcraft:textures/progwidgets/dig_piece.png",
+  "category": "pneumaticcraft:widget_interact",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(l:tools/drone)Дрон/$ будет использовать раствор удобрений из своего внутреннего бака, чтобы очищать блоки треснувшего песка в указанной $(l:programming/area)области/$. Порядок очистки блоков аналогичен порядку у виджета $(l:programming/place)«Поставить»/$. На очистку каждого блока расходуется 250 мл жидкости."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/dig_piece.png"
+      ],
+      "text": "$(italic)Определённо не просто текстура виджета «Копать»/$"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Мариморфозис",
+  "category": "botania:functional_flowers",
+  "icon": "botania:marimorphosis",
+  "advancement": "botania:main/runic_altar_pickup",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Мариморфозис$(0) — это цветок, который вызывает метаморфические превращения в соседних блоках $(item)Камня$(0). Эти блоки превращаются в один из 8 различных типов $(item)Метаморфического камня$(0). Все 8 типов генерируются повсюду, но то, какие типы генерируются чаще, часто зависит от биома. Все разновидности можно использовать для кирпичей, резных кирпичей, плит, лестниц и вариантов $(l:basics/apothecary)$(item)Лепесткового аптекаря$(0)$(/l)."
+    },
+    {
+      "type": "text",
+      "text": "$(item)Солит$(0) будет генерироваться в пустынях и саваннах. $(item)Фуксит$(0) появляется в лесных биомах (включая тайгу). $(item)Мицелит$(0) генерируется в грибных полях и подземных биомах. $(item)Розовый тальк$(0) встречается в пустошах и саваннах.$(p)$(item)Гнейс$(0) появляется в горных биомах. $(item)Тальк$(0) генерируется на равнинах и пляжах. $(item)Катаклазит$(0) встречается в болотах и джунглях. Наконец, $(item)Лунит$(0) генерируется в холодных биомах и тайге."
+    },
+    {
+      "type": "image",
+      "text": "Варианты $(item)Метаморфических камней$(0)",
+      "images": [
+        "botania:textures/gui/entries/metamorphic_stones_0.png",
+        "botania:textures/gui/entries/metamorphic_stones_1.png"
+      ]
+    },
+    {
+      "type": "botania:petal_apothecary",
+      "text": "$(o)Этот цветок довольно гнейс$().",
+      "recipe": "botania:petal_apothecary/marimorphosis"
+    },
+    {
+      "type": "botania:crafting_multi",
+      "heading": "Лепестковый аптекарь",
+      "text": "Цвета для каждого",
+      "recipes": [
+        "botania:apothecary_forest",
+        "botania:apothecary_plains",
+        "botania:apothecary_mountain",
+        "botania:apothecary_fungal",
+        "botania:apothecary_swamp",
+        "botania:apothecary_desert",
+        "botania:apothecary_taiga",
+        "botania:apothecary_mesa"
+      ]
+    }
+  ],
+  "extra_recipe_mappings": {
+    "botania:floating_marimorphosis": 1
+  }
+}

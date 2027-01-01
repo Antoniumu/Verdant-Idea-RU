@@ -1,0 +1,21 @@
+{
+  "name": "Мечта Хэйсэй",
+  "category": "botania:functional_flowers",
+  "icon": "botania:heisei_dream",
+  "entry_color": "aa00",
+  "advancement": "botania:main/elf_lexicon_pickup",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Мечта Хэйсэй$(0) при поглощении $(thing)Маны$(0), будет пробуждать чувство злости и мести у ближайших $(thing)мобов$(0), заставляя их атаковать друг друга!"
+    },
+    {
+      "type": "botania:petal_apothecary",
+      "text": "$(o)Приятная эпоха будет убивать людей$().",
+      "recipe": "botania:petal_apothecary/heisei_dream"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "botania:floating_heisei_dream": 1
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Бубл",
+  "category": "botania:functional_flowers",
+  "icon": "botania:bubbell",
+  "entry_color": "aa00",
+  "advancement": "botania:main/elf_lexicon_pickup",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Строительство под водой — дело не из лёгких: расчистка воздуха под морем невероятно утомительна и отнимает много времени. Если поставить $(item)Бубл$(0) под водой и снабжать его $(thing)маной$(0) (предпочтительно $(o)априори$()) , он создаст вокруг себя купол воздуха радиусом около 12 блоков, не пропуская воду внутрь. Для поддержания купола требуется постоянный приток $(thing)маны$(0)."
+    },
+    {
+      "type": "botania:petal_apothecary",
+      "text": "$(o)Как в какой-нибудь казуальной игре$().",
+      "recipe": "botania:petal_apothecary/bubbell"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "botania:floating_bubbell": 1
+  }
+}

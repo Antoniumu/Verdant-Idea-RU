@@ -1,0 +1,20 @@
+{
+  "name": "Солегнолия",
+  "category": "botania:functional_flowers",
+  "icon": "botania:solegnolia",
+  "advancement": "botania:main/mana_pool_pickup_lexicon",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(l:baubles/magnet_ring)$(item)Кольцо магнетизма$(0)$(/l) — весьма удобный инструмент для любых копателей и коллекционеров. Однако оно может также подбирать нежелательные предметы, нарушая при этом автоматические системы. $(item)Солегнолия$(0) нарушает поле действия кольца и не даёт предметам в её радиусе притягиваться к владельцу кольца. Она также не даёт владельцам колец в её радиусе притягивать любые предметы. Она не потребляет $(thing)ману$(0)."
+    },
+    {
+      "type": "botania:petal_apothecary",
+      "text": "ВКЛ/ВЫКЛ",
+      "recipe": "botania:petal_apothecary/solegnolia"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "botania:floating_solegnolia": 1
+  }
+}

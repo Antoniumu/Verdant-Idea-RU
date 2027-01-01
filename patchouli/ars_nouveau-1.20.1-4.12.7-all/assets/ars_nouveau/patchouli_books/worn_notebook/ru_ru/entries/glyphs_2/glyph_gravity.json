@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_2",
+  "icon": "ars_nouveau:glyph_gravity",
+  "name": "Гравитация",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Приводит к падению блоков и сущностей. Когда дополнено с помощью Продления Времени, игроки отключат свой полет и получат эффект гравитации. При поражении Гравитацией существа быстро падают и получают двойной урон от падения."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_gravity"
+    }
+  ],
+  "sortnum": 2
+}

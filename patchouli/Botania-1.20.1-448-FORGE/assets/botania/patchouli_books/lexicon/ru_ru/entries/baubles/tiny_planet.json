@@ -1,0 +1,22 @@
+{
+  "name": "Микропланета",
+  "category": "botania:baubles",
+  "icon": "botania:tiny_planet",
+  "advancement": "botania:main/mana_pool_pickup_lexicon",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Микропланета$(0) — это $(thing)безделушка$(0) с гравитационными свойствами. Когда она экипирована, она тянет близлежащие $(thing)всплески маны$(0) на орбиты вокруг владельца.$(p)Увеличив её массу с помощью $(item)камня$(0), её также можно поставить как блок с тем же эффектом."
+    },
+    {
+      "type": "crafting",
+      "text": "Очевидно из перерождения",
+      "recipe": "botania:tiny_planet"
+    },
+    {
+      "type": "crafting",
+      "text": "Планета больше чем Плутон",
+      "recipe": "botania:tiny_planet_block"
+    }
+  ]
+}

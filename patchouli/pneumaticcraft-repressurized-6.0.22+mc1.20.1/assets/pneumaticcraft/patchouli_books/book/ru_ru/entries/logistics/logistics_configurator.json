@@ -1,0 +1,22 @@
+{
+	"name": "Логистический пневмоключ",
+	"icon": "pneumaticcraft:logistics_configurator",
+	"category": "pneumaticcraft:logistics",
+	"advancement": "pneumaticcraft:pressure_tube",
+	"pages": [
+		{
+			"type": "text",
+			"text": "Основное назначение $(item)Логистического пневмоключа/$ — помогать с настройкой $(l:logistics/overview)Логистической системы/$.$(p)$(thing)Правый клик/$ им по любому $(l:logistics/frames)Логистическому фрейму/$ может настроить различные фильтры.$(p)$(thing)Правый клик с приседанием/$ снимает фрейм с инвентаря, к которому он присоединён."
+		},
+		{
+			"type": "spotlight",
+			"item": "pneumaticcraft:logistics_configurator",
+			"text": "$(item)Логистический пневмоключ/$ также можно использовать для снятия (через $(thing)правый клик с приседанием/$) других присоединяемых гаджетов, таких как $(l:semiblocks/transfer_gadget)Гаджет передачи/$ и $(l:semiblocks/crop_support)Опора для растений/$."
+		},
+		{
+			"type": "crafting",
+			"text": "Создание логистического пневмоключа",
+			"recipe": "pneumaticcraft:logistics_configurator"
+		}
+	]
+}

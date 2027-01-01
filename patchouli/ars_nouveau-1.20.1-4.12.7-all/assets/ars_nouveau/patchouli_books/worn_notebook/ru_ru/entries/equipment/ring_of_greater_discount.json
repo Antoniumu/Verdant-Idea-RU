@@ -1,0 +1,15 @@
+{
+  "category": "ars_nouveau:equipment",
+  "icon": "ars_nouveau:ring_of_greater_discount",
+  "name": "Кольцо Чёрной Пятницы",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Предоставляет немного большую скидку по сравнению с малым кольцом скидок."
+    },
+    {
+      "type": "ars_nouveau:apparatus_recipe",
+      "recipe": "ars_nouveau:ring_of_greater_discount"
+    }
+  ]
+}

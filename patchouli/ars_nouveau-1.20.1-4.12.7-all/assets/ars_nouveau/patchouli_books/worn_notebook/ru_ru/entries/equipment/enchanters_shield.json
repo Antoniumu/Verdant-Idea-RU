@@ -1,0 +1,15 @@
+{
+  "category": "ars_nouveau:equipment",
+  "icon": "ars_nouveau:enchanters_shield",
+  "name": "Зачарованный щит",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "При блокировании урона пользователь получит кратковременное Восстановление Маны и Заклинательный Урон. Кроме того, этот щит со временем восстанавливается, используя ману владельца."
+    },
+    {
+      "type": "ars_nouveau:apparatus_recipe",
+      "recipe": "ars_nouveau:enchanters_shield"
+    }
+  ]
+}

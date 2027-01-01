@@ -1,0 +1,17 @@
+{
+  "name": "Ведьмовство: Поппеты",
+  "icon": "patchouli:textures/item/book_purple.png",
+  "category": "enchanted:additional_resources",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Искусство поппет — это создание поппет, которые действуют как заместитель цели при совершении магии; эти знания описаны в книге «Ведьмовство: Поппеты»."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "enchanted:book_poppetry"
+    }
+  ],
+  "read_by_default": false,
+  "sortnum": 3
+}

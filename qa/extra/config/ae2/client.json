@@ -1,0 +1,55 @@
+{
+  "client": {
+    "disableColoredCableRecipesInJEI": true,
+    "enableFacadesInJEI_comment": "Показывать фасады в списке ингредиентов JEI",
+    "enableFacadesInJEI": false,
+    "enableFacadeRecipesInJEI_comment": "Показывать в JEI рецепты фасадов для поддерживаемых блоков",
+    "enableFacadeRecipesInJEI": true,
+    "exposeInventoryToEmi_comment": "Предоставлять EMI полный инвентарь сети; это может привести к проблемам с производительностью.",
+    "exposeInventoryToEmi": false,
+    "enableEffects": true,
+    "useTerminalUseLargeFont": false,
+    "useColoredCraftingStatus": true,
+    "PowerUnit_comment": "Единица мощности, отображаемая в интерфейсах AE",
+    "PowerUnit": "fe",
+    "showDebugGuiOverlays_comment": "Показывать отладочные оверлеи GUI",
+    "showDebugGuiOverlays": false,
+    "showPlacementPreview_comment": "Показывать предпросмотр размещения частей и фасадов",
+    "showPlacementPreview": true,
+    "notifyForFinishedCraftingJobs_comment": "Показывать уведомление о завершении длительных заданий крафта.",
+    "notifyForFinishedCraftingJobs": true,
+    "clearGridOnClose_comment": "Автоматически очищать сетку крафта/кодирования при закрытии терминала",
+    "clearGridOnClose": false,
+    "terminalMargin_comment": "Вертикальный отступ при изменении размера терминалов. Используется, чтобы освободить место для поисковых строк предметов по центру",
+    "terminalMargin": 25
+  },
+  "terminals": {
+    "terminalStyle": "full",
+    "pinAutoCraftedItems_comment": "Закреплять автоматически крафтящиеся игроком предметы вверху терминала",
+    "pinAutoCraftedItems": true
+  },
+  "search": {
+    "searchModNameInTooltips_comment": "Включать ли название мода в поиск по подсказкам.",
+    "searchModNameInTooltips": false,
+    "useExternalSearch_comment": "Заменяет собственный поиск AE поиском из REI или JEI",
+    "useExternalSearch": false,
+    "clearExternalSearchOnOpen_comment": "При использовании useExternalSearch очищает поиск при открытии терминала",
+    "clearExternalSearchOnOpen": true,
+    "syncWithExternalSearch_comment": "Когда установлен REI/JEI, автоматически подставлять в поиск AE или REI/JEI текст из другого, пока открыт терминал",
+    "syncWithExternalSearch": true,
+    "rememberLastSearch_comment": "Запоминает последний поисковый запрос и восстанавливает его при открытии терминала",
+    "rememberLastSearch": true,
+    "autoFocusSearch_comment": "Автоматически ставить фокус в поле поиска при открытии терминала",
+    "autoFocusSearch": false
+  },
+  "tooltips": {
+    "showCellUpgrades_comment": "Показывать установленные улучшения в подсказках ячеек хранения, аппаратов окрашивания и материальных пушек",
+    "showCellUpgrades": true,
+    "showCellContent_comment": "Показывать предпросмотр содержимого в подсказках ячеек хранения, аппаратов окрашивания и материальных пушек",
+    "showCellContent": true,
+    "maxCellContentShown_comment": "Максимальное число записей содержимого, показываемых в подсказке ячеек хранения, аппаратов окрашивания и материальных пушек",
+    "maxCellContentShown": 5,
+    "enableGuideHotkey_comment": "Включает в подсказках функцию «удерживайте клавишу, чтобы открыть руководство»",
+    "enableGuideHotkey": true
+  }
+}

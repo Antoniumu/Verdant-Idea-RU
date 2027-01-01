@@ -1,0 +1,40 @@
+{
+ "name": "Этанол",
+ "icon": "pneumaticcraft:ethanol_bucket",
+ "category": "pneumaticcraft:renewables",
+ "advancement": "pneumaticcraft:yeast_culture",
+ "pages": [
+  {
+   "type": "text",
+   "text": "$(thing)Этанол/$ можно произвести в $(l:manufacturing/thermopneumatic_processing_plant)Термопневматическом обрабатывающем заводе/$ из $(l:renewables/yeast_culture)Дрожжевой культуры/$ и $(thing)Сахара/$. Это один из компонентов $(l:renewables/biodiesel)Биодизеля/$."
+  },
+  {
+   "type": "text",
+   "text": "Этот процесс чувствителен к температуре: температуру Термопневматического обрабатывающего завода нужно держать в пределах от 30°C до 60°C.$(p)В тёплых биомах это очень легко, а в более холодных местах может потребовать некоторого труда — учтите, что температура окружающей среды, как правило, растёт по мере углубления, поэтому умеренные биомы могут подойти, если обрабатывать при более низком уровне Y."
+  },
+  {
+   "type": "pneumaticcraft:thermo_plant",
+   "recipe": "pneumaticcraft:thermo_plant/ethanol_from_sugar"
+  },
+  {
+   "type": "pneumaticcraft:thermo_plant",
+   "recipe": "pneumaticcraft:thermo_plant/ethanol_from_melon"
+  },
+  {
+   "type": "pneumaticcraft:thermo_plant",
+   "recipe": "pneumaticcraft:thermo_plant/ethanol_from_potato"
+  },
+  {
+   "type": "pneumaticcraft:thermo_plant",
+   "recipe": "pneumaticcraft:thermo_plant/ethanol_from_poisonous_potato"
+  },
+  {
+   "type": "pneumaticcraft:thermo_plant",
+   "recipe": "pneumaticcraft:thermo_plant/ethanol_from_apple"
+  },
+  {
+   "type": "pneumaticcraft:thermo_plant",
+   "recipe": "pneumaticcraft:thermo_plant/ethanol_from_sweet_berries"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Гаяцидус",
+  "category": "botania:functional_flowers",
+  "icon": "botania:hyacidus",
+  "advancement": "botania:main/runic_altar_pickup",
+  "pages": [
+    {
+      "type": "text",
+      "text": "По некоторым причинам, яд не убивает. $(item)Гаяцидус$(0) может использоваться для отравления ближайших мобов, чтобы в последующем можно было их легко убить одним ударом."
+    },
+    {
+      "type": "botania:petal_apothecary",
+      "text": "$(o)Сталь неуязвима$().",
+      "recipe": "botania:petal_apothecary/hyacidus"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "botania:floating_hyacidus": 1
+  }
+}

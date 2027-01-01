@@ -1,0 +1,17 @@
+{
+  "name": "Жезл глубин",
+  "category": "botania:tools",
+  "icon": "botania:cobble_rod",
+  "advancement": "botania:main/runic_altar_pickup",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Жезл Глубин$(0) — более геологический вариант $(l:tools/dirt_rod)$(item)Жезла Земель$(0)$(/l); он делает ровно то же самое, но с $(item)Булыжником$(0) и по чуть более высокой цене.$(p)За ту же стоимость в $(thing)мане$(0) этот предмет может снабжать $(item)Булыжником$(0) $(l:tools/exchange_rod)$(item)Жезл Обмена$(0)$(/l)."
+    },
+    {
+      "type": "crafting",
+      "text": "Это время булыжника...",
+      "recipe": "botania:cobble_rod"
+    }
+  ]
+}

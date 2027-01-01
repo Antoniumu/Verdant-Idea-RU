@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_1",
+  "icon": "ars_nouveau:glyph_rotate",
+  "name": "Повернуть",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вращает блок или объект по часовой стрелке. Если его дополнить чувствительным, он изменит ось блока (если возможно) или заставит объект повернуться. Демпфер будет вращаться против часовой стрелки."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_rotate"
+    }
+  ],
+  "sortnum": 2
+}

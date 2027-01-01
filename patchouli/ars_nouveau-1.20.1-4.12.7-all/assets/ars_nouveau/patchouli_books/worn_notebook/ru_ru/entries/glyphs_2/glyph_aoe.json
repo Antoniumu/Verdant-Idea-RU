@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_2",
+  "icon": "ars_nouveau:glyph_aoe",
+  "name": "Урон по области",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Заклинания будут влиять на большую площадь вокруг целевого блока."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_aoe"
+    }
+  ],
+  "sortnum": 3
+}

@@ -1,0 +1,15 @@
+{
+  "category": "ars_nouveau:equipment",
+  "icon": "ars_nouveau:belt_of_unstable_gifts",
+  "name": "Пояс Нестабильных Даров",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Иногда дает случайный положительный эффект зелья на короткое время. Эти эффекты могут различаться по силе."
+    },
+    {
+      "type": "ars_nouveau:apparatus_recipe",
+      "recipe": "ars_nouveau:belt_of_unstable_gifts"
+    }
+  ]
+}

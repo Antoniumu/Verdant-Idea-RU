@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_1",
+  "icon": "ars_nouveau:glyph_break",
+  "name": "Разрушение",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Заклинание, с которого вы начинаете. Разбивает блоки средней твердости. Может быть усилен для повышения уровня сбора. Чувствительность имитирует Разрушение блоков ножницами вместо кирки."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_break"
+    }
+  ],
+  "sortnum": 2
+}

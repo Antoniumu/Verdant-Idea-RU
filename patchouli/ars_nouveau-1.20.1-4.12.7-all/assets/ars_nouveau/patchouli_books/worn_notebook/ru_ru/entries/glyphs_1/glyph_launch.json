@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_1",
+  "icon": "ars_nouveau:glyph_launch",
+  "name": "Запуск",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Запускает объект или блок в воздух. Может использоваться для больших прыжков, уничтожения мобов в небе или для покорения гор! Чувствительность остановит запуск блоков этим заклинанием."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_launch"
+    }
+  ],
+  "sortnum": 2
+}

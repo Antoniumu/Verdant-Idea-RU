@@ -1,0 +1,20 @@
+{
+  "category": "ars_nouveau:resources",
+  "icon": "ars_nouveau:magebloom_crop",
+  "name": "Семя чароцвета",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Чароцветы - цветы, пропитанные магией, обеспечивают дополнительный Источник для близлежащих Агрономических Сочетаний по мере их роста и служат источником Волокна Чароцвета. Чароцветы также можно использовать для создания зелий Заклинательного Урона, увеличивающих урон ваших заклинаний."
+    },
+    {
+      "type": "ars_nouveau:apparatus_recipe",
+      "recipe": "ars_nouveau:magebloom_crop"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:magebloom_fiber",
+      "recipe2": "ars_nouveau:magebloom_block"
+    }
+  ]
+}

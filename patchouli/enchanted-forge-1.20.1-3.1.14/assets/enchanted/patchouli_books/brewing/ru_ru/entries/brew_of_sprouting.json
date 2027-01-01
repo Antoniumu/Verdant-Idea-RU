@@ -1,0 +1,16 @@
+{
+  "name": "Варево прорастания",
+  "icon": "enchanted:brew_of_sprouting",
+  "category": "enchanted:kettle",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Это варево можно бросить, чтобы в месте падения из земли прорастала ветвь."
+    },
+    {
+      "type": "enchanted:kettle_recipe",
+      "recipe": "enchanted:kettle/brew_of_sprouting"
+    }
+  ],
+  "read_by_default": true
+}

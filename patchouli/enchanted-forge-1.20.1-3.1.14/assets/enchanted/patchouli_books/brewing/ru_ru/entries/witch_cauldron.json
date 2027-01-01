@@ -1,0 +1,36 @@
+{
+  "name": "Котёл ведьмы",
+  "icon": "enchanted:witch_cauldron",
+  "category": "enchanted:cauldron",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Котёл ведьмы — это улучшенный котёл, используемый для создания магических веществ и собственных варев (WIP). $(br2)Котёл нужно поставить над источником тепла, чтобы он закипел, и ему может понадобиться сила алтаря.$(br2)Если котлу не хватает тепла или силы, варево побуреет и испортится, и его нужно будет убрать."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "enable_visualize": false,
+      "multiblock": {
+        "mapping": {
+          "0": "enchanted:witch_cauldron",
+          "1": "minecraft:campfire[lit=true]"
+        },
+        "pattern": [
+          [
+            " 0 "
+          ],
+          [
+            " 1 "
+          ]
+        ]
+      }
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "enchanted:anointing_paste",
+      "text": "Примените мазь для помазания к обычному котлу, чтобы превратить его в котёл ведьмы.$(br2)Варево можно приготовить, наполнив котёл водой и бросив в него нужные предметы в правильном порядке."
+    }
+  ],
+  "read_by_default": false,
+  "priority": true
+}

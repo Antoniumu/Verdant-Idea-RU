@@ -1,0 +1,15 @@
+{
+  "category": "ars_nouveau:equipment",
+  "icon": "ars_nouveau:jar_of_light",
+  "name": "Кувшин света",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Призывает свет, который будет следовать за пользователем во время его движения. Может быть вызван и отклонён в любое время."
+    },
+    {
+      "type": "ars_nouveau:apparatus_recipe",
+      "recipe": "ars_nouveau:jar_of_light"
+    }
+  ]
+}

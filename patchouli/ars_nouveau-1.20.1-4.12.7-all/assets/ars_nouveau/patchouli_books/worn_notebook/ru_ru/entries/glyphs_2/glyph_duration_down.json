@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_2",
+  "icon": "ars_nouveau:glyph_duration_down",
+  "name": "Уменьшение времени",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Уменьшает продолжительность действия заклинаний, эффектов зелий, задержки, сигнала редстоуна и другие."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_duration_down"
+    }
+  ],
+  "sortnum": 3
+}

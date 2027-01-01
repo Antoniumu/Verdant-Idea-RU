@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_1",
+  "icon": "ars_nouveau:glyph_phantom_block",
+  "name": "Наколдованный Блок",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Создает временный блок, который исчезнет через некоторое время. Усиление приведет к тому, что блок станет постоянным. "
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_phantom_block"
+    }
+  ],
+  "sortnum": 2
+}

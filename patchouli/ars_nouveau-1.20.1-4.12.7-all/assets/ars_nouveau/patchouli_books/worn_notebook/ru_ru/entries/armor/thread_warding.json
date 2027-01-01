@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:armor",
+  "icon": "ars_nouveau:thread_warding",
+  "name": "Охраняющий",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Уменьшает количество получаемого магического урона на фиксированную величину с каждым уровнем."
+    },
+    {
+      "type": "ars_nouveau:apparatus_recipe",
+      "recipe": "ars_nouveau:thread_warding"
+    }
+  ],
+  "sortnum": 99
+}

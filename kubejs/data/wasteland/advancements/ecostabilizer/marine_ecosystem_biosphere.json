@@ -1,0 +1,24 @@
+{
+  "parent": "wasteland:ecostabilizer/biosphere_stage_completed",
+  "criteria": {
+    "impossible": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": "Морская экосистема: биосфера",
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "minecraft:kelp"
+    },
+    "show_toast": false,
+    "title": "Морская экосистема: биосфера"
+  },
+  "requirements": [
+    [
+      "impossible"
+    ]
+  ]
+}

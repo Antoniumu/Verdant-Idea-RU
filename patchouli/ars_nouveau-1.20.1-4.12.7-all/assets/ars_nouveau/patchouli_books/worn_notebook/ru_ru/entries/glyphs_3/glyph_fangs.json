@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_3",
+  "icon": "ars_nouveau:glyph_fangs",
+  "name": "Захват",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вызывает Клыки Эвокера в том направлении, куда было направлено заклинание. Использование клыков на себе приведет к их появлению в области вокруг вас."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_fangs"
+    }
+  ],
+  "sortnum": 2
+}

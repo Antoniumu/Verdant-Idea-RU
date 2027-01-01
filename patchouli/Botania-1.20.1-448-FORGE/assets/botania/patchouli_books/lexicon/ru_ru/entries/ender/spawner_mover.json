@@ -1,0 +1,18 @@
+{
+  "name": "Агрегатор жизни",
+  "category": "botania:ender",
+  "icon": "botania:spawner_mover",
+  "entry_color": "aa00",
+  "advancement": "botania:main/elf_lexicon_pickup",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Когда $(l:alfhomancy/elf_resources)$(item)Камень дракона$(0)$(/l), $(l:alfhomancy/elf_resources)$(item)Элементиум$(0)$(/l), $(l:ender/ender_air)$(item)воздух Края$(0)$(/l) и $(l:alfhomancy/gaia_ritual)$(item)Духи Гайи$(0)$(/l) крафтятся по определённому узору, они дают устройство, способное сдерживать любопытные энергии $(item)рассадника монстров$(0) и переносить его в другую точку пространства.$(p)К сожалению, устройство разобьётся после одного использования."
+    },
+    {
+      "type": "crafting",
+      "text": "Мы получили Спаунер, но это ещё не победа.",
+      "recipe": "botania:spawner_mover"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Цветки белладонны",
+  "icon": "enchanted:textures/item/belladonna_flower.png",
+  "category": "enchanted:common_plants",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Белладонна, широко известная как красавка, — ядовитый представитель семейства паслёновых. $(br2)Листва и ягоды этого растения крайне токсичны для человека, обращаться с ними нужно осторожно.$(br2)$(bold)Получение:$()$(br)Известно, что выпадает из высокой травы"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "enable_visualize": false,
+      "multiblock": {
+        "mapping": {
+          "0": "enchanted:belladonna[age=4]"
+        },
+        "pattern": [
+          [
+            "0"
+          ],
+          [
+            " "
+          ]
+        ]
+      }
+    }
+  ],
+  "read_by_default": true
+}

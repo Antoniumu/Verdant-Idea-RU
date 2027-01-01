@@ -1,0 +1,18 @@
+{
+  "name": "Барабан сбора",
+  "category": "botania:devices",
+  "icon": "botania:drum_gathering",
+  "entry_color": "aa00",
+  "advancement": "botania:main/elf_lexicon_pickup",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Барабан сбора$(0) фактически является аналогом $(l:devices/forest_drum)$(item)Барабана дикой природы$(0)$(/l) для скотоводов.$(p)Когда $(thing)Всплеск Маны$(0) сталкивается с ним, все $(thing)Овцы$(0) с отросшей шерстью будут пострижены, $(thing)Куры$(0) приблизятся к сносу следующего яйца, а все $(thing)Коровы$(0), $(thing)Муухоморы$(0) или $(thing)Козы$(0) с $(item)Пустыми ведрами$(0) под ними нальют молоко в ведра."
+    },
+    {
+      "type": "crafting",
+      "text": "Поверните землю",
+      "recipe": "botania:drum_gathering"
+    }
+  ]
+}

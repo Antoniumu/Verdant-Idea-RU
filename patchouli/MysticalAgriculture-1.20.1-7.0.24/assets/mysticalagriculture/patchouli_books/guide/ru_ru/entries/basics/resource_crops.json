@@ -1,0 +1,18 @@
+{
+  "name": "Ресурсовые культуры",
+  "category": "mysticalagriculture:basics",
+  "icon": "mysticalagriculture:prosperity_seed_base",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Ресурсовые культуры — это сердце и душа того, что делает Mystical Agriculture столь замечательным. Однако у ресурсовых культур есть некоторые особые свойства, которые стоит отметить. $(br2)$(li)Ресурсовые культуры нельзя выращивать с помощью костной муки. $(li)Ресурсовые культуры не дают второе семя, если не посажены на $(l:basics/essence_farmland)пашню из эссенции$()."
+    },
+    {
+      "type": "crafting",
+      "title": "Создание",
+      "text": "Ресурсовые культуры $(bold)обычно$() создаются с помощью $(l:basics/infusion_altar)Алтаря наполнения$().",
+      "recipe": "mysticalagriculture:prosperity_seed_base"
+    }
+  ]
+}

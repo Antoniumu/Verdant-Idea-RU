@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_2",
+  "icon": "ars_nouveau:glyph_conjure_water",
+  "name": "Наколдованная Вода",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Заливает водой место или тушит горящие обьекты."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_conjure_water"
+    }
+  ],
+  "sortnum": 2
+}

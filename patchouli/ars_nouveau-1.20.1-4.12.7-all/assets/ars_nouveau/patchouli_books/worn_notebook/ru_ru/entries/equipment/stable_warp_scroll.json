@@ -1,0 +1,22 @@
+{
+  "category": "ars_nouveau:equipment",
+  "icon": "ars_nouveau:stable_warp_scroll",
+  "name": "Стабилизированный варп-свиток",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Создает временный варп-портал при использовании на блоке. Этот свиток не расходуется при использовании и может телепортироваться между измерениями. Использование стабилизированного варп-свитка для создания варп-портала создаст межпространственный варп-портал, но поглотит свиток. Этот свиток можно привязать к определенному месту только один раз."
+    },
+    {
+      "type": "ars_nouveau:apparatus_recipe",
+      "recipe": "ars_nouveau:stable_warp_scroll"
+    },
+    {
+      "type": "patchouli:relations",
+      "entries": [
+        "ars_nouveau:equipment/warp_scroll",
+        "ars_nouveau:machines/warp_portal"
+      ]
+    }
+  ]
+}

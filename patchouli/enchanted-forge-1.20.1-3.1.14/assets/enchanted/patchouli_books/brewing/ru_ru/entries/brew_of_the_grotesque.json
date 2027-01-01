@@ -1,0 +1,16 @@
+{
+  "name": "Варево уродства",
+  "icon": "enchanted:brew_of_the_grotesque",
+  "category": "enchanted:kettle",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Это варево делает выпившего неузнаваемо уродливым, не давая ближайшим мобам приближаться. $(br2)Кроме того, служит основой для большинства проклятий."
+    },
+    {
+      "type": "enchanted:kettle_recipe",
+      "recipe": "enchanted:kettle/brew_of_the_grotesque"
+    }
+  ],
+  "read_by_default": true
+}

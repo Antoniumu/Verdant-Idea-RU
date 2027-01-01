@@ -1,0 +1,13 @@
+{
+  "category": "ars_nouveau:mod_news",
+  "icon": "ars_nouveau:spell_parchment",
+  "name": "Присоединяйтесь к сообществу!",
+  "pages": [
+    {
+      "type": "patchouli:link",
+      "link_text": "Присоединяйтесь к Discord!",
+      "text": "Присоединяйтесь к сообществу Ars Nouveau! Получайте идеи для заклинаний, помогайте в работе над модом, сообщайте об ошибках и проблемах или запрашивайте новые возможности!",
+      "url": "https://discord.gg/y7TMXZu"
+    }
+  ]
+}

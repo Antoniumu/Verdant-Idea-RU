@@ -1,0 +1,34 @@
+{
+  "name": "Охранная турель",
+  "icon": "pneumaticcraft:sentry_turret",
+  "category": "pneumaticcraft:machines",
+  "advancement": "pneumaticcraft:plastic",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(thing)Охранная турель/$ — это автономное оборонительное оружие. В нём встроены $(l:tools/minigun)миниган/$ и $(l:tools/minigun_ammo)боеприпасы/$ (их необходимо подавать), которыми оно стреляет по сущностям в радиусе действия. По умолчанию радиус составляет 16 блоков, но его можно увеличить до максимума 32 блока с помощью $(l:base_concepts/upgrades#range)улучшений дальности/$.$(p)Для работы охранной турели не требуется $(l:base_concepts/pressure)давление/$, но требуются $(l:tools/minigun_ammo)боеприпасы/$."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:sentry_turret",
+      "text": "Потенциальные цели $(thing)охранной турели/$ можно отфильтровать, введя $(l:base_concepts/entity_filter)фильтр сущностей/$ в GUI турели; можно нажать и удерживать $(thing)F1/$, чтобы открыть всплывающую справку по фильтру.$(p)У вновь установленных турелей по умолчанию стоит фильтр $(thing)@mob/$, чтобы избежать боли и страданий."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:security_station",
+      "text": "Когда $(thing)охранная турель/$ находится под защитой одной или нескольких $(l:machines/security_station)станций безопасности/$, она никогда не будет нацеливаться на игроков из списка доверенных у $(italic)всех/$ станций безопасности, независимо от настроек фильтра сущностей."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/patchouli/sentry_turret.png"
+      ],
+      "border": "true"
+    },
+    {
+      "type": "crafting",
+      "text": "Создание охранной турели",
+      "recipe": "pneumaticcraft:sentry_turret"
+    }
+  ]
+}

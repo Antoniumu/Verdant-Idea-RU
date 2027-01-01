@@ -1,0 +1,12 @@
+{
+  "name": "Пробуждённый супремий",
+  "category": "mysticalagriculture:elemental",
+  "icon": "mysticalagriculture:awakened_supremium_essence",
+  "sortnum": 154,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Пробуждённый супремий — это материал для создания высокого уровня, используемый для создания улучшенных версий многих супремиевых предметов. $(br2)Пробуждённый супремий $(bold)обычно$() создаётся наполнением $(l:elemental/cognizant_dust)Пыли знаний$() супремиевым блоком на $(l:elemental/awakening_altar)Алтаре пробуждения$()."
+    }
+  ]
+}

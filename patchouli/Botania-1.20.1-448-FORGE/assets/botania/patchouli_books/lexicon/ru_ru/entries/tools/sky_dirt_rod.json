@@ -1,0 +1,18 @@
+{
+  "name": "Жезл Высокогорья",
+  "category": "botania:tools",
+  "icon": "botania:skydirt_rod",
+  "entry_color": "aa00",
+  "advancement": "botania:main/elf_lexicon_pickup",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(l:tools/dirt_rod)$(item)Жезл Земель$(0)$(/l) — практичный инструмент, но возможность ставить $(item)Землю$(0) на $(o)ничто$() была бы ещё лучше.$(p)$(item)Жезл Высокогорья$(0) делает именно это: он сохраняет изначальную силу $(l:tools/dirt_rod)$(item)Жезла Земель$(0)$(/l), но также может ставить $(item)Землю$(0) в воздухе (за повышенную стоимость в $(thing)мане$(0))."
+    },
+    {
+      "type": "crafting",
+      "text": "Грязепалка версия 2.0",
+      "recipe": "botania:skydirt_rod"
+    }
+  ]
+}

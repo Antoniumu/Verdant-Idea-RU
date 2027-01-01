@@ -1,0 +1,17 @@
+{
+  "name": "Ведьмовство: Варка зелий",
+  "icon": "patchouli:textures/item/book_purple.png",
+  "category": "enchanted:additional_resources",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Варка зелий — важнейший навык для любой ведьмы или колдуна, но в этой книге его не раскрыть подробно. Обратитесь к книге «Ведьмовство: Варка зелий», рецепт которой показан ниже."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "enchanted:book_brewing"
+    }
+  ],
+  "read_by_default": false,
+  "sortnum": 2
+}

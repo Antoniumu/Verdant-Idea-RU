@@ -1,0 +1,17 @@
+{
+  "name": "Барабан уничтожения листвы",
+  "category": "botania:devices",
+  "icon": "botania:drum_canopy",
+  "advancement": "botania:main/mana_pool_pickup_lexicon",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Барабан уничтожения листвы$(0) похож на $(l:devices/forest_drum)$(item)Барабан дикой природы$(0)$(/l) тем, что это ударный аналог рога, уничтожающего зелень. Он служит ровно той же цели, что и ручной $(l:tools/grass_horn)$(item)Рог уничтожения листвы$(0)$(/l), но в виде блока. Управляется он точно так же, как $(l:devices/forest_drum)$(item)Барабан дикой природы$(0)$(/l)."
+    },
+    {
+      "type": "crafting",
+      "text": "Пьяный барабан",
+      "recipe": "botania:drum_canopy"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Сопротивление слепоте (Расширение)",
+  "category": "mysticalagriculture:augments",
+  "icon": "mysticalagriculture:blindness_resistance_augment",
+  "sortnum": 317,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Сопротивление слепоте — это расширение для шлема, не позволяющее владельцу получить эффект Слепоты, пока надета броня."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+	"name": "Воздушная канистра",
+	"icon": "pneumaticcraft:air_canister",
+	"category": "pneumaticcraft:components",
+	"advancement": "pneumaticcraft:pressure_tube",
+	"pages": [
+		{
+			"type": "text",
+			"text": "$(item)Воздушная канистра/$ — это компонент крафта для любого $(l:base_concepts/pressure)накачиваемого/$ предмета или инструмента. Её также можно заряжать и разряжать на $(l:machines/charging_station)Станции заправки/$. У $(item)Воздушной канистры/$ объём 3000mL, и её можно зарядить до 10 бар (она не взорвётся).$(p)Любой пневматический предмет, скрафченный с $(item)Воздушной канистрой/$ , сохранит воздух канистры."
+		},
+		{
+			"type": "crafting",
+			"text": "Создание воздушной канистры",
+			"recipe": "pneumaticcraft:air_canister"
+		}
+	]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Виджет «Внешняя программа»",
+  "icon": "pneumaticcraft:textures/progwidgets/external_program_piece.png",
+  "category": "pneumaticcraft:widget_flow",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Этот виджет будет искать любой инвентарь в указанной $(l:programming/area)области/$. Для каждого инвентаря он будет проходить по каждому слоту. Когда будет найден $(l:tools/drone)дрон/$ или $(l:components/network_components#network_api)сетевой API/$, он запустит программу, хранящуюся на этом предмете.$(p)Когда программа завершится, $(item)дрон/$ перейдёт к следующему слоту и/или инвентарю."
+    },
+    {
+      "type": "text",
+      "text": "Этот виджет можно использовать для отладки программ $(item)дронов/$, поскольку $(l:programming/programmer)программаторы/$ также считаются инвентарём. Просто запрограммируйте $(item)дрона/$ виджетом $(thing)«Внешняя программа»/$ с областью (только) $(item)программатора/$ и установите его.$(p)Теперь поместите $(item)дрона/$ или $(item)сетевой API/$ в программатор и создайте свою программу. Когда вы нажмёте кнопку $(thing)⟶ (экспорт)/$ в $(item)программаторе/$, развёрнутый $(item)дрон/$ немедленно выполнит вашу программу."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/external_program_piece.png"
+      ],
+      "text": "$(italic)Програмцепция/$"
+    }
+  ]
+}

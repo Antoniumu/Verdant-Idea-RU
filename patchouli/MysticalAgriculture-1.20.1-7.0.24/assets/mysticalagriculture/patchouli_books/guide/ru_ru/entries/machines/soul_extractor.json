@@ -1,0 +1,17 @@
+{
+  "name": "Извлекатель душ",
+  "category": "mysticalagriculture:machines",
+  "icon": "mysticalagriculture:soul_extractor",
+  "sortnum": 203,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Извлекатели душ используются для преобразования трофеев мобов в души мобов. Они работают на твёрдом топливе и имеют внутренний буфер накопления энергии. $(br2)Извлекатель душ даёт применение лишним трофеям мобов, которые у вас могут быть, но обычно он менее эффективен, чем $(l:souls/soulium_dagger)соулиевый кинжал$()."
+    },
+    {
+      "type": "crafting",
+      "title": "Создание",
+      "recipe": "mysticalagriculture:soul_extractor"
+    }
+  ]
+}

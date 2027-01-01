@@ -1,0 +1,12 @@
+{
+  "name": "Скорость (Расширение)",
+  "category": "mysticalagriculture:augments",
+  "icon": "mysticalagriculture:speed_iii_augment",
+  "sortnum": 306,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Скорость — это расширение для поножей, увеличивающее скорость передвижения владельца, пока надета броня. Этот эффект также применяется к скорости полёта."
+    }
+  ]
+}

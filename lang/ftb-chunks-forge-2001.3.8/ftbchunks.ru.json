@@ -1,0 +1,18 @@
+{
+  "ftbchunks.piston_protection": "Защита от поршней",
+  "ftbchunks.piston_protection.tooltip": "Если включено, поршни не могут перемещать блоки через владения разных команд (если только блок не входит в владение или не выходит из него при режиме редактирования блоков Public)\nЕсли для 'disable_protection' установлено true, эта настройка игнорируется.",
+  "ftbchunks.team_prop_defaults": "Значения свойств команды по умолчанию",
+  "ftbchunks.team_prop_defaults.def_fake_players": "Разрешить всех фейковых игроков",
+  "ftbchunks.team_prop_defaults.def_fake_player_ids": "Разрешить фейковых игроков по ID",
+  "ftbchunks.team_prop_defaults.def_named_fake_players": "Именованные фейковые игроки",
+  "ftbchunks.team_prop_defaults.def_allow_explosions": "Разрешить урон от взрывов",
+  "ftbchunks.team_prop_defaults.def_pvp": "Разрешить PvP-бои",
+  "ftbchunks.team_prop_defaults.def_mob_griefing": "Разрешить разрушительные действия мобов",
+  "ftbchunks.team_prop_defaults.def_block_edit_interact": "Режим редактирования/взаимодействия с блоками",
+  "ftbchunks.team_prop_defaults.def_block_edit": "Режим редактирования блоков",
+  "ftbchunks.team_prop_defaults.def_block_interact": "Режим взаимодействия с блоками",
+  "ftbchunks.team_prop_defaults.def_entity_interact": "Режим взаимодействия с сущностями",
+  "ftbchunks.team_prop_defaults.def_entity_attack": "Режим атаки неживых сущностей",
+  "ftbchunks.team_prop_defaults.def_player_visibility": "Видимость местоположения",
+  "ftbchunks.team_prop_defaults.def_claim_visibility": "Видимость владений"
+}

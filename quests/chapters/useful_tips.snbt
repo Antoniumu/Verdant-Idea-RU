@@ -1,0 +1,1891 @@
+{
+	autofocus_id: "79CD0AACE26D364F"
+	default_hide_dependency_lines: false
+	default_min_width: 250
+	default_quest_shape: ""
+	filename: "useful_tips"
+	group: "252DCAF0906EAB55"
+	icon: {
+		Count: 1
+		id: "ftbquests:custom_icon"
+		tag: {
+			Icon: "pneumaticcraft:textures/gui/icon/gui_info.png"
+		}
+	}
+	id: "3A6BECCDF06593F6"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["&eРюкзаки&r можно сделать из &aкожи&r и &aнити&r или они могут &eвыпасть&r из &eмобов&r, которые их носят. Их также можно &eулучшить&r с помощью различных &eметаллов&r."]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "sophisticatedbackpacks:backpack"
+				tag: {
+					contentsUuid: [I;
+						9009833
+						682315465
+						-1477851122
+						-493629133
+					]
+					inventorySlots: 27
+					renderInfo: {
+						upgradeItems: [{
+							Count: 1b
+							id: "minecraft:air"
+							tag: {
+								Damage: 0
+							}
+						}]
+					}
+					upgradeSlots: 1
+				}
+			}
+			id: "0E6201923C4FC79A"
+			rewards: [{
+				count: 8
+				id: "603F8C132CE4F3C2"
+				item: "immersiveengineering:ersatz_leather"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4774AA97E54CAF2C"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "sophisticatedbackpacks:backpack"
+								tag: {
+									contentsUuid: [I;
+										9009833
+										682315465
+										-1477851122
+										-493629133
+									]
+									inventorySlots: 27
+									renderInfo: {
+										upgradeItems: [{
+											Count: 1b
+											id: "minecraft:air"
+											tag: {
+												Damage: 0
+											}
+										}]
+									}
+									upgradeSlots: 1
+								}
+							}
+							{
+								Count: 1b
+								id: "sophisticatedbackpacks:backpack"
+								tag: {
+									borderColor: 16383998
+									clothColor: 16383998
+									contentsUuid: [I;
+										-479114651
+										2018788503
+										-2044923097
+										131740405
+									]
+									inventorySlots: 27
+									renderInfo: {
+										upgradeItems: [{
+											Count: 1b
+											id: "minecraft:air"
+											tag: {
+												Damage: 0
+											}
+										}]
+									}
+									upgradeSlots: 1
+								}
+							}
+							{
+								Count: 1b
+								id: "sophisticatedbackpacks:backpack"
+								tag: {
+									borderColor: 16351261
+									clothColor: 16351261
+									contentsUuid: [I;
+										-512174240
+										843401942
+										-1102759452
+										-2083096401
+									]
+									inventorySlots: 27
+									renderInfo: {
+										upgradeItems: [{
+											Count: 1b
+											id: "minecraft:air"
+											tag: {
+												Damage: 0
+											}
+										}]
+									}
+									upgradeSlots: 1
+								}
+							}
+							{
+								Count: 1b
+								id: "sophisticatedbackpacks:backpack"
+								tag: {
+									borderColor: 13061821
+									clothColor: 13061821
+									contentsUuid: [I;
+										417699130
+										-827964534
+										-1598297217
+										791920977
+									]
+									inventorySlots: 27
+									renderInfo: {
+										upgradeItems: [{
+											Count: 1b
+											id: "minecraft:air"
+											tag: {
+												Damage: 0
+											}
+										}]
+									}
+									upgradeSlots: 1
+								}
+							}
+							{
+								Count: 1b
+								id: "sophisticatedbackpacks:backpack"
+								tag: {
+									borderColor: 3847130
+									clothColor: 3847130
+									contentsUuid: [I;
+										815626879
+										1201751463
+										-1972373166
+										1438163566
+									]
+									inventorySlots: 27
+									renderInfo: {
+										upgradeItems: [{
+											Count: 1b
+											id: "minecraft:air"
+											tag: {
+												Damage: 0
+											}
+										}]
+									}
+									upgradeSlots: 1
+								}
+							}
+							{
+								Count: 1b
+								id: "sophisticatedbackpacks:backpack"
+								tag: {
+									borderColor: 16701501
+									clothColor: 16701501
+									contentsUuid: [I;
+										-1524258352
+										-16039778
+										-1319269709
+										-171812701
+									]
+									inventorySlots: 27
+									renderInfo: {
+										upgradeItems: [{
+											Count: 1b
+											id: "minecraft:air"
+											tag: {
+												Damage: 0
+											}
+										}]
+									}
+									upgradeSlots: 1
+								}
+							}
+							{
+								Count: 1b
+								id: "sophisticatedbackpacks:backpack"
+								tag: {
+									borderColor: 8439583
+									clothColor: 8439583
+									contentsUuid: [I;
+										580972785
+										1437354787
+										-1092753310
+										239571671
+									]
+									inventorySlots: 27
+									renderInfo: {
+										upgradeItems: [{
+											Count: 1b
+											id: "minecraft:air"
+											tag: {
+												Damage: 0
+											}
+										}]
+									}
+									upgradeSlots: 1
+								}
+							}
+							{
+								Count: 1b
+								id: "sophisticatedbackpacks:backpack"
+								tag: {
+									borderColor: 15961002
+									clothColor: 15961002
+									contentsUuid: [I;
+										102221684
+										-1384168873
+										-1647332668
+										-1849175031
+									]
+									inventorySlots: 27
+									renderInfo: {
+										upgradeItems: [{
+											Count: 1b
+											id: "minecraft:air"
+											tag: {
+												Damage: 0
+											}
+										}]
+									}
+									upgradeSlots: 1
+								}
+							}
+							{
+								Count: 1b
+								id: "sophisticatedbackpacks:backpack"
+								tag: {
+									borderColor: 4673362
+									clothColor: 4673362
+									contentsUuid: [I;
+										547902698
+										-2127412649
+										-1155303222
+										1294760166
+									]
+									inventorySlots: 27
+									renderInfo: {
+										upgradeItems: [{
+											Count: 1b
+											id: "minecraft:air"
+											tag: {
+												Damage: 0
+											}
+										}]
+									}
+									upgradeSlots: 1
+								}
+							}
+							{
+								Count: 1b
+								id: "sophisticatedbackpacks:backpack"
+								tag: {
+									borderColor: 10329495
+									clothColor: 10329495
+									contentsUuid: [I;
+										1955150718
+										958939937
+										-2119159228
+										-1843288707
+									]
+									inventorySlots: 27
+									renderInfo: {
+										upgradeItems: [{
+											Count: 1b
+											id: "minecraft:air"
+											tag: {
+												Damage: 0
+											}
+										}]
+									}
+									upgradeSlots: 1
+								}
+							}
+							{
+								Count: 1b
+								id: "sophisticatedbackpacks:backpack"
+								tag: {
+									borderColor: 1481884
+									clothColor: 1481884
+									contentsUuid: [I;
+										-2060099803
+										-502641230
+										-1729381654
+										-1723262711
+									]
+									inventorySlots: 27
+									renderInfo: {
+										upgradeItems: [{
+											Count: 1b
+											id: "minecraft:air"
+											tag: {
+												Damage: 0
+											}
+										}]
+									}
+									upgradeSlots: 1
+								}
+							}
+							{
+								Count: 1b
+								id: "sophisticatedbackpacks:backpack"
+								tag: {
+									borderColor: 8991416
+									clothColor: 8991416
+									contentsUuid: [I;
+										-579045114
+										-956413556
+										-1700631023
+										-1592973168
+									]
+									inventorySlots: 27
+									renderInfo: {
+										upgradeItems: [{
+											Count: 1b
+											id: "minecraft:air"
+											tag: {
+												Damage: 0
+											}
+										}]
+									}
+									upgradeSlots: 1
+								}
+							}
+							{
+								Count: 1b
+								id: "sophisticatedbackpacks:backpack"
+								tag: {
+									borderColor: 3949738
+									clothColor: 3949738
+									contentsUuid: [I;
+										-822619111
+										576209048
+										-1294594130
+										1865860206
+									]
+									inventorySlots: 27
+									renderInfo: {
+										upgradeItems: [{
+											Count: 1b
+											id: "minecraft:air"
+											tag: {
+												Damage: 0
+											}
+										}]
+									}
+									upgradeSlots: 1
+								}
+							}
+							{
+								Count: 1b
+								id: "sophisticatedbackpacks:backpack"
+								tag: {
+									borderColor: 8606770
+									clothColor: 8606770
+									contentsUuid: [I;
+										2078055049
+										-562741230
+										-1479816765
+										862601837
+									]
+									inventorySlots: 27
+									renderInfo: {
+										upgradeItems: [{
+											Count: 1b
+											id: "minecraft:air"
+											tag: {
+												Damage: 0
+											}
+										}]
+									}
+									upgradeSlots: 1
+								}
+							}
+							{
+								Count: 1b
+								id: "sophisticatedbackpacks:backpack"
+								tag: {
+									borderColor: 6192150
+									clothColor: 6192150
+									contentsUuid: [I;
+										-392360787
+										-601931579
+										-1334981097
+										-464425952
+									]
+									inventorySlots: 27
+									renderInfo: {
+										upgradeItems: [{
+											Count: 1b
+											id: "minecraft:air"
+											tag: {
+												Damage: 0
+											}
+										}]
+									}
+									upgradeSlots: 1
+								}
+							}
+							{
+								Count: 1b
+								id: "sophisticatedbackpacks:backpack"
+								tag: {
+									borderColor: 11546150
+									clothColor: 11546150
+									contentsUuid: [I;
+										-2105006174
+										-1005239063
+										-1769558885
+										544962174
+									]
+									inventorySlots: 27
+									renderInfo: {
+										upgradeItems: [{
+											Count: 1b
+											id: "minecraft:air"
+											tag: {
+												Damage: 0
+											}
+										}]
+									}
+									upgradeSlots: 1
+								}
+							}
+							{
+								Count: 1b
+								id: "sophisticatedbackpacks:backpack"
+								tag: {
+									borderColor: 1908001
+									clothColor: 1908001
+									contentsUuid: [I;
+										1701148714
+										2058505431
+										-1231351600
+										-617790858
+									]
+									inventorySlots: 27
+									renderInfo: {
+										upgradeItems: [{
+											Count: 1b
+											id: "minecraft:air"
+											tag: {
+												Damage: 0
+											}
+										}]
+									}
+									upgradeSlots: 1
+								}
+							}
+							{
+								Count: 1b
+								id: "sophisticatedbackpacks:backpack"
+								tag: {
+									borderColor: 2895973
+									clothColor: 12439408
+									contentsUuid: [I;
+										-2026405057
+										-1224390527
+										-1293162937
+										1414690328
+									]
+									inventorySlots: 27
+									renderInfo: {
+										upgradeItems: [{
+											Count: 1b
+											id: "minecraft:air"
+											tag: {
+												Damage: 0
+											}
+										}]
+									}
+									upgradeSlots: 1
+								}
+							}
+							{
+								Count: 1b
+								id: "sophisticatedbackpacks:copper_backpack"
+								tag: {
+									contentsUuid: [I;
+										-506621252
+										-1147647974
+										-2024104636
+										-401096638
+									]
+									inventorySlots: 45
+									renderInfo: {
+										upgradeItems: [{
+											Count: 1b
+											id: "minecraft:air"
+											tag: {
+												Damage: 0
+											}
+										}]
+									}
+									upgradeSlots: 1
+								}
+							}
+							{
+								Count: 1b
+								id: "sophisticatedbackpacks:iron_backpack"
+								tag: {
+									contentsUuid: [I;
+										-2028440800
+										-1851044928
+										-1898506781
+										-895829120
+									]
+									inventorySlots: 54
+									renderInfo: {
+										upgradeItems: [
+											{
+												Count: 1b
+												id: "minecraft:air"
+												tag: {
+													Damage: 0
+												}
+											}
+											{
+												Count: 1b
+												id: "minecraft:air"
+												tag: {
+													Damage: 0
+												}
+											}
+										]
+									}
+									upgradeSlots: 2
+								}
+							}
+							{
+								Count: 1b
+								id: "sophisticatedbackpacks:gold_backpack"
+								tag: {
+									contentsUuid: [I;
+										-1268538953
+										542657603
+										-2126868475
+										-2145304422
+									]
+									inventorySlots: 81
+									renderInfo: {
+										upgradeItems: [
+											{
+												Count: 1b
+												id: "minecraft:air"
+												tag: {
+													Damage: 0
+												}
+											}
+											{
+												Count: 1b
+												id: "minecraft:air"
+												tag: {
+													Damage: 0
+												}
+											}
+											{
+												Count: 1b
+												id: "minecraft:air"
+												tag: {
+													Damage: 0
+												}
+											}
+										]
+									}
+									upgradeSlots: 3
+								}
+							}
+							{
+								Count: 1b
+								id: "sophisticatedbackpacks:diamond_backpack"
+								tag: {
+									contentsUuid: [I;
+										1601071639
+										-959102162
+										-2015038425
+										-1105161797
+									]
+									inventorySlots: 108
+									renderInfo: {
+										upgradeItems: [
+											{
+												Count: 1b
+												id: "minecraft:air"
+												tag: {
+													Damage: 0
+												}
+											}
+											{
+												Count: 1b
+												id: "minecraft:air"
+												tag: {
+													Damage: 0
+												}
+											}
+											{
+												Count: 1b
+												id: "minecraft:air"
+												tag: {
+													Damage: 0
+												}
+											}
+											{
+												Count: 1b
+												id: "minecraft:air"
+												tag: {
+													Damage: 0
+												}
+											}
+											{
+												Count: 1b
+												id: "minecraft:air"
+												tag: {
+													Damage: 0
+												}
+											}
+										]
+									}
+									upgradeSlots: 5
+								}
+							}
+							{
+								Count: 1b
+								id: "sophisticatedbackpacks:netherite_backpack"
+								tag: {
+									contentsUuid: [I;
+										580503053
+										-1546433649
+										-2072519324
+										-800586823
+									]
+									inventorySlots: 120
+									renderInfo: {
+										upgradeItems: [
+											{
+												Count: 1b
+												id: "minecraft:air"
+												tag: {
+													Damage: 0
+												}
+											}
+											{
+												Count: 1b
+												id: "minecraft:air"
+												tag: {
+													Damage: 0
+												}
+											}
+											{
+												Count: 1b
+												id: "minecraft:air"
+												tag: {
+													Damage: 0
+												}
+											}
+											{
+												Count: 1b
+												id: "minecraft:air"
+												tag: {
+													Damage: 0
+												}
+											}
+											{
+												Count: 1b
+												id: "minecraft:air"
+												tag: {
+													Damage: 0
+												}
+											}
+											{
+												Count: 1b
+												id: "minecraft:air"
+												tag: {
+													Damage: 0
+												}
+											}
+											{
+												Count: 1b
+												id: "minecraft:air"
+												tag: {
+													Damage: 0
+												}
+											}
+										]
+									}
+									upgradeSlots: 7
+								}
+							}
+						]
+					}
+				}
+				title: "Любой рюкзак"
+				type: "item"
+			}]
+			title: "Рюкзаки"
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			description: [
+				"&aПчела-фермер&r умеет собирать разные культуры. Поскольку она не может поднимать выпавший урожай, &aПчелу-сборщицу&r можно использовать, чтобы собирать его в улей."
+				""
+				"Если поместить такую пчелу в улей с &6Улучшением: Симулятор&r, она будет работать в пределах 5 блоков от улья."
+				""
+				"Это можно сочетать с &6Улучшением: Диапазон&r, которое увеличивает радиус действия на 1 блок за каждое улучшение, и с &6Улучшением: Скорость&r, которое заставляет пчёл работать чаще."
+			]
+			entity_vis_size: 0.8f
+			id: "0529EF1008A204BD"
+			rewards: [{
+				count: 8
+				id: "4817A1A441D5CE97"
+				item: "productivebees:upgrade_base"
+				type: "item"
+			}]
+			tasks: [
+				{
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: false
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 30.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 0.8f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: true
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "6D93A7AA46D36710"
+					observe_type: 5
+					timer: 0L
+					title: "{ftbquests.task.ftbquests.observation}: {entity.productivebees.farmer_bee}"
+					to_observe: "productivebees:farmer_bee"
+					type: "observation"
+				}
+				{
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: false
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 30.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 0.8f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "5D021536A00F9120"
+					observe_type: 5
+					optional_task: true
+					timer: 0L
+					title: "{ftbquests.task.ftbquests.observation}: {entity.productivebees.collector_bee}"
+					to_observe: "productivebees:collector_bee"
+					type: "observation"
+				}
+				{
+					id: "046CF14B6CC1326F"
+					item: "productivebees:upgrade_range"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "Фермерство с пчёлами"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"Дроны используют давление для выполнения различных задач. В том числе — для сбора урожая и подбора выпавших предметов."
+				""
+				"&aДрон-фермер&r соберёт весь урожай в пределах 8 блоков от места установки. "
+				""
+				"&aДрон-собиратель&r соберёт все выпавшие предметы в пределах 8 блоков от места установки и сложит их в инвентарь, на котором он был размещён."
+				""
+				"Кроме того, &6базовые дроны можно программировать&r на любую задачу! А значит, вы можете настроить их дальность и инвентарь для сброса именно так, как вам нужно!"
+			]
+			entity_vis_size: 1.0f
+			icon: {
+				Count: 1
+				id: "pneumaticcraft:harvesting_drone"
+				tag: {
+					"pneumaticcraft:air": 120000
+				}
+			}
+			id: "61DDE7FB770E1398"
+			rewards: [{
+				count: 16
+				id: "24C2F3DDBC8BF3C1"
+				item: "pneumaticcraft:ingot_iron_compressed"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "242EB8AABF38F1DD"
+					item: "pneumaticcraft:harvesting_drone"
+					type: "item"
+				}
+				{
+					id: "2C9FB492E666F2A7"
+					item: "pneumaticcraft:collector_drone"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "Фермерство с дронами"
+			x: -3.0d
+			y: -2.0d
+		}
+		{
+			description: [
+				"&aБарабан дикой природы&r можно использовать для сбора всего урожая в пределах 12 блоков, отправив ему импульс маны. "
+				""
+				"Это можно сделать с помощью &6Красного распространителя маны&r, который будет отправлять ману только после получения сигнала красного камня."
+				""
+				"&6Парящие песочные часы&r будут отправлять сигнал красного камня каждые несколько секунд — в зависимости от того, сколько Песка или Песка душ в них насыпано."
+				""
+				"Чтобы собрать выпавшее, можно использовать &6Вороток&r. Он будет подбирать предметы в пределах 6 блоков (или 10, если снабдить его &bманой&r) и складывать их в подключённые инвентари."
+				""
+				"{image:wasteland:textures/quest/tips/drum_of_the_wild.png width:640 height:480 align:center fit:true}"
+			]
+			entity_vis_size: 1.0f
+			icon: "botania:drum_wild"
+			id: "199EF69AA140EF29"
+			rewards: [{
+				count: 16
+				id: "5325798C99CBE22E"
+				item: "botania:livingwood_log"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "496F9785CED063D5"
+					item: "botania:drum_wild"
+					type: "item"
+				}
+				{
+					id: "734B37A5520FA189"
+					item: "botania:hourglass"
+					type: "item"
+				}
+				{
+					id: "6D6DC7D402B42959"
+					item: "botania:redstone_spreader"
+					type: "item"
+				}
+				{
+					id: "1E621595D6873E39"
+					item: "botania:hopperhock"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "Фермерство с маной"
+			x: -3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["01F308423DB7876D"]
+			description: [
+				"Долото можно использовать, чтобы получать эффектно выглядящие варианты многих существующих блоков."
+				""
+				"Кроме того, если блок находится в долоте, уже размещённые блоки того же типа можно менять на выбранный вариант левым щелчком мыши."
+			]
+			entity_vis_size: 1.0f
+			id: "56C370BD3B7AF95A"
+			rewards: [{
+				count: 32
+				id: "517D86DF37066DB8"
+				item: "minecraft:cobblestone"
+				type: "item"
+			}]
+			tasks: [{
+				id: "73F24334AD9355BE"
+				item: {
+					Count: 1
+					id: "rechiseled:chisel"
+					tag: { }
+				}
+				type: "item"
+			}]
+			title: "Декоративные блоки"
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["01F308423DB7876D"]
+			description: ["Рамочные блоки позволяют делать плиты и другие варианты почти из любого блока. Приятной игры!"]
+			entity_vis_size: 1.0f
+			icon: "framedblocks:framed_cube"
+			id: "38145A021822970E"
+			rewards: [{
+				count: 16
+				id: "6430EB2A09E8983B"
+				item: "wasteland:dead_planks"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "4E72EF432F2939A8"
+					item: "framedblocks:framed_cube"
+					type: "item"
+				}
+				{
+					id: "68C3D282856D03E2"
+					item: "framedblocks:framed_hammer"
+					type: "item"
+				}
+			]
+			title: "Рамочные блоки"
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["01F308423DB7876D"]
+			description: ["Строительные жезлы могут расширять существующие платформы и стены одним щелчком кнопки! "]
+			entity_vis_size: 1.0f
+			icon: {
+				Count: 1
+				id: "constructionwand:stone_wand"
+				tag: {
+					Damage: 0
+					wand_options: { }
+				}
+			}
+			id: "13E96CE38B90659A"
+			rewards: [{
+				count: 32
+				id: "4F3A57944B956B9F"
+				item: "minecraft:cobblestone"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7B6C691E81E570A6"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "constructionwand:stone_wand"
+								tag: {
+									Damage: 0
+									wand_options: { }
+								}
+							}
+							{
+								Count: 1b
+								id: "constructionwand:iron_wand"
+								tag: {
+									Damage: 0
+									wand_options: { }
+								}
+							}
+							{
+								Count: 1b
+								id: "constructionwand:diamond_wand"
+								tag: {
+									Damage: 0
+									wand_options: { }
+								}
+							}
+							{
+								Count: 1b
+								id: "constructionwand:infinity_wand"
+								tag: {
+									wand_options: { }
+								}
+							}
+						]
+					}
+				}
+				title: "Любой строительный жезл"
+				type: "item"
+			}]
+			title: "Быстрое строительство"
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3D175EB3EEBECFB9"]
+			description: [
+				"Станция создания сохранит предметы после закрытия инвентаря."
+				""
+				"Она также может получить доступ к подключённому инвентарю, например к сундуку рядом с ней."
+			]
+			entity_vis_size: 1.0f
+			id: "6496A9C111FA043A"
+			rewards: [{
+				count: 16
+				id: "66C82CA2A08AB9C2"
+				item: "wasteland:dead_planks"
+				type: "item"
+			}]
+			tasks: [{
+				id: "19B9DD8D6C1CCFA5"
+				item: "tconstruct:crafting_station"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["01F308423DB7876D"]
+			entity_vis_size: 1.0f
+			id: "18A6FCB7A1C381F1"
+			tasks: [{
+				id: "4B483780387FE66B"
+				item: "tconstruct:piggy_backpack"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["75FD12942A606F3E"]
+			entity_vis_size: 1.0f
+			id: "7E948B4A056DF0DB"
+			tasks: [{
+				id: "1551853C91243DD0"
+				item: "botania:gravity_rod"
+				type: "item"
+			}]
+			title: "Толкание мобов маной"
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["6C9908EA8B380134"]
+			description: [
+				"Иногда у вас накапливается много одного предмета, забивающего место в хранилище. Хороший способ это исправить — ящик, который может хранить большое количество одного конкретного предмета."
+				""
+				"Инструмент настройки позволяет блокировать ящики, а также менять их внешний вид."
+			]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			icon: "functionalstorage:oak_1"
+			id: "7C79D5AC3635BBB6"
+			rewards: [{
+				count: 16
+				id: "5CE60E95AF7D4546"
+				item: "wasteland:dead_planks"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "4C323D4C695F9E0F"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "functionalstorage:drawer"
+						}
+					}
+					title: "Любой ящик"
+					type: "item"
+				}
+				{
+					id: "2B86CEC799EFE7B6"
+					item: "functionalstorage:configuration_tool"
+					type: "item"
+				}
+			]
+			title: "Массовое хранение"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7C79D5AC3635BBB6"]
+			description: ["Хотите получить доступ к десяткам ящиков по одной трубе? Контроллер позволяет вводить предметы во все подключённые ящики и извлекать их из них."]
+			entity_vis_size: 1.0f
+			icon: "functionalstorage:storage_controller"
+			id: "11BA0DC282FAF4F4"
+			rewards: [{
+				count: 4
+				id: "72AF1253C946BFDC"
+				item: "functionalstorage:oak_1"
+				type: "item"
+			}]
+			tasks: [
+				{
+					icon: "functionalstorage:storage_controller"
+					id: "77082AF146E085AC"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "functionalstorage:storage_controller"
+								}
+								{
+									Count: 1b
+									id: "functionalstorage:framed_storage_controller"
+								}
+							]
+						}
+					}
+					title: "Контроллер хранилища"
+					type: "item"
+				}
+				{
+					id: "63C2EB496C6924EB"
+					item: {
+						Count: 1
+						id: "functionalstorage:linking_tool"
+						tag: { }
+					}
+					type: "item"
+				}
+			]
+			title: "Полный контроль"
+			x: 5.0d
+			y: -2.0d
+		}
+		{
+			description: ["И сундуки, и ящики можно улучшать, чтобы увеличить их объём."]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			icon: "ironchest:wood_to_iron_chest_upgrade"
+			id: "71014E3FA79B29DF"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7938FC467EAD4361"
+				table_id: 7970263346454238089L
+				type: "choice"
+			}]
+			tasks: [{
+				id: "41086F9A4EAE8D1C"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "functionalstorage:copper_upgrade"
+							}
+							{
+								Count: 1b
+								id: "ironchest:wood_to_iron_chest_upgrade"
+							}
+							{
+								Count: 1b
+								id: "ironchest:iron_chest"
+							}
+						]
+					}
+				}
+				title: "Улучшение железного сундука или медного ящика"
+				type: "item"
+			}]
+			title: "Улучшения хранилища"
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			description: ["Долгий путь за аметистом? Больше не надо мучиться! &6Картонные коробки&r можно использовать, чтобы &6перемещать блоки&r, такие как &aсундуки&r или &aпочкующийся аметист&r."]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			id: "31FBD8706941295C"
+			rewards: [{
+				count: 8
+				id: "3ABBA43DF1A26C1A"
+				item: "thermal:sawdust"
+				type: "item"
+			}]
+			tasks: [{
+				id: "73DFC1BE78C9BD26"
+				item: "mekanism:cardboard_box"
+				type: "item"
+			}]
+			title: "Картонная коробка"
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			description: [
+				"&eТом Акаши&r можно &aскрафтить вместе&r с любой книгой-руководством, чтобы книги было проще хранить!"
+				""
+				"При &eиспользовании&r он позволит вам &aвыбрать книгу&r, которую вы хотите прочитать. Чтобы выбрать другую, используйте &eлевую кнопку мыши&r."
+			]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			id: "43B6BFAB0B1C8FA6"
+			rewards: [{
+				count: 4
+				id: "1CBA99353D0C2891"
+				item: "immersiveengineering:ersatz_leather"
+				type: "item"
+			}]
+			tasks: [{
+				id: "738755DE34306DC8"
+				item: "akashictome:tome"
+				type: "item"
+			}]
+			title: "Книга книг"
+			x: -1.0d
+			y: 2.0d
+		}
+		{
+			description: [
+				"В Verdant Idea так много пользовательских рецептов, что знать всё невозможно."
+				""
+				"К счастью, вам это и не нужно! Наведите курсор на предмет и просто нажмите &6R, чтобы посмотреть его рецепты&r, или нажмите &6U, чтобы посмотреть, где он используется&r."
+				""
+				"Кроме того, можно &aнажать A, чтобы добавить его в избранное&r. Избранные предметы отображаются слева от инвентаря для удобного доступа."
+				""
+				"P.S. EMI на самом деле не аббревиатура, так что называйте его как хотите!"
+			]
+			entity_vis_size: 1.0f
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "pneumaticcraft:textures/gui/icon/gui_info.png"
+				}
+			}
+			id: "79CD0AACE26D364F"
+			shape: "circle"
+			size: 2.0d
+			tasks: [{
+				id: "04D82A2CBE3D3496"
+				title: "Emi"
+				type: "checkmark"
+			}]
+			title: "Ещё больше информации"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: "ars_nouveau:mob_jar"
+			id: "77F7DAE52169C12F"
+			tasks: [
+				{
+					id: "797036A15BB8EA09"
+					item: "ars_nouveau:mob_jar"
+					type: "item"
+				}
+				{
+					id: "1B7478336DFFCAAC"
+					item: "ars_nouveau:ritual_containment"
+					type: "item"
+				}
+			]
+			title: "Хранение мобов в кувшинах"
+			x: -2.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["35DAF111740A8579"]
+			description: [
+				"&6Камни перемещения&r можно использовать для создания путеводных обелисков, которые позволяют легко перемещаться из одного места в другое. "
+				""
+				"Кроме того, камни перемещения можно использовать как &aпортативные путеводные обелиски&r — то есть при использовании вы сможете телепортироваться к любому путеводному обелиску."
+			]
+			entity_vis_size: 1.0f
+			icon: "waystones:waystone"
+			id: "45A02C3C456FFE5D"
+			rewards: [{
+				id: "62FF5118967D21F2"
+				item: "waystones:waystone"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "1ABD308B968BAC6B"
+					item: {
+						Count: 1
+						id: "waystones:warp_stone"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "629BDEA17F56207A"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "waystones:waystones"
+						}
+					}
+					title: "Любой путеводный обелиск"
+					type: "item"
+				}
+			]
+			title: "Путеводные обелиски"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"Гидропонный сад можно использовать для выращивания культур в контролируемых условиях."
+				""
+				"Он использует 20 FE/tick и 500 mB воды на каждую выращенную культуру."
+				""
+				"Чтобы выполнить условия роста экосистемы и восстановления и получить обрезки с растений, &aможно установить модули&r."
+				""
+				"Известные проблемы: элементарные культуры отображаются белым цветом."
+			]
+			entity_vis_size: 1.0f
+			id: "438D847B0DD33563"
+			tasks: [{
+				id: "223568784E26FFCA"
+				item: "wasteland:hydroponic_garden"
+				type: "item"
+			}]
+			title: "Гидропонное фермерство"
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			description: ["Сделанные вами зачарованные книги можно применять в наковальне, но почему останавливаться на этом? Если построить маночарователь, эти книги можно будет применять с помощью маны! Более того, книги, применённые таким способом, не расходуются."]
+			entity_vis_size: 1.0f
+			icon: "botania:enchanter"
+			id: "45B7EAB7484662E4"
+			rewards: [
+				{
+					id: "1E80C80BBE88E123"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:feather_falling"
+								lvl: 3s
+							}]
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "7C075CDCD92FF64D"
+					item: "botania:blacker_lotus"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 6L
+					id: "056A2867F500C76F"
+					item: "botania:mana_pylon"
+					type: "item"
+				}
+				{
+					id: "2BFEEBB157E5F3D4"
+					item: "minecraft:lapis_block"
+					type: "item"
+				}
+				{
+					id: "79E94F3DB658BA82"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "botania:mystical_flowers"
+						}
+					}
+					title: "10 мистических цветков"
+					type: "item"
+				}
+			]
+			title: "Зачарование с помощью маны"
+			x: 5.0d
+			y: 2.0d
+		}
+		{
+			description: ["Книги могли не понадобиться для установки зачарования, но они всё равно очень полезны. Вместо того чтобы накладывать случайные зачарования, вы можете использовать эссенцию опыта, чтобы создавать зачарованные книги с зачарованиями на ваш выбор."]
+			entity_vis_size: 1.0f
+			id: "26A166A99959A8ED"
+			rewards: [{
+				count: 64
+				id: "36E8D19A51B18707"
+				item: "mysticalagriculture:experience_essence"
+				type: "item"
+			}]
+			tasks: [{
+				id: "79C7C29D8525452B"
+				item: "mysticalagriculture:enchanter"
+				type: "item"
+			}]
+			title: "Зачарование с помощью эссенции"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2AF13477EEAE0930"]
+			description: ["Хотя разливочную машину можно использовать, чтобы разливать по бутылкам жидкие капли из сот, у неё есть и другое применение. Если пчелу раздавить разливочной машиной с помощью поршня, получится материал из раздавленной пчелы. Пчела внутри бутылки в полном порядке... Правда? Не забудьте загрузить в разливочную машину бутылки, прежде чем давить пчёл."]
+			entity_vis_size: 1.0f
+			icon: "productivebees:bottler"
+			id: "6968D0EB28E67846"
+			rewards: [{
+				count: 16
+				id: "55AB78894B69EA0D"
+				item: "minecraft:glass_bottle"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "5CE13C6830632382"
+					item: "productivebees:bottler"
+					type: "item"
+				}
+				{
+					id: "3F9294C248B054BD"
+					item: {
+						Count: 1
+						id: "productivebees:gene_bottle"
+						tag: {
+							productivebees_genes: {
+								AbsorptionAmount: 0.0f
+								Age: 0
+								Air: 300s
+								AngerTime: 0
+								ArmorDropChances: [
+									0.085f
+									0.085f
+									0.085f
+									0.085f
+								]
+								ArmorItems: [
+									{ }
+									{ }
+									{ }
+									{ }
+								]
+								Attributes: [
+									{
+										Base: 0.08d
+										Name: "forge:entity_gravity"
+									}
+									{
+										Base: 10.0d
+										Modifiers: [{
+											Amount: -0.30000001192092896d
+											Name: "Health mod weak"
+											Operation: 1
+											UUID: [I;
+												-1443908537
+												-1008126746
+												-1981446423
+												-1931220683
+											]
+										}]
+										Name: "minecraft:generic.max_health"
+									}
+									{
+										Base: 0.30000001192092896d
+										Name: "minecraft:generic.movement_speed"
+									}
+									{
+										Base: 0.0d
+										Name: "forge:step_height_addition"
+									}
+								]
+								BalmData: { }
+								Brain: {
+									memories: { }
+								}
+								CanPickUpLoot: 0b
+								CanUpdate: 1b
+								CannotEnterHiveTicks: 0
+								CropsGrownSincePollination: 0
+								DeathTime: 0s
+								FallDistance: 0.0f
+								FallFlying: 0b
+								Fire: -1s
+								ForcedAge: 0
+								ForgeCaps: {
+									"curios:inventory": {
+										Curios: [ ]
+									}
+									"mekanism:radiation": {
+										radiation: 1.0E-7d
+									}
+									"pneumaticcraft:hacking": { }
+								}
+								HandDropChances: [
+									0.085f
+									0.085f
+								]
+								HandItems: [
+									{ }
+									{ }
+								]
+								HasConverted: 0b
+								HasNectar: 0b
+								HasStung: 0b
+								Health: 10.0f
+								HurtByTimestamp: 495
+								HurtTime: 0s
+								InLove: 0
+								Invulnerable: 0b
+								LeftHanded: 0b
+								MaxHealth: 7.0f
+								Motion: [
+									0.0d
+									0.0d
+									0.0d
+								]
+								NoGravity: 1b
+								OnGround: 1b
+								PersistenceRequired: 0b
+								PortalCooldown: 0
+								Pos: [
+									-7029.929999999702d
+									79.25d
+									7277.929999999702d
+								]
+								Rotation: [
+									45.0f
+									0.0f
+								]
+								TicksSincePollination: 824
+								UUID: [I;
+									-362078550
+									240337063
+									-1723170827
+									-1115577841
+								]
+								bee_behavior: 0
+								bee_endurance: 0
+								bee_productivity: 3
+								bee_temper: 3
+								bee_type: "hive"
+								bee_weather_tolerance: 0
+								breathCollectionCooldown: 600
+								name: "KamikazBee"
+								type: "productivebees:kamikaz"
+							}
+						}
+					}
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "Бутилирование пчёл"
+			x: -7.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["6968D0EB28E67846"]
+			description: [
+				"Материал из раздавленной пчелы можно перерабатывать в центрифуге, чтобы получить образцы генов. Их можно крафтить с медовыми угощениями, и тогда они изменят гены пчелы, на которой их используют. Поскольку шанс успеха у образцов генов низкий, их можно объединять в пробоотборнике генов — вплоть до 100%."
+				""
+				"{@pagebreak}"
+				"Ген продуктивности"
+				""
+				"Когда на вас нападают в шлеме из пчелиного гнезда, есть шанс, что появится пчела-камикадзе. У пчёл-камикадзе очень высокая продуктивность, и их можно раздавить."
+				"{@pagebreak}"
+				"Ген поведения"
+				""
+				"Пчёлы, привязанные поводком на всю ночь, разовьют ночной признак, а позже — метатурнальный."
+				""
+				"Осторожно: пчёлы на поводке в опасных условиях могут получать урон!&l&l"
+				"{@pagebreak}"
+				"Ген устойчивости к погоде"
+				""
+				"У пчёл на поводке во время дождя или грозы есть шанс стать устойчивыми к любой погоде. Если не хотите ждать, попробуйте выловить водную пчелу."
+				""
+				"Осторожно: пчёлы на поводке в опасных условиях могут получать урон!"
+			]
+			entity_vis_size: 1.0f
+			icon: "productivebees:gene_indexer"
+			id: "16F6C24B9733C030"
+			rewards: [{
+				count: 8
+				id: "0A7AEB9095CE001C"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "5E806DF4D8123342"
+					item: "productivebees:gene_indexer"
+					type: "item"
+				}
+				{
+					id: "423D8B7FE85F54E7"
+					item: {
+						Count: 1
+						id: "productivebees:gene_bottle"
+						tag: {
+							productivebees_genes: {
+								AbsorptionAmount: 0.0f
+								Age: 0
+								Air: 300s
+								AngerTime: 0
+								ArmorDropChances: [
+									0.085f
+									0.085f
+									0.085f
+									0.085f
+								]
+								ArmorItems: [
+									{ }
+									{ }
+									{ }
+									{ }
+								]
+								Attributes: [
+									{
+										Base: 0.08d
+										Name: "forge:entity_gravity"
+									}
+									{
+										Base: 10.0d
+										Modifiers: [{
+											Amount: -0.30000001192092896d
+											Name: "Health mod weak"
+											Operation: 1
+											UUID: [I;
+												-1443908537
+												-1008126746
+												-1981446423
+												-1931220683
+											]
+										}]
+										Name: "minecraft:generic.max_health"
+									}
+									{
+										Base: 0.30000001192092896d
+										Name: "minecraft:generic.movement_speed"
+									}
+									{
+										Base: 0.0d
+										Name: "forge:step_height_addition"
+									}
+								]
+								BalmData: { }
+								Brain: {
+									memories: { }
+								}
+								CanPickUpLoot: 0b
+								CanUpdate: 1b
+								CannotEnterHiveTicks: 0
+								CropsGrownSincePollination: 0
+								DeathTime: 0s
+								FallDistance: 0.0f
+								FallFlying: 0b
+								Fire: -1s
+								ForcedAge: 0
+								ForgeCaps: {
+									"curios:inventory": {
+										Curios: [ ]
+									}
+									"mekanism:radiation": {
+										radiation: 1.0E-7d
+									}
+									"pneumaticcraft:hacking": { }
+								}
+								HandDropChances: [
+									0.085f
+									0.085f
+								]
+								HandItems: [
+									{ }
+									{ }
+								]
+								HasConverted: 0b
+								HasNectar: 0b
+								HasStung: 0b
+								Health: 10.0f
+								HurtByTimestamp: 495
+								HurtTime: 0s
+								InLove: 0
+								Invulnerable: 0b
+								LeftHanded: 0b
+								MaxHealth: 7.0f
+								Motion: [
+									0.0d
+									0.0d
+									0.0d
+								]
+								NoGravity: 1b
+								OnGround: 1b
+								PersistenceRequired: 0b
+								PortalCooldown: 0
+								Pos: [
+									-7029.929999999702d
+									79.25d
+									7277.929999999702d
+								]
+								Rotation: [
+									45.0f
+									0.0f
+								]
+								TicksSincePollination: 824
+								UUID: [I;
+									-362078550
+									240337063
+									-1723170827
+									-1115577841
+								]
+								bee_behavior: 0
+								bee_endurance: 0
+								bee_productivity: 3
+								bee_temper: 3
+								bee_type: "hive"
+								bee_weather_tolerance: 0
+								breathCollectionCooldown: 600
+								name: "KamikazBee"
+								type: "productivebees:kamikaz"
+							}
+						}
+					}
+					match_nbt: false
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7BDB609C2372FF3B"
+					item: "productivebees:upgrade_bee_sampler"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "Пчелогенетика"
+			x: -6.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2AF13477EEAE0930"]
+			description: ["Разводить пчёл ещё никогда не было так просто. Камера размножения позволяет выбрать, какую именно пчелу вы получите от разведения, если можно разводить несколько видов пчёл. Кроме того, выведенные пчёлы будут помещаться в клетки, а процесс можно ускорить улучшениями скорости."]
+			entity_vis_size: 1.0f
+			id: "79470047D54705D8"
+			rewards: [
+				{
+					count: 8
+					id: "23BC63D88DAD8CB6"
+					item: "minecraft:poppy"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7B912FD13F55B1BA"
+					item: "productivebees:bee_cage"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "50548D492D8E4CA9"
+				item: "productivebees:breeding_chamber"
+				type: "item"
+			}]
+			title: "Пчелята"
+			x: -7.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["1EB14A344655F7B5"]
+			description: ["Изящное улучшение предметного терминала, добавляющее в его интерфейс немного места для создания."]
+			entity_vis_size: 1.0f
+			id: "4849D4573EA81970"
+			rewards: [{
+				count: 16
+				id: "0930A5AA5CF14891"
+				item: "minecraft:redstone"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0C36A3F9F1D3F986"
+				item: "prettypipes:crafting_terminal"
+				type: "item"
+			}]
+			title: "Всё в одном"
+			x: -6.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1EB14A344655F7B5"]
+			description: ["Модули создания — способ привнести автокрафт в вашу сеть. К сожалению, модуль создания сам по себе ничего не создаёт, поэтому нужен дополнительный блок для обработки."]
+			entity_vis_size: 1.0f
+			id: "0B6CDB481D720EC8"
+			rewards: [{
+				count: 4
+				id: "6AC665A846837FE3"
+				item: "prettypipes:blank_module"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2224E881D95EF8F0"
+				item: "prettypipes:low_crafting_module"
+				type: "item"
+			}]
+			title: "Красивый автокрафт"
+			x: -7.0d
+			y: -4.0d
+		}
+		{
+			description: ["Устали искать все свои предметы? Предметный терминал позволяет легко получить доступ ко всем предметам из инвентарей, подключённых трубами."]
+			entity_vis_size: 1.0f
+			id: "1EB14A344655F7B5"
+			rewards: [{
+				count: 4
+				id: "59BF2FE210D2E483"
+				item: "minecraft:ender_pearl"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7BA7DE1AAF2FDFE2"
+				item: "prettypipes:item_terminal"
+				type: "item"
+			}]
+			title: "Лёгкий доступ к предметам"
+			x: -6.0d
+			y: -4.0d
+		}
+		{
+			description: ["Трубы довольно &eмедленные&r, но это можно исправить! &eТрубный компенсатор давления&r &aзначительно ускорит&r время перемещения по &eподключённым трубам&r за небольшую плату в виде &eэнергии&r!"]
+			entity_vis_size: 1.0f
+			id: "6B9C39EEBAD662B6"
+			rewards: [{
+				count: 8
+				id: "7B8E0088AADBF412"
+				item: "pneumaticcraft:plastic"
+				type: "item"
+			}]
+			tasks: [{
+				id: "41A6FD93639077AC"
+				item: "prettypipes:pressurizer"
+				type: "item"
+			}]
+			title: "Довольно быстрые трубы"
+			x: -5.0d
+			y: -4.0d
+		}
+		{
+			description: [
+				"Аквариум предлагает новый способ выращивать кораллы и другие водные растения."
+				""
+				"Рецепты аквариума всё ещё в разработке!"
+			]
+			entity_vis_size: 1.0f
+			icon: "wasteland:aquarium"
+			id: "74C87EFA62EB1227"
+			tasks: [{
+				id: "46A4C57DE4AA955D"
+				item: "wasteland:aquarium"
+				type: "item"
+			}]
+			title: "Аквариумы"
+			x: -7.5d
+			y: -2.0d
+		}
+	]
+	title: "Полезные советы"
+}

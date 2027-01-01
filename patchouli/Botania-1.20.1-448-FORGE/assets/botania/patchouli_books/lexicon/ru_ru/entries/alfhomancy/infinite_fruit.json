@@ -1,0 +1,17 @@
+{
+  "name": "Фрукт Грисайи",
+  "category": "botania:alfhomancy",
+  "icon": "botania:infinite_fruit",
+  "entry_color": "aa00aa",
+  "advancement": "botania:challenge/infinite_fruit",
+  "flag": "botania:relics",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Реликвия, известная как $(item)Фрукт Грисайи$(0), дарует смелой душе, которая её заслужила, бесконечный источник питания. Её можно есть, как любой другой продукт, но она будет использовать $(thing)Ману$(0) для утоления голода.$(p)Однако, возможно, стоит привыкнуть к вкусу яблока."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "botania:infinite_fruit": 0
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "jei.tooltip.show.all.recipes.hotkey": "Нажмите \"%s\", чтобы показать все рецепты.",
+  "jei.tooltip.liquid.flowing": "%s (Текучая)",
+  "jei.tooltip.item.search.aliases": "Псевдонимы для поиска:",
+  "jei.tooltip.lookupHistory.enable": "Показывать историю поиска JEI",
+  "jei.tooltip.lookupHistory.disable": "Скрывать историю поиска JEI",
+  "jei.tooltip.lookupHistory.usage": "Показывает список ингредиентов, недавно использованных для поиска рецептов.",
+  "gui.jei.category.tagInformation": "Теги: %s",
+  "gui.jei.category.tagInformation.block": "Теги блоков",
+  "gui.jei.category.tagInformation.fluid": "Теги жидкостей",
+  "gui.jei.category.tagInformation.item": "Теги предметов",
+  "gui.jei.category.recipe.crashed": "Этот рецепт вызвал сбой. Подробности см. в клиентских журналах."
+}

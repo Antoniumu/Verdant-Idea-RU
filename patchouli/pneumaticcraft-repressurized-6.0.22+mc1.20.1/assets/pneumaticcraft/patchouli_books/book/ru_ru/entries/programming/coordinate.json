@@ -1,0 +1,23 @@
+{
+  "name": "Виджет «Координаты»",
+  "icon": "pneumaticcraft:textures/progwidgets/coordinate_piece.png",
+  "category": "pneumaticcraft:widget_other",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(thing)Координаты/$ — это виджет, используемый исключительно как параметр для виджетов $(l:programming/coordinate_operator)«Оператор координат»/$ и $(l:programming/condition_coordinate)«Условие - Координаты»/$.$(p)Этот виджет можно сравнить с виджетом $(l:programming/area)«Область»/$: с помощью виджета $(thing)области/$ вы задаёте $(italic)две/$ координаты, составляющие область, а с помощью этого виджета — всего $(italic)одну/$. Координату можно задать двумя способами:"
+    },
+    {
+      "type": "text",
+      "text": "$(bold)Постоянная/$$(br)Постоянная координата — она и есть постоянная. Её можно выбрать, указав $(l:tools/gps_tool)маркер GPS/$, или просто ввести значения X/Y/Z прямо в текстовые поля.$(p)$(bold)Переменная/$$(br)Выбрав «Переменная», вы сможете возвращать значение, хранящееся в $(l:programming/variables)переменной/$, в качестве координаты. Учтите, что так можно только задать координату, но нельзя изменить саму переменную!"
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/coordinate_piece.png"
+      ],
+      "text": "$(italic)Виджет «Координаты»/$"
+    }
+  ]
+}

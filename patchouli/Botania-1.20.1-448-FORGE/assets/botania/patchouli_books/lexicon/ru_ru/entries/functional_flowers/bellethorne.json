@@ -1,0 +1,20 @@
+{
+  "name": "Звоношип",
+  "category": "botania:functional_flowers",
+  "icon": "botania:bellethorn",
+  "advancement": "botania:main/mana_pool_pickup_lexicon",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Звоношип$(0) это удивительный магический цветок. При поглощении $(thing)Маны$(0) он медленно наносит урон всем живым существам вокруг него (безопасно для $(thing)игроков$(0))."
+    },
+    {
+      "type": "botania:petal_apothecary",
+      "text": "$(o)У каждой розы есть свой шип$().",
+      "recipe": "botania:petal_apothecary/bellethorn"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "botania:floating_bellethorn": 1
+  }
+}

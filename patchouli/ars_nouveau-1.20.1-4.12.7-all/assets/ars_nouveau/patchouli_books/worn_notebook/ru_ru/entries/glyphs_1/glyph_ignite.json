@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_1",
+  "icon": "ars_nouveau:glyph_ignite",
+  "name": "Воспламенение",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Поджигает блоки и мобов на короткое время. Чувствительность не позволит этому заклинанию поджечь блоки."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_ignite"
+    }
+  ],
+  "sortnum": 2
+}

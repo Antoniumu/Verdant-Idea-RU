@@ -1,0 +1,25 @@
+{
+ "name": "Нагревательный фрейм",
+ "icon": "pneumaticcraft:heat_frame",
+ "category": "pneumaticcraft:semiblocks",
+ "advancement": "pneumaticcraft:root",
+ "pages": [
+  {
+   "type": "text",
+   "text": "Этот предмет можно поставить на любой $(thing)инвентарь/$. При нагреве от соседнего $(l:base_concepts/heat)Источника тепла/$ он попытается переплавить любой предмет в инвентаре (или заморозить его при охлаждении). У него получится, только если в инвентаре есть место для результата. Чем больше тепла, тем быстрее переплавка — максимум 1 предмет в секунду. Аналогично, чем сильнее охлаждение, тем быстрее будут замораживаться предметы."
+  },
+  {
+   "type": "link",
+   "flag": "mod:crafttweaker",
+   "title": "CraftTweaker",
+   "text": "У $(thing)Нагревательного фрейма/$ есть поддержка $(l:https://minecraft.curseforge.com/projects/crafttweaker)CraftTweaker/$ для охлаждения (переплавка просто использует обычные рецепты $(item)Печи/$): рецепты можно добавлять и удалять. Подробнее — по ссылке ниже.",
+   "url": "https://crafttweaker.readthedocs.io/en/latest/#Mods/PneumaticCraft_Repressurized/Heat_Frame_Cooling/",
+   "link_text": "Документация CraftTweaker"
+  },
+  {
+   "type": "crafting",
+   "text": "Создание Нагревательного фрейма",
+   "recipe": "pneumaticcraft:heat_frame"
+  }
+ ]
+}

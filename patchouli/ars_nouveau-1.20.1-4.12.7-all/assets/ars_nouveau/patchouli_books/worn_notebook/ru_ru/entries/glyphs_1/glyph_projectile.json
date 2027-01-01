@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_1",
+  "icon": "ars_nouveau:glyph_projectile",
+  "name": "Снаряд",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Заклинание, с которого вы начинаете. Вызывает снаряд, который применяет эффекты заклинаний, когда этот снаряд попадает в цель или блок. Чувствительность позволит снарядам ломать растения или другие материалы, которые не блокируют движение."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_projectile"
+    }
+  ],
+  "sortnum": 1
+}

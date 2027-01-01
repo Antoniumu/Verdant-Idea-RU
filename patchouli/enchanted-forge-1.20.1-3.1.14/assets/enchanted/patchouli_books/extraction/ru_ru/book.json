@@ -1,0 +1,11 @@
+{
+  "name": "Колдовство: Экстракция",
+  "landing_text": "$(bold)Введение$()$(br)Многим ресурсам, используемым в искусстве колдовства или других магических практиках, требуется извлечение магических свойств или материалов из, казалось бы, обыденных предметов. В этой книге подробно описаны два основных процесса: сбор дыма и дистилляция.",
+  "version": 1,
+  "show_progress": false,
+  "creative_tab": "enchanted:main",
+  "model": "patchouli:book_purple",
+  "book_texture": "patchouli:textures/gui/book_purple.png",
+  "filler_texture": "enchanted:textures/patchouli/empty_128.png",
+  "use_resource_pack": true
+}

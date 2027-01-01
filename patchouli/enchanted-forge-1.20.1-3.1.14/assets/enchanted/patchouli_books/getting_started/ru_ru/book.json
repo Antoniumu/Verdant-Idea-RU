@@ -1,0 +1,11 @@
+{
+  "name": "Искусство колдовства",
+  "landing_text": "$(bold)Введение$()$(br)Колдовство — это искусство использования, казалось бы, обыденных предметов и их магических свойств для достижения задуманного эффекта. Эта книга поможет понять основы этого искусства.",
+  "version": 1,
+  "show_progress": false,
+  "creative_tab": "enchanted:main",
+  "model": "patchouli:book_purple",
+  "book_texture": "patchouli:textures/gui/book_purple.png",
+  "filler_texture": "enchanted:textures/patchouli/empty_128.png",
+  "use_resource_pack": true
+}

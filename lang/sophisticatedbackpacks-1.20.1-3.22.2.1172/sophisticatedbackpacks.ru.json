@@ -1,0 +1,8 @@
+{
+  "item.sophisticatedbackpacks.advanced_jukebox_upgrade": "Продвинутое улучшение «Проигрыватель»",
+  "item.sophisticatedbackpacks.advanced_jukebox_upgrade.tooltip": "Переносной проигрыватель с поддержкой большего числа музыкальных пластинок\nТакже больше настроек воспроизведения",
+  "item.sophisticatedbackpacks.smithing_upgrade": "Улучшение «Кузнечный стол»",
+  "item.sophisticatedbackpacks.smithing_upgrade.tooltip": "Кузнечный стол в отдельной вкладке улучшений",
+  "gui.sophisticatedbackpacks.upgrades.smithing": "Кузнечный стол",
+  "gui.sophisticatedbackpacks.upgrades.smithing.tooltip": "Кузнечный стол"
+}

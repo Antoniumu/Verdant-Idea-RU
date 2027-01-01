@@ -1,0 +1,12 @@
+{
+  "name": "Удача (Расширение)",
+  "category": "mysticalagriculture:augments",
+  "icon": "mysticalagriculture:luck_iii_augment",
+  "sortnum": 322,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Удача — это расширение для брони, улучшающее трофеи от рыбалки и из сундуков с добычей для владельца, пока надета броня."
+    }
+  ]
+}

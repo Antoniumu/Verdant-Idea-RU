@@ -1,0 +1,12 @@
+{
+  "name": "Увеличение здоровья (Расширение)",
+  "category": "mysticalagriculture:augments",
+  "icon": "mysticalagriculture:health_boost_v_augment",
+  "sortnum": 301,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Увеличение здоровья — это расширение для брони, добавляющее владельцу 2-10 сердец, пока надета броня."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "category": "ars_nouveau:equipment",
+  "icon": "ars_nouveau:ring_of_lesser_discount",
+  "name": "Кольцо Небольшой Скидки",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Помимо того, что кольца скидки дают небольшой бонус к максимальной мане и восстановлению маны, они снижают общую стоимость творения заклинания."
+    },
+    {
+      "type": "ars_nouveau:apparatus_recipe",
+      "recipe": "ars_nouveau:ring_of_lesser_discount"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Ведьмовство: Круговая магия",
+  "icon": "patchouli:textures/item/book_purple.png",
+  "category": "enchanted:additional_resources",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Круговая магия — мощный процесс, позволяющий собрать магическую энергию и направить её на конкретный эффект. Подробнее об этом рассказано в книге «Ведьмовство: Круговая магия»."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "enchanted:book_circle_magic"
+    }
+  ],
+  "read_by_default": false,
+  "sortnum": 3
+}

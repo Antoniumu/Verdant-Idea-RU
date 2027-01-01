@@ -1,0 +1,18 @@
+{
+  "name": "Кушак Пилигрима",
+  "category": "botania:baubles",
+  "icon": "botania:super_travel_belt",
+  "entry_color": "aa00",
+  "advancement": "botania:main/elf_lexicon_pickup",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Кушак Пилигрима$(0) — не более чем улучшение $(l:baubles/travel_belt)$(item)Пояса странника$(0)$(/l). $(l:alfhomancy/gaia_ritual)$(item)Духи Гайи$(0)$(/l) и $(l:alfhomancy/elf_resources)$(item)эльфийские ресурсы$(0)$(/l) позволяют владельцу этого кушака (конечно, за некоторую $(thing)ману$(0)) достигать невероятных скоростей — у $(l:baubles/travel_belt)$(item)Пояса странника$(0)$(/l) в сравнении нет шансов."
+    },
+    {
+      "type": "crafting",
+      "text": "Нет времени гадать, а следовать моему плану надо",
+      "recipe": "botania:super_travel_belt"
+    }
+  ]
+}

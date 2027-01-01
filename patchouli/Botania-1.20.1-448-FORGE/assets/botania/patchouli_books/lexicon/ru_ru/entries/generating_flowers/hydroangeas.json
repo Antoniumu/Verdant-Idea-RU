@@ -1,0 +1,21 @@
+{
+  "name": "Водогортензия",
+  "category": "botania:generating_flowers",
+  "icon": "botania:hydroangeas",
+  "advancement": "botania:main/pure_daisy_pickup",
+  "turnin": "botania:main/generating_flower",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Цветы $(item)Водогортензии$(0) действуют как жидкие пассивные генераторы. Они всасывают любую $(item)стоячую воду$(0) в области 3x3 (на одной высоте) вокруг себя, превращая воду в $(thing)ману$(0). К сожалению, хотя они, кажется, работают быстрее во время $(thing)дождя$(0), их базовая пропускная способность по $(thing)мане$(0) всё ещё довольно мала. Кроме того, они увядают примерно через три дня, что делает их непригодными для долговременного производства маны."
+    },
+    {
+      "type": "botania:petal_apothecary",
+      "text": "$(o)Под водооооооооооой~",
+      "recipe": "botania:petal_apothecary/hydroangeas"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "botania:floating_hydroangeas": 1
+  }
+}

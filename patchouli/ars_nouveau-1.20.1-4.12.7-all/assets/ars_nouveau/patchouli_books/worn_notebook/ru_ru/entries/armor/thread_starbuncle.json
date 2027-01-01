@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:armor",
+  "icon": "ars_nouveau:thread_starbuncle",
+  "name": "Звездоух",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Увеличивает скорость игрока на 20%% с каждым уровнем."
+    },
+    {
+      "type": "ars_nouveau:apparatus_recipe",
+      "recipe": "ars_nouveau:thread_starbuncle"
+    }
+  ],
+  "sortnum": 99
+}

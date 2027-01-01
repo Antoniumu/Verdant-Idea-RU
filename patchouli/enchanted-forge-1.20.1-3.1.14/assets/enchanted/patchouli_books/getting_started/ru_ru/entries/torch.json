@@ -1,0 +1,16 @@
+{
+  "name": "Улучшения факела",
+  "icon": "enchanted:candelabra",
+  "category": "enchanted:altars",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "На алтарь можно поставить одно улучшение из категории факела; преимущества каждого улучшения в этой категории таковы:$(br2)$(bold)Факел$() +0.5x к скорости зарядки$(br)$(bold)Свеча$() +1x к скорости зарядки$(br)$(bold)Канделябр$() +2x к скорости зарядки"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "enchanted:candelabra"
+    }
+  ],
+  "read_by_default": true
+}

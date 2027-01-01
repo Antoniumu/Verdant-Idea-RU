@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_1",
+  "icon": "ars_nouveau:glyph_interact",
+  "name": "Интерактивность",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Взаимодействует с блоками или сущностями как игрок. Пригодится, чтобы дотянуться до рычагов, сундуков или животных."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_interact"
+    }
+  ],
+  "sortnum": 2
+}

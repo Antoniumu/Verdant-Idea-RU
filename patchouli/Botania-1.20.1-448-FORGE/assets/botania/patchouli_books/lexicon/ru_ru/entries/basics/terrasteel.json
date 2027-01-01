@@ -1,0 +1,39 @@
+{
+  "name": "Террасталь",
+  "category": "botania:basics",
+  "icon": "botania:terrasteel_ingot",
+  "priority": true,
+  "advancement": "botania:main/runic_altar_pickup",
+  "turnin": "botania:main/terrasteel_pickup_lexicon",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Террасталь$(0) — сложный и полезный магический сплав, насыщенный $(thing)маной$(0) в нелепо больших количествах. Синтезировать её — задача не из лёгких. Для начала для её создания нужна $(item)наземная агломерационная плита$(0), размещённая над шахматным узором из $(item)блоков лазурита$(0) и $(l:basics/pure_daisy)$(item)Жизнекамня$(0)$(/l) (или $(l:tools/rainbow_rod)$(item)Мерцающего камня$(0)$(/l)). Затем этот блок нужно снабдить $(thing)маной$(0), причём самым эффективным способом передачи будут $(l:mana/sparks)$(item)Искры$(0)$(/l)."
+    },
+    {
+      "type": "crafting",
+      "title": "З.Н. Пластина",
+      "text": "Создание пластины",
+      "recipe": "botania:terra_plate"
+    },
+    {
+      "type": "text",
+      "text": "Когда плита установлена и готова принимать $(thing)ману$(0), бросьте на неё по одному $(l:mana/pool)$(item)Слиток манастали, Маналмаз и Жемчуг маны$(0)$(/l) — и начнётся насыщение.$(p)Если подобрать любой из предметов, насыщение остановится, и случится сильная $(thing)потеря маны$(0) (вся мана, переданная плите, пропадёт). Примерно пол $(l:mana/pool)$(item)Бассейна маны$(0)$(/l) уходит на один кусок $(thing)Террастали$(0); несколько $(l:mana/sparks)$(item)Искр$(0)$(/l), передающих ей $(thing)ману$(0), ускорят процесс."
+    },
+    {
+      "type": "multiblock",
+      "multiblock_id": "botania:terra_plate",
+      "text": "З.Н. Пластина",
+      "symmetrical": true
+    },
+    {
+      "type": "botania:terrasteel",
+      "recipe": "botania:terra_plate/terrasteel_ingot",
+      "text": "Создание $(item)Террастали$(0) (под плитой — $(l:basics/pure_daisy)$(item)Жизнекамень$(0)$(/l))"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "botania:terrasteel_block": 1,
+    "botania:terrasteel_nugget": 1
+  }
+}

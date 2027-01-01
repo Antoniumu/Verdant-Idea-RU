@@ -1,0 +1,26 @@
+{
+  "name": "Перемещение игрока",
+  "icon": "minecraft:ender_pearl",
+  "category": "enchanted:transposition",
+  "pages": [
+    {
+      "type": "enchanted:rite_description",
+      "rite_name": "Перемещение игрока",
+      "text": "Телепортировать заклинателя к месту, указанному в привязанном путевом камне. $(br2)Известно, что при плохом исполнении редко может оставить некоторые части позади."
+    },
+    {
+      "type": "enchanted:rite_requirements",
+      "rite": "enchanted:transpose_caster_waystone"
+    },
+    {
+      "type": "enchanted:rite_description",
+      "rite_name": "Перемещение игрока",
+      "text": "Телепортировать заклинателя к месту, указанному в окровавленном путевом камне. $(br2)Известно, что при плохом исполнении редко может оставить некоторые части позади."
+    },
+    {
+      "type": "enchanted:rite_requirements",
+      "rite": "enchanted:transpose_caster_blooded"
+    }
+  ],
+  "read_by_default": true
+}

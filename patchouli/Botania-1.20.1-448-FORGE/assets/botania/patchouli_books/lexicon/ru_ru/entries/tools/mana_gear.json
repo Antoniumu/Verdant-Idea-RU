@@ -1,0 +1,67 @@
+{
+  "name": "Предметы из манастали",
+  "category": "botania:tools",
+  "icon": "botania:manasteel_pick",
+  "priority": true,
+  "advancement": "botania:main/mana_pool_pickup_lexicon",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Манасталь$(0), как и другие металлы, можно превращать как в инструменты, так и в броню.$(p)Инструменты или броня, скрафченные из этого материала, будут разделять большинство своих качеств с $(item)Железа$(0), хотя с лучшей зачаруемостью и прочностью. Кроме того, все предметы из $(item)Манастали$(0) могут восстанавливать свою прочность с помощью $(thing)маны$(0) из инвентаря пользователя (например, в $(l:mana/mana_tablet)$(item)Планшете маны$(0)$(/l))."
+    },
+    {
+      "type": "text",
+      "text": "Некоторые части набора инструментов имеют возможность при щелчке ПКМ. $(item)Кирка$(0) поместит факел из инвентаря пользователя, $(item)Топор$(0) сделает то же самое для саженца, а $(item)Лопата$(0) будет для земли, как и мотыга. $(p)Имейте ввиду, что $(item)Ножницы$(0) с помощью маны будут увеличивать кол-во шерсти с овец."
+    },
+    {
+      "type": "crafting",
+      "text": "Кирка из $(item)Манастали$(0)",
+      "recipe": "botania:manasteel_pick"
+    },
+    {
+      "type": "crafting",
+      "text": "Лопата из $(item)Манастали$(0)",
+      "recipe": "botania:manasteel_shovel"
+    },
+    {
+      "type": "crafting",
+      "text": "Топор из $(item)Манастали$(0)",
+      "recipe": "botania:manasteel_axe"
+    },
+    {
+      "type": "crafting",
+      "text": "Мотыга из $(item)Манастали$(0)",
+      "recipe": "botania:manasteel_hoe"
+    },
+    {
+      "type": "crafting",
+      "text": "Ножницы из $(item)Манастали$(0)",
+      "recipe": "botania:manasteel_shears"
+    },
+    {
+      "type": "crafting",
+      "text": "Меч из $(item)Манастали$(0)",
+      "recipe": "botania:manasteel_sword"
+    },
+    {
+      "type": "crafting",
+      "text": "Шлем из $(item)Манастали$(0)",
+      "recipe": "botania:manasteel_helmet"
+    },
+    {
+      "type": "crafting",
+      "text": "Кираса из $(item)Манастали$(0)",
+      "recipe": "botania:manasteel_chestplate"
+    },
+    {
+      "type": "crafting",
+      "text": "Поножи из $(item)Манастали$(0)",
+      "recipe": "botania:manasteel_leggings"
+    },
+    {
+      "type": "crafting",
+      "text": "Ботинки из $(item)Манастали$(0)",
+      "recipe": "botania:manasteel_boots"
+    }
+  ]
+}

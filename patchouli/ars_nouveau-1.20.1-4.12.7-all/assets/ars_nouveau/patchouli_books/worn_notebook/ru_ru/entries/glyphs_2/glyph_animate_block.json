@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_2",
+  "icon": "ars_nouveau:glyph_animate_block",
+  "name": "Блок анимации",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Оживляет блок, чтобы сражаться за вас. Анимированный блок превратится в падающий блок, когда он умрет. Требует большого количества маны, но не накладывает Summoning Sickness."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_animate_block"
+    }
+  ],
+  "sortnum": 2
+}

@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_1",
+  "icon": "ars_nouveau:glyph_redstone_signal",
+  "name": "Редстоун",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Создает кратковременный сигнал редстоуна на блоке, подобно кнопке. Сигнал начинается с силы 10 и может быть увеличен с помощью Усиление или уменьшен с помощью ослабление. Продолжительность может быть увеличена с помощью Продление Времени."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_redstone_signal"
+    }
+  ],
+  "sortnum": 2
+}

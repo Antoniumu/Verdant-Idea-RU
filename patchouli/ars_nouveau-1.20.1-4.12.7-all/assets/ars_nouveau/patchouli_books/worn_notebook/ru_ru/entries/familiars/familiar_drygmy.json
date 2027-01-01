@@ -1,0 +1,15 @@
+{
+  "category": "ars_nouveau:familiars",
+  "icon": "ars_nouveau:familiar_drygmy",
+  "name": "Дрыгм, Фамильяр",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Дрыгм-фамильяр увеличивает урон заклинаний Земли на 2, а также имеет шанс увеличить количество лута при убийстве врагов. Можно получить, если провести Ритуал Привязки рядом с Дрыгмом."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "ars_nouveau:familiar_drygmy"
+    }
+  ]
+}

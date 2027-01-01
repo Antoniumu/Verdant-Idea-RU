@@ -1,0 +1,26 @@
+{
+	"name": "Электрокомпрессор",
+	"icon": "pneumaticcraft:electric_compressor",
+	"category": "pneumaticcraft:compressors",
+	"advancement": "pneumaticcraft:advanced_pressure_tube",
+	"flag": "pneumaticcraft:electricCompressorEnabled",
+	"pages": [
+		{
+			"type": "text",
+			"text": "$(item)Электрокомпрессор/$ может генерировать сжатый воздух из $(thing)EU из IndustrialCraft 2/$. По умолчанию его КПД составляет 40%, но это можно $(ttcolor)$(t:См. 'I:electricCompressorEfficiency')изменить в конфиге/$.$(p)Он ведёт себя как машина IC2 уровня 1, поэтому взорвётся при получении >32 EU/t. Однако вы можете добавить $(item)Улучшения трансформатора/$ из IC2, чтобы допустить более высокое напряжение, как в обычных машинах IC2."
+		},
+		{
+			"type": "text",
+			"text": "Выход энергии в мЛ/тик равен:$(p)  $(formula)скорость входа / E * 400/$$(p)где $(formula)E/$ — КПД.$(p)Например, при КПД по умолчанию 40% и входе 32EU/tick производство сжатого воздуха равно $(formula)32 / 40 * 400 = 320mL/tick./$"
+		},
+		{
+			"type": "text",
+			"text": "Ещё один фактор, влияющий на эффективность, — $(l:base_concepts/heat)тепло/$ машины. Машину нужно охлаждать, так как эффективность будет падать с ростом температуры вплоть до полной остановки генерации воздуха."
+		},
+		{
+			"type": "crafting",
+			"text": "Создание $(item)Электрокомпрессора/$",
+			"recipe": "pneumaticcraft:electric_compressor"
+		}
+	]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Луговое семя",
+  "category": "botania:tools",
+  "icon": "botania:grass_seeds",
+  "advancement": "botania:main/mana_pool_pickup_lexicon",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Наблюдать медленный рост $(item)Травы$(0) — редко весёлое занятие. $(item)Высокая трава$(0), напитавшаяся $(thing)маной$(0), становится $(item)Луговым семенем$(0), которое будет выращивать траву на находящемся рядом участке при использовании на блоке $(item)Земли$(0) — либо вручную, либо в $(item)Раздатчике$(0).$(p)Другие блоки почвенного типа также можно выращивать, такие как $(item)Подзол$(0) или $(item)Мицелий$(0), из альтернативных семян."
+    },
+    {
+      "type": "botania:mana_infusion",
+      "text": "$(item)Луговое семя$(0) для $(item)Травы$(0)",
+      "recipes": "botania:mana_infusion/grass_seeds"
+    },
+    {
+      "type": "botania:mana_infusion",
+      "text": "$(item)Таёжное семя$(0) для $(item)Подзола$(0)",
+      "recipes": "botania:mana_infusion/podzol_seeds"
+    },
+    {
+      "type": "botania:mana_infusion",
+      "text": "$(item)Грибное семя$(0) для $(item)Мицелия$(0)",
+      "recipes": "botania:mana_infusion/mycel_seeds"
+    },
+    {
+      "type": "text",
+      "text": "Дополнительные шесть типов $(item)Луговых семян$(0) могут быть созданы для альтернативных типов травы с различными текстурами. $(p)Они распространяются на грязь, как обычно, и могут поддерживать любое растение в виде блока травы. Точно так же их можно подобрать только с помощью $(thing)Шелкового касания$(0). Тем не менее, они не разрушаются обратно в грязь, если над ними есть блок."
+    },
+    {
+      "type": "botania:crafting_multi",
+      "heading": "Луговое семя",
+      "text": "Альтернативные $(item)Луговых семян$(0)",
+      "recipes": [
+        "botania:dry_seeds",
+        "botania:golden_seeds",
+        "botania:vivid_seeds",
+        "botania:scorched_seeds",
+        "botania:infused_seeds",
+        "botania:mutated_seeds"
+      ]
+    }
+  ],
+  "extra_recipe_mappings": {
+    "minecraft:grass_block": 2,
+    "minecraft:podzol": 3,
+    "minecraft:mycelium": 4,
+    "botania:dry_grass": 5,
+    "botania:golden_grass": 5,
+    "botania:vivid_grass": 5,
+    "botania:scorched_grass": 5,
+    "botania:infused_grass": 5,
+    "botania:mutated_grass": 5
+  }
+}

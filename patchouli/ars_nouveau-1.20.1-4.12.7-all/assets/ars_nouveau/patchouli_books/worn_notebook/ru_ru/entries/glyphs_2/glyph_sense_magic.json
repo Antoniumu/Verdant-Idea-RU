@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_2",
+  "icon": "ars_nouveau:glyph_sense_magic",
+  "name": "Чувственная Магия",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Применяет Магическую находку к цели, заставляя магических мобов светиться в радиусе 75 блоков от них. Магическая Находка также раскрывает заклинания на рунах."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_sense_magic"
+    }
+  ],
+  "sortnum": 2
+}

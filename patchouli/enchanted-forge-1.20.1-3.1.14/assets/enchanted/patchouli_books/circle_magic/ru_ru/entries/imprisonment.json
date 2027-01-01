@@ -1,0 +1,17 @@
+{
+  "name": "Заключение",
+  "icon": "minecraft:iron_bars",
+  "category": "enchanted:creature",
+  "pages": [
+    {
+      "type": "enchanted:rite_description",
+      "rite_name": "Заключение",
+      "text": "Не позволять монстрам покидать круг. $(br2)Хотя барьер эффективен, он отнюдь не непроницаем. Высокая скорость или телепортация может позволить монстру сбежать. $(br2)Требует дополнительно 3 силы в тик"
+    },
+    {
+      "type": "enchanted:rite_requirements",
+      "rite": "enchanted:imprisonment"
+    }
+  ],
+  "read_by_default": true
+}

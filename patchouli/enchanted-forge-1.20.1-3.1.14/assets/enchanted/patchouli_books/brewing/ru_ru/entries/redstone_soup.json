@@ -1,0 +1,16 @@
+{
+  "name": "Суп из редстоуна",
+  "icon": "enchanted:redstone_soup",
+  "category": "enchanted:kettle",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Суп из редстоуна служит основой для других настоев и варев и, похоже, почти не имеет эффектов вне этого применения. $(br2)Выпив суп из редстоуна, вы ненадолго увеличите своё здоровье."
+    },
+    {
+      "type": "enchanted:kettle_recipe",
+      "recipe": "enchanted:kettle/redstone_soup"
+    }
+  ],
+  "read_by_default": true
+}

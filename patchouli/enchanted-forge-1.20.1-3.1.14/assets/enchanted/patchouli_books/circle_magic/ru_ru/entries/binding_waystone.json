@@ -1,0 +1,62 @@
+{
+  "name": "Путевой камень",
+  "icon": "enchanted:bound_waystone",
+  "category": "enchanted:binding",
+  "pages": [
+    {
+      "type": "enchanted:rite_description",
+      "rite_name": "Путевой камень",
+      "text": "Проведите этот обряд, чтобы привязать расположение использованного круга к путевому камню для других обрядов, зависящих от местоположения."
+    },
+    {
+      "type": "enchanted:rite_requirements",
+      "rite": "enchanted:waystone"
+    },
+    {
+      "type": "enchanted:rite_description",
+      "rite_name": "Путевой камень",
+      "text": "Проведите этот обряд, чтобы привязать расположение использованного круга к путевому камню для других обрядов, зависящих от местоположения."
+    },
+    {
+      "type": "enchanted:rite_requirements",
+      "rite": "enchanted:waystone_charged"
+    },
+    {
+      "type": "enchanted:rite_description",
+      "rite_name": "Дублирование путевого камня",
+      "text": "Перенести привязанное местоположение путевого камня на другой путевой камень, создав два одинаковых путевых камня."
+    },
+    {
+      "type": "enchanted:rite_requirements",
+      "rite": "enchanted:duplicate_waystone"
+    },
+    {
+      "type": "enchanted:rite_description",
+      "rite_name": "Дублирование путевого камня",
+      "text": "Перенести привязанное местоположение путевого камня на другой путевой камень, создав два одинаковых путевых камня."
+    },
+    {
+      "type": "enchanted:rite_requirements",
+      "rite": "enchanted:duplicate_waystone_charged"
+    },
+    {
+      "type": "enchanted:rite_description",
+      "rite_name": "Окровавленный путевой камень",
+      "text": "Этот обряд привязывает путевой камень к местоположению игрока, которое будет перемещаться вместе с ним."
+    },
+    {
+      "type": "enchanted:rite_requirements",
+      "rite": "enchanted:waystone_blooded"
+    },
+    {
+      "type": "enchanted:rite_description",
+      "rite_name": "Окровавленный путевой камень",
+      "text": "Этот обряд привязывает путевой камень к местоположению игрока, которое будет перемещаться вместе с ним."
+    },
+    {
+      "type": "enchanted:rite_requirements",
+      "rite": "enchanted:waystone_blooded_charged"
+    }
+  ],
+  "read_by_default": true
+}

@@ -1,0 +1,216 @@
+{
+  "name": "МаноАлхимия",
+  "category": "botania:devices",
+  "icon": "botania:alchemy_catalyst",
+  "advancement": "botania:main/mana_pool_pickup_lexicon",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(thing)Мана$(0) — чрезвычайно ртутное вещество; даже сейчас все её свойства и способности неизвестны.$(p)Однако то, что $(o)известно$()), — это что $(item)алхимический катализатор$(0), созданный из разнообразных потусторонних материалов, можно прикрепить к низу $(l:mana/pool)$(item)Бассейна маны$(0)$(/l), позволяя последнему выполнять $(thing)алхимию$(0)."
+    },
+    {
+      "type": "crafting",
+      "text": "Создаём $(item)Катализатор$(0)",
+      "recipe": "botania:alchemy_catalyst"
+    },
+    {
+      "type": "botania:mana_infusion",
+      "text": "$(item)Гнилая плоть$(0) превращается в $(item)кожу$(0)",
+      "recipes": "botania:mana_infusion/rotten_flesh_to_leather"
+    },
+    {
+      "type": "botania:mana_infusion",
+      "heading": "Бревно",
+      "text": "Разные типы $(item)дерева$(0)",
+      "group": "botania:log_cycle"
+    },
+    {
+      "type": "botania:mana_infusion",
+      "heading": "Саженец",
+      "text": "Разные типы $(item)саженцев$(0)",
+      "group": "botania:sapling_cycle"
+    },
+    {
+      "type": "botania:mana_infusion",
+      "heading": "Квампа",
+      "text": "Разные типы $(item)квамп$(0)",
+      "group": "botania:froglight_cycle"
+    },
+    {
+      "type": "botania:mana_infusion",
+      "text": "Разрушение $(item)Светящегося камня$(0)",
+      "recipes": "botania:mana_infusion/glowstone_deconstruct"
+    },
+    {
+      "type": "botania:mana_infusion",
+      "heading": "Кварц",
+      "text": "Разрушение $(item)Блока кварца$(0)",
+      "recipes": [
+        "botania:mana_infusion/quartz_deconstruct",
+        "botania:mana_infusion/dark_quartz_deconstruct",
+        "botania:mana_infusion/mana_quartz_deconstruct",
+        "botania:mana_infusion/blaze_quartz_deconstruct",
+        "botania:mana_infusion/lavender_quartz_deconstruct",
+        "botania:mana_infusion/red_quartz_deconstruct",
+        "botania:mana_infusion/elf_quartz_deconstruct",
+        "botania:mana_infusion/sunny_quartz_deconstruct"
+      ]
+    },
+    {
+      "type": "botania:mana_infusion",
+      "text": "Создание $(item)Блока резных каменных кирпичей$(0)",
+      "recipes": "botania:mana_infusion/chiseled_stone_bricks"
+    },
+    {
+      "type": "botania:mana_infusion",
+      "text": "Заморозка $(item)Снега$(0) в $(item)Лёд$(0)",
+      "recipes": "botania:mana_infusion/ice"
+    },
+    {
+      "type": "botania:mana_infusion",
+      "heading": "Лоза и Кувшинка",
+      "text": "Превращение $(item)Кувшинки$(0) и $(item)Лозы$(0)",
+      "recipes": [
+        "botania:mana_infusion/vine_to_lily_pad",
+        "botania:mana_infusion/lily_pad_to_vine"
+      ]
+    },
+    {
+      "type": "botania:mana_infusion",
+      "heading": "Рыба",
+      "text": "Различные виды $(item)рыбов$(0)",
+      "group": "botania:fish_cycle"
+    },
+    {
+      "type": "botania:mana_infusion",
+      "heading": "Семена и Зерна",
+      "text": "Мутация $(item)Семян$(0) и $(item)Зерен$(0)",
+      "group": "botania:crop_cycle"
+    },
+    {
+      "type": "botania:mana_infusion",
+      "text": "Очистка $(item)Ядовитого картофеля$(0)",
+      "recipes": "botania:mana_infusion/potato_unpoison"
+    },
+    {
+      "type": "botania:mana_infusion",
+      "text": "Создание $(item)Адского нароста$(0)",
+      "recipes": "botania:mana_infusion/blaze_rod_to_nether_wart"
+    },
+    {
+      "type": "botania:mana_infusion",
+      "text": "Превращение $(item)Пороха$(0) и $(item)Кремня$(0)",
+      "recipes": [
+        "botania:mana_infusion/gunpowder_to_flint",
+        "botania:mana_infusion/flint_to_gunpowder"
+      ]
+    },
+    {
+      "type": "botania:mana_infusion",
+      "text": "Изготовление $(item)Бирок$(0)",
+      "recipes": "botania:mana_infusion/book_to_name_tag"
+    },
+    {
+      "type": "botania:mana_infusion",
+      "text": "Роспуск $(item)Шерсти$(0) на $(item)Нити$(0)",
+      "recipes": "botania:mana_infusion/wool_deconstruct"
+    },
+    {
+      "type": "botania:mana_infusion",
+      "heading": "Сгусток слизи и Кактус",
+      "text": "Превращение $(item)Сгустка слизи$(0) и $(item)Кактуса$(0)",
+      "recipes": [
+        "botania:mana_infusion/slime_to_cactus",
+        "botania:mana_infusion/cactus_to_slime"
+      ]
+    },
+    {
+      "type": "botania:mana_infusion",
+      "text": "Создание $(item)Жемчуга эндера$(0)",
+      "recipes": "botania:mana_infusion/ender_pearl_from_ghast_tear"
+    },
+    {
+      "type": "botania:mana_infusion",
+      "heading": "Светящаяся пыль и Красная пыль",
+      "text": "Превращение $(item)Светящейся пыли$(0) и $(item)Красной пыли$(0)",
+      "recipes": [
+        "botania:mana_infusion/glowstone_dust_to_redstone",
+        "botania:mana_infusion/redstone_to_glowstone_dust"
+      ]
+    },
+    {
+      "type": "botania:mana_infusion",
+      "text": "Измельчение $(item)Булыжника$(0) в $(item)Песок$(0)",
+      "recipes": "botania:mana_infusion/cobble_to_sand"
+    },
+    {
+      "type": "botania:mana_infusion",
+      "text": "Измельчение $(item)Обожженной глины$(0) в $(item)Красный песок$(0)",
+      "recipes": "botania:mana_infusion/terracotta_to_red_sand"
+    },
+    {
+      "type": "botania:mana_infusion",
+      "heading": "Камень",
+      "text": "Трансмутация камней",
+      "recipes": [
+        "botania:mana_infusion/granite_to_andesite",
+        "botania:mana_infusion/stone_to_andesite",
+        "botania:mana_infusion/andesite_to_diorite",
+        "botania:mana_infusion/diorite_to_granite"
+      ]
+    },
+    {
+      "type": "botania:mana_infusion",
+      "heading": "Кирпич и Комок глины",
+      "text": "Разрушение $(item)Глины$(0) и $(item)Кирпича$(0)",
+      "recipes": [
+        "botania:mana_infusion/clay_deconstruct",
+        "botania:mana_infusion/brick_deconstruct"
+      ]
+    },
+    {
+      "type": "botania:mana_infusion",
+      "text": "Превращение $(item)Плода хоруса$(0) в $(item)Цветок хоруса$(0)",
+      "recipes": "botania:mana_infusion/chorus_fruit_to_flower"
+    },
+    {
+      "type": "botania:mana_infusion",
+      "heading": "Трава",
+      "text": "Трансмутация видов $(item)Высокой травы$(0)",
+      "group": "botania:shrub_cycle"
+    },
+    {
+      "type": "botania:mana_infusion",
+      "heading": "Цветок",
+      "text": "Преобразование мирских цветов",
+      "group": "botania:flower_cycle"
+    },
+    {
+      "type": "botania:mana_infusion",
+      "text": "Уменьшение $(item)Большой бросянки$(0)",
+      "recipes": "botania:mana_infusion/dripleaf_shrinking"
+    },
+    {
+      "type": "botania:mana_infusion",
+      "text": "Создание $(item)Грубой земли$(0)",
+      "recipes": "botania:mana_infusion/coarse_dirt"
+    },
+    {
+      "type": "botania:mana_infusion",
+      "text": "Создание $(item)Почвы душ$(0)",
+      "recipes": "botania:mana_infusion/soul_soil"
+    },
+    {
+      "type": "botania:mana_infusion",
+      "heading": "Яблоко и Ягода",
+      "text": "Превращение $(item)Яблок$(0) и $(item)Ягод$(0)",
+      "group": "botania:berry_cycle"
+    },
+    {
+      "type": "botania:mana_infusion",
+      "heading": "Глубинный камень",
+      "text": "Различный виды глубинных камней",
+      "group": "botania:117_stone_cycle"
+    }
+  ]
+}

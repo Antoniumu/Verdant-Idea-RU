@@ -1,0 +1,17 @@
+{
+  "name": "Печи из эссенции",
+  "category": "mysticalagriculture:machines",
+  "icon": "mysticalagriculture:inferium_furnace",
+  "sortnum": 201,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Улучшение обычной печи эссенциями увеличивает скорость плавки и эффективность топлива."
+    },
+    {
+      "type": "crafting",
+      "title": "Создание",
+      "recipe": "mysticalagriculture:inferium_furnace"
+    }
+  ]
+}

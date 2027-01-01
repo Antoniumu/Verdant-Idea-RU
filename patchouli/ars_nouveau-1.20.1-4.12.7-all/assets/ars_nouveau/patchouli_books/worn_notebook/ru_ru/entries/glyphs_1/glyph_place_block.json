@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_1",
+  "icon": "ars_nouveau:glyph_place_block",
+  "name": "Размещение",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Размещает блоки из инвентаря заклинателя. Если игрок произносит это заклинание, то оно сначала размещает блоки из хотбара."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_place_block"
+    }
+  ],
+  "sortnum": 2
+}

@@ -1,0 +1,15 @@
+{
+  "category": "ars_nouveau:source",
+  "icon": "ars_nouveau:vitalic_sourcelink",
+  "name": "Живучее Сочетание",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Генерирует умеренное количество Истока от смерти мобов и разведения животных поблизости. Кроме того, Живучее Сочетание будет генерировать пассивную ману от ближайших детенышей животных и ускорять их рост."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:vitalic_sourcelink"
+    }
+  ]
+}

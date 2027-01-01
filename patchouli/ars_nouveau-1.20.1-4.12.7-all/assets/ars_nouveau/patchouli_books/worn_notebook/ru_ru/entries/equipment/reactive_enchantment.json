@@ -1,0 +1,39 @@
+{
+  "category": "ars_nouveau:equipment",
+  "icon": "minecraft:enchanted_book",
+  "name": "Реактивный",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Предметы с Реактивностью имеют шанс сотворить заклинания при взмахе. Заклинание на Заклинательном Пергаменте определяет заклинание, которое будет начертано на предмете."
+    },
+    {
+      "type": "ars_nouveau:enchanting_recipe",
+      "recipe": "ars_nouveau:reactive_1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Как и другие чары, уровни Реактивности могут быть применены только к предмету с предыдущим уровнем чар. Реактивность 2 требует Реактивность 1 и т. д."
+    },
+    {
+      "type": "ars_nouveau:enchanting_recipe",
+      "recipe": "ars_nouveau:reactive_2"
+    },
+    {
+      "type": "ars_nouveau:enchanting_recipe",
+      "recipe": "ars_nouveau:reactive_3"
+    },
+    {
+      "type": "ars_nouveau:enchanting_recipe",
+      "recipe": "ars_nouveau:reactive_4"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Заклинание, начертанное для Реактивности, можно изменить, поместив предмет в аппарат с новым начертанном на пергаменте заклинанием."
+    },
+    {
+      "type": "ars_nouveau:no_output_apparatus_recipe",
+      "recipe": "ars_nouveau:spell_write"
+    }
+  ]
+}

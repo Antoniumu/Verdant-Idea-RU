@@ -1,0 +1,23 @@
+{
+  "name": "Кольцо ауры",
+  "category": "botania:baubles",
+  "icon": "botania:aura_ring",
+  "advancement": "botania:main/runic_altar_pickup",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Кольцо ауры$(0) — это вариант $(l:baubles/mana_ring)$(item)Кольца маны$(0)$(/l): вместо того чтобы хранить $(thing)ману$(0), оно медленно генерирует её (когда экипировано) и сохраняет в предметы с $(thing)маной$(0) в инвентаре владельца.$(p)Если покрыть его слитком $(l:basics/terrasteel)$(item)Террастали$(0)$(/l), оно будет генерировать $(thing)ману$(0) значительно быстрее."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание кольца",
+      "recipe": "botania:aura_ring"
+    },
+    {
+      "type": "crafting",
+      "text": "Улучшение кольца",
+      "recipe": "botania:aura_ring_greater",
+      "advancement": "botania:main/terrasteel_pickup_lexicon"
+    }
+  ]
+}

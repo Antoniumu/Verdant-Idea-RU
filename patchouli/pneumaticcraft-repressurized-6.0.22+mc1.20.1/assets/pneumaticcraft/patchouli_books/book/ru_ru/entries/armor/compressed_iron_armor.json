@@ -1,0 +1,22 @@
+{
+	"name": "Броня из сжатого железа",
+	"icon": "pneumaticcraft:compressed_iron_helmet",
+	"category": "pneumaticcraft:armor",
+	"advancement": "pneumaticcraft:root",
+	"pages": [
+		{
+			"type": "text",
+			"text": "$(item)Броня из сжатого железа/$ — это комплект брони ранней игры, немного лучший, чем соответствующие элементы $(item)Железной брони/$: чуть выше прочность и долговечность, а также частичная сопротивляемость отталкиванию. Его можно починить в $(item)Наковальне/$ с помощью $(item)Слитков сжатого железа/$."
+		},
+		{
+			"type": "crafting",
+			"recipe": "pneumaticcraft:compressed_iron_helmet",
+			"recipe2": "pneumaticcraft:compressed_iron_chestplate"
+		},
+		{
+			"type": "crafting",
+			"recipe": "pneumaticcraft:compressed_iron_leggings",
+			"recipe2": "pneumaticcraft:compressed_iron_boots"
+		}
+	]
+}

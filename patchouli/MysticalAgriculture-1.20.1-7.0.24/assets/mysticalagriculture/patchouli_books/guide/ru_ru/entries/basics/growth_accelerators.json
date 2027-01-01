@@ -1,0 +1,18 @@
+{
+  "name": "Ускорители роста",
+  "category": "mysticalagriculture:basics",
+  "icon": "mysticalagriculture:inferium_growth_accelerator",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Ускорители роста используются для увеличения скорости роста растений. Они применяют случайные тики роста к первому растению, помещённому над ними в указанном радиусе. $(br2)Можно устанавливать несколько ускорителей роста любого уровня, пока растение находится в радиусе действия."
+    },
+    {
+      "type": "crafting",
+      "title": "Создание",
+      "recipe": "mysticalagriculture:inferium_growth_accelerator",
+      "text": "Радиус действия ускорителя роста зависит от того, что он размещён под пашней. $(br2)$(l:https://blakesmods.com/wiki/mysticalagriculture/guides/speeding-up-crop-growth)Нажмите здесь для подробного руководства по использованию ускорителей роста.$()"
+    }
+  ]
+}

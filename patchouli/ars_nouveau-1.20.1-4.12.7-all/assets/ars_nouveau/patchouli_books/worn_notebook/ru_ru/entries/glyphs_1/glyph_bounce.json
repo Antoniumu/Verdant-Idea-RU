@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_1",
+  "icon": "ars_nouveau:glyph_bounce",
+  "name": "Отскок",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Дает игрокам эффект Отскока, заставляя их подпрыгивать вверх при падении. Усиление отскока сохранит дополнительное движение вперед за отскок."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_bounce"
+    }
+  ],
+  "sortnum": 2
+}

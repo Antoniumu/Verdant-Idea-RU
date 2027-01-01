@@ -1,0 +1,18 @@
+{
+  "name": "Кристальный лук",
+  "category": "botania:tools",
+  "icon": "botania:crystal_bow",
+  "entry_color": "aa00",
+  "advancement": "botania:main/elf_lexicon_pickup",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Скрафченный с $(l:alfhomancy/elf_resources)$(item)Камнем дракона$(0)$(/l), $(item)Кристаллический лук$(0) — дальнобойное оружие, способное колдовать стрелы из $(thing)маны$(0), словно лук зачарован $(thing)Бесконечностью$(0). Подобно $(l:tools/livingwood_bow)$(item)Луку из жизнедерева$(0)$(/l), он будет чинить себя с помощью $(thing)маны$(0).$(p)Благодаря лёгким и гибким компонентам лука он также стреляет стрелами гораздо сильнее, чем деревянный."
+    },
+    {
+      "type": "crafting",
+      "text": "Улучшенная модель, фиксированное возвращение к семенам",
+      "recipe": "botania:crystal_bow"
+    }
+  ]
+}

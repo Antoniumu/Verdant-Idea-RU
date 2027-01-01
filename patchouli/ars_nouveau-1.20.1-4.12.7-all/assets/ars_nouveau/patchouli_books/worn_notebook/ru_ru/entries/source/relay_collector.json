@@ -1,0 +1,15 @@
+{
+  "category": "ars_nouveau:source",
+  "icon": "ars_nouveau:relay_collector",
+  "name": "Реле Источника: Коллектор",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Работает аналогично Реле Источника, но будет автоматически извлекать из кувшинов, с которыми он не связан, в пределах 5 блоков. Смотри инструкции по использованию Реле Источника."
+    },
+    {
+      "type": "ars_nouveau:apparatus_recipe",
+      "recipe": "ars_nouveau:relay_collector"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Поппеты",
+  "icon": "enchanted:poppet",
+  "category": "enchanted:creating_poppets",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Поппет — это кукла, изображающая другого человека. Затем эту куклу можно вплести вместе с магическими предметами, чтобы придать ей эффект, после чего привязать поппет к игроку, использовав его, пока в левой руке находится набор теглока.$(br2)$(bold)У базовых поппет шанс неудачи составляет 30%.$()"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "enchanted:poppet"
+    }
+  ],
+  "read_by_default": false,
+  "priority": false,
+  "sortnum": -1
+}

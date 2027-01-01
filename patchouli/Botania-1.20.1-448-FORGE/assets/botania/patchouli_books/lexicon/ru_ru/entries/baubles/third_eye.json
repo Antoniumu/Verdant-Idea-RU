@@ -1,0 +1,17 @@
+{
+  "name": "Третий глаз",
+  "category": "botania:baubles",
+  "icon": "botania:third_eye",
+  "advancement": "botania:main/mana_pool_pickup_lexicon",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Третий глаз$(0) — своего рода сенсорное приспособление. Когда он экипирован в слоте $(thing)тела$(0), он использует $(thing)ману$(0), чтобы заставлять близлежащих мобов светиться, делая их видимыми даже сквозь стены."
+    },
+    {
+      "type": "crafting",
+      "text": "Читайте их позиции, а не мысли",
+      "recipe": "botania:third_eye"
+    }
+  ]
+}

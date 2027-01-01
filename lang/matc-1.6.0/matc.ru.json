@@ -1,0 +1,8 @@
+{
+  "item.matc.inferium_crystal": "§eИнфериевый наполняющий кристалл",
+  "item.matc.prudentium_crystal": "§2Прудентиевый наполняющий кристалл",
+  "item.matc.tertium_crystal": "§6Тертиевый наполняющий кристалл",
+  "item.matc.imperium_crystal": "§9Империевый наполняющий кристалл",
+  "item.matc.supremium_crystal": "§cСупремиевый наполняющий кристалл",
+  "itemGroup.matc": "Многоуровневые кристаллы Mystical Agriculture"
+}

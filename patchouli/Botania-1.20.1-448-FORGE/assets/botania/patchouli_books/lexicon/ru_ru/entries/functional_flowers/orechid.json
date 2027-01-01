@@ -1,0 +1,22 @@
+{
+  "name": "Рудноцвет",
+  "category": "botania:functional_flowers",
+  "icon": "botania:orechid",
+  "entry_color": "aa00",
+  "advancement": "botania:main/elf_lexicon_pickup",
+  "flag": "!mod:gardenofglass",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Руду можно добыть, и это хорошая новость! Это связано с существованием возобновляемого источника получения руды. $(item)Рудноцвет$(0) будет использовать большое количество $(thing)маны$(0) для генерации $(thing)руд$(0), заменяя ей блоки $(item)камня$(0).$(p)Руды генерируются случайно, но, разумеется, чаще будут генерироваться малоценные и наиболее распространённые руды."
+    },
+    {
+      "type": "botania:petal_apothecary",
+      "text": "$(o)Меньше магические назвали бы это ситом$().",
+      "recipe": "botania:petal_apothecary/orechid"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "botania:floating_orechid": 1
+  }
+}

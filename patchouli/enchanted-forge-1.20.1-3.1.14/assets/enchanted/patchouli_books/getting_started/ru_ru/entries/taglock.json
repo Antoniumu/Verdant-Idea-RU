@@ -1,0 +1,16 @@
+{
+  "name": "Теглоки",
+  "icon": "enchanted:taglock",
+  "category": "enchanted:crafting_materials",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Набор теглока используется, чтобы получить своего рода связь с другим существом — это может быть что угодно: от крови до волос. Его можно применять к существам или использованным кроватям."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "enchanted:taglock_kit"
+    }
+  ],
+  "read_by_default": true
+}

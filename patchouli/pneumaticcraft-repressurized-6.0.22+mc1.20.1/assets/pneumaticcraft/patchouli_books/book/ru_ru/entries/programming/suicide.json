@@ -1,0 +1,19 @@
+{
+ "name": "Виджет «Самоубийство»",
+ "icon": "pneumaticcraft:textures/progwidgets/suicide_piece.png",
+ "category": "pneumaticcraft:widget_flow",
+ "advancement": "pneumaticcraft:programmer",
+ "pages": [
+  {
+   "type": "text",
+   "text": "$(l:tools/drone)Дрон/$ немедленно превратится в предметную форму и выпадет как сущность предмета на землю. Выполнение программы, разумеется, мгновенно прекращается."
+  },
+  {
+   "type": "image",
+   "images": [
+    "pneumaticcraft:textures/progwidgets/suicide_piece.png"
+   ],
+   "text": "$(italic)Вот и всё, ребята/$"
+  }
+ ]
+}

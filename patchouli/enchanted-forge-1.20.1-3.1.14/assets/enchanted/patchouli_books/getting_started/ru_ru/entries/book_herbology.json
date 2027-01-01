@@ -1,0 +1,17 @@
+{
+  "name": "Ведьмовство: Травоведение",
+  "icon": "patchouli:textures/item/book_purple.png",
+  "category": "enchanted:additional_resources",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ведьмам понадобятся различные магические и обычные растения; способы их получения и их свойства подробно описаны в книге «Ведьмовство: Травоведение»"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "enchanted:book_herbology"
+    }
+  ],
+  "read_by_default": false,
+  "sortnum": 0
+}

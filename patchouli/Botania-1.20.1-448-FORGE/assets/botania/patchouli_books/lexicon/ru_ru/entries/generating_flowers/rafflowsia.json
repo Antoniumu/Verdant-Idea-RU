@@ -1,0 +1,21 @@
+{
+  "name": "Рафловзия",
+  "category": "botania:generating_flowers",
+  "icon": "botania:rafflowsia",
+  "entry_color": "aa00",
+  "advancement": "botania:main/elf_lexicon_pickup",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Рафловзия$(0) действует подобно $(l:generating_flowers/kekimurus)$(item)Кикиморусу$(0)$(/l), но вместо этого поедает $(item)искусственные цветы$(0) в $(l:basics/apothecary)$(item)Лепестковом аптекаре$(0)$(/l). Она будет потреблять любые находящиеся рядом размещённые цветы и синтезировать из них $(thing)ману$(0).$(p)Если скармливать ей один и тот же цветок несколько раз подряд, отдача уменьшается, но если скармливать большое разнообразие цветов, можно получить нелепое количество $(thing)маны$(0)."
+    },
+    {
+      "type": "botania:petal_apothecary",
+      "text": "$(o)Новый рассвет, можно сказать$().",
+      "recipe": "botania:petal_apothecary/rafflowsia"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "botania:floating_rafflowsia": 1
+  }
+}

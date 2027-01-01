@@ -1,0 +1,33 @@
+{
+  "name": "Броня из Террастали",
+  "category": "botania:tools",
+  "icon": "botania:terrasteel_helmet",
+  "priority": true,
+  "advancement": "botania:main/terrasteel_pickup_lexicon",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Броня из $(l:basics/terrasteel)$(item)Террастали$(0)$(/l), подобно её аналогу на основе $(item)Манастали$(0), может использовать $(thing)ману$(0) из инвентаря, чтобы лечить повреждения.$(p)Однако её свойства ближе к $(item)Незериту$(0), чем к $(item)Железу$(0)."
+    },
+    {
+      "type": "crafting",
+      "text": "$(item)Шлем из террастали$(0)",
+      "recipe": "botania:terrasteel_helmet"
+    },
+    {
+      "type": "crafting",
+      "text": "$(item)Кираса из террастали$(0)",
+      "recipe": "botania:terrasteel_chestplate"
+    },
+    {
+      "type": "crafting",
+      "text": "$(item)Поножи из террастали$(0)",
+      "recipe": "botania:terrasteel_leggings"
+    },
+    {
+      "type": "crafting",
+      "text": "$(item)Ботинки из террастали$(0)",
+      "recipe": "botania:terrasteel_boots"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "category": "ars_nouveau:resources",
+  "icon": "ars_nouveau:sourcestone",
+  "name": "Декоративные блоки",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:sourcestone"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Чисто декоративные блоки. Чтобы увидеть полный список, поместите Аркановый камень в камнерез."
+    }
+  ]
+}

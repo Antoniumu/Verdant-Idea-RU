@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_1",
+  "icon": "ars_nouveau:glyph_randomize",
+  "name": "Случайно",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Случайное поведение некоторых глифов. Если используется с заклинаниями, такими как Размещение и Обмен, то блок будет выбран случайным образом между блоками на панели быстрого доступа."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_randomize"
+    }
+  ],
+  "sortnum": 3
+}

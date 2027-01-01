@@ -1,0 +1,12 @@
+{
+  "name": "Удобряющая эссенция",
+  "category": "mysticalagriculture:basics",
+  "icon": "mysticalagriculture:fertilized_essence",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Удобряющая эссенция $(bold)обычно$() выпадает со всех $(l:basics/resource_crops)ресурсовых культур$(), $(bold)кроме инфериевой$(). Она работает точно так же, как костная мука, но также работает на $(l:basics/resource_crops)ресурсовых культурах$()! $(br2)Удобряющую эссенцию также можно использовать для более эффективного создания $(l:advances/mystical_fertilizer)Мистического удобрения$()."
+    }
+  ]
+}

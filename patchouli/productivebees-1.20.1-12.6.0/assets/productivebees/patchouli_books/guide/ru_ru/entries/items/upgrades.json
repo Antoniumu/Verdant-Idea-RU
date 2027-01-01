@@ -1,0 +1,162 @@
+{
+    "name": "Улучшения",
+    "icon": "productivebees:upgrade_base",
+    "category": "productivebees:items",
+    "pages": [
+        {
+            "type": "patchouli:spotlight",
+            "item": "productivebees:upgrade_base",
+            "text": "«Улучшения» можно устанавливать в машины и ульи, чтобы повысить их функциональность или производительность."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "productivebees:upgrades/base",
+            "text": "Основа для всех остальных улучшений."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "productivebees:upgrades/breeding",
+            "text": "Используется в: $(l:hives/advanced_hives#expanded)«Расширенных ульях»$(/l), $(l:blocks/catcher)«Ловце»$(/l).",
+            "anchor": "babee"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Когда установлено в улье, «Улучшение: Детва» даёт живущим внутри пчёлам небольшой шанс размножиться и произвести новое потомство без вашего участия. Обратите внимание: пчёлы, которые не могут размножаться обычным способом, не работают с этим улучшением. $(br)Когда установлено в $(l:blocks/catcher)«Ловце»$(/l), будут ловиться и помещаться в клетки только детки."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "productivebees:upgrades/productivity",
+            "text": "Используется в: $(l:hives/advanced_hives#expanded)«Расширенных ульях»$(/l), $(l:blocks/honey_generator)«Медовом генераторе»(/l).",
+            "anchor": "productivity"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Когда установлен в улье, «Улучшение: Продуктивность» увеличивает количество медовых сот, которые пчела производит за одно путешествие. Можно установить несколько улучшений продуктивности."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "productivebees:upgrades/time",
+            "text": "Используется в: $(l:hives/advanced_hives#expanded)«Расширенных ульях»$(/l), $(l:blocks/centrifuge)«Центрифуге»$(/l), $(l:blocks/incubator)«Инкубаторе»$(/l), $(l:blocks/honey_generator)«Медовом генераторе»(/l).",
+            "anchor": "speed"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Когда установлено в улье, «Улучшение: Скорость» сокращает время, которое пчела проводит внутри улья. $(br)Когда установлено в $(l:blocks/centrifuge)«Центрифуге»$(/l) или $(l:blocks/incubator)«Инкубаторе»$(/l), оно увеличит скорость работы."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "productivebees:upgrades/filter",
+            "text": "Используется в: $(l:hives/advanced_hives#expanded)«Расширенных ульях»$(/l), $(l:blocks/catcher)«Ловце»$(/l).",
+            "anchor": "filter"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Нажмите ПКМ по пчеле, чтобы добавить её в фильтр. Чтобы очистить фильтр, положите его в сетку крафта. Когда установлено в улье, внутрь будут допускаться только пчёлы, указанные в фильтре. $(br)Когда установлено в ловце, будут подбираться только пчёлы, указанные в фильтре."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "productivebees:upgrades/range",
+            "text": "Используется в: $(l:hives/advanced_hives#expanded)«Расширенных ульях»$(/l), $(l:blocks/catcher)«Ловце»$(/l).",
+            "anchor": "range"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Когда установлено в улье, радиус действия пчёл-фермеров и пчёл-сборщиц/барахольщиц увеличивается на 1 за каждое улучшение сверх стандартных 4. Когда установлено в ловце, «Улучшение: Диапазон» расширит область действия на 1 блок во всех направлениях. Можно установить несколько улучшений диапазона."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "productivebees:upgrades/anti_teleport",
+            "text": "Используется в: $(l:hives/advanced_hives#expanded)«Расширенных ульях»$(/l).",
+            "anchor": "anti_teleport"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Когда установлено в улье, пчёлы, умеющие телепортироваться, больше не будут телепортироваться, пока живут в улье с этим улучшением."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "productivebees:upgrades/bee_sampler",
+            "text": "Используется в: $(l:hives/advanced_hives#expanded)«Расширенных ульях»$(/l).",
+            "anchor": "sampler"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Когда установлено в улье, при каждом посещении будет извлекаться небольшой образец опыляющих пчёл. Вреда им это не причинит. В один улей можно установить несколько таких улучшений, чтобы повысить скорость."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "productivebees:upgrades/comb_block",
+            "text": "Используется в: $(l:hives/advanced_hives#expanded)«Расширенных ульях»$(/l).",
+            "anchor": "comb_block"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Когда установлено в улье, пчёлы будут производить целые блоки медовых сот вместо обычных медовых сот."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "productivebees:upgrades/simulator",
+            "text": "Используется в: $(l:hives/advanced_hives#expanded)«Расширенных ульях»$(/l).",
+            "anchor": "simulator"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Когда установлено в улье, пчёлы больше не будут выходить из улья: их путешествие к цветку будет симулироваться для лучшей производительности сервера. Цветочный блок пчелы или кормящую пластину с цветочными блоками нужно разместить у основания улья, не перекрывая его переднюю сторону, а прямо под ней."
+        },
+        {
+            "type": "multiblock",
+            "name": "Симулируемый улей",
+            "multiblock": {
+                "mapping": {
+                    "H": "productivebees:advanced_oak_beehive[expanded=up]",
+                    "E": "productivebees:expansion_box_oak[expanded=up]",
+                    "F": "productivebees:feeder[type=top]"
+                },
+                "pattern": [
+                    [
+                        " E"
+                    ],
+                    [
+                        " H"
+                    ],
+                    [
+                        "F0"
+                    ]
+                ],
+                "offset": [
+                    0,
+                    1,
+                    0
+                ]
+            },
+            "enable_visualize": false
+        },
+        {
+            "type": "multiblock",
+            "name": "Симулируемый улей",
+            "multiblock": {
+                "mapping": {
+                    "H": "productivebees:advanced_oak_beehive[expanded=left,facing=east]",
+                    "E": "productivebees:expansion_box_oak[expanded=left,facing=east]",
+                    "F": "minecraft:iron_block"
+                },
+                "pattern": [
+                    [
+                        "HE",
+                        "  "
+                    ],
+                    [
+                        "0 ",
+                        "F "
+                    ]
+                ],
+                "offset": [
+                    0,
+                    1,
+                    0
+                ]
+            },
+            "enable_visualize": false
+        }
+    ]
+}

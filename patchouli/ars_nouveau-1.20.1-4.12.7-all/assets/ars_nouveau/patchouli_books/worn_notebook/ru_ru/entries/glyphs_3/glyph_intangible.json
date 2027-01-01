@@ -1,0 +1,16 @@
+{
+  "category": "ars_nouveau:glyphs_3",
+  "icon": "ars_nouveau:glyph_intangible",
+  "name": "Нематериальность",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Приводит к тому, что блоки временно превращаются в воздух. Можно модифицировать с помощью Усиления для блоков повышенной твердости, Уроном по Площади, Сокращением Длительности и Продлением Времени."
+    },
+    {
+      "type": "ars_nouveau:glyph_recipe",
+      "recipe": "ars_nouveau:glyph_intangible"
+    }
+  ],
+  "sortnum": 2
+}

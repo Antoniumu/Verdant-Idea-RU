@@ -1,0 +1,24 @@
+{
+  "criteria": {
+    "impossible": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "minecraft:textures/block/moss_block.png",
+    "description": "Мультиблок, восстанавливающий разрушенные биомы",
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "wasteland:ecostabilizer"
+    },
+    "show_toast": false,
+    "title": "Экостабилизатор"
+  },
+  "requirements": [
+    [
+      "impossible"
+    ]
+  ]
+}

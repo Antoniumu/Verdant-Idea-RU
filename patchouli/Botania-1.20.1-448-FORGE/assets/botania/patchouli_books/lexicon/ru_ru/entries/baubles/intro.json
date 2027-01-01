@@ -1,0 +1,25 @@
+{
+  "name": "Знакомство с безделушками",
+  "category": "botania:baubles",
+  "icon": "botania:cosmetic_questgiver_mark",
+  "priority": true,
+  "sortnum": -10,
+  "flag": "mod:curios",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(thing)Безделушками$(0) (также известные как $(thing)Диковинки$(0), $(thing)Амулеты$(0) или $(thing)Фенечки$(0)) — это аксессуары, которые при ношении предлагают самые разнообразные эффекты.$(p)Чтобы надеть их, нажмите [$(k:curios.open.desc)]."
+    },
+    {
+      "type": "image",
+      "text": "$(thing)Меню Безделушек$(0)",
+      "images": [
+        "botania:textures/gui/entries/baubles.png"
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Учтите, что если какой-либо другой мод использует систему $(thing)Безделушек$(0), то этот инвентарь также будут использоваться для $(thing)Безделушек$(0) этого мода."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Рог дикой природы",
+  "category": "botania:tools",
+  "icon": "botania:horn_grass",
+  "advancement": "botania:main/mana_pool_pickup_lexicon",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Расчищать вручную большие участки $(item)Высокой травы$(0) — муторно, как и уборка больших полей культур.$(p)Просто подув в $(item)Рог дикой природы$(0), вы заставите любую находящуюся рядом растительность быстро вырываться с корнем, оставляя дроп, как будто её сломали вручную.$(p)Рог можно настроить так, чтобы он вместо этого ломал $(item)листву$(0) или $(item)снег$(0)."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание рога",
+      "recipe": "botania:horn_grass"
+    },
+    {
+      "type": "crafting",
+      "text": "Модификация рога $(item)Листья$(0)",
+      "recipe": "botania:horn_leaves"
+    },
+    {
+      "type": "crafting",
+      "text": "Модификация рога $(item)Снег$(0)",
+      "recipe": "botania:horn_snow"
+    }
+  ]
+}

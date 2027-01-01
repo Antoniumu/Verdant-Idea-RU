@@ -1,0 +1,17 @@
+{
+	"name": "Чертеж печатной платы",
+	"icon": "pneumaticcraft:pcb_blueprint",
+	"category": "pneumaticcraft:components",
+	"advancement": "pneumaticcraft:root",
+	"pages": [
+		{
+			"type": "text",
+			"text": "$(item)Чертеж печатной платы/$ — особый компонент, требуемый при крафте $(l:manufacturing/uv_light_box)УФ-коробки/$.$(p)Его нельзя скрафтить обычным способом, его нужно выторговать, обычно через $(l:tools/amadron_tablet)Планшет Amadron/$ , но возможно также через $(l:base_concepts/villagers)Жителей-механиков/$."
+		},
+		{
+			"type": "pneumaticcraft:amadron_trade",
+			"recipe": "pneumaticcraft:amadron/pcb_blueprint",
+			"text": "Обмен на $(item)Чертеж печатной платы/$."
+		}
+	]
+}

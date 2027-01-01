@@ -1,0 +1,29 @@
+{
+  "name": "Дерево ольхи",
+  "icon": "enchanted:textures/block/alder_sapling.png",
+  "category": "enchanted:mutated_plants",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ольха, относящаяся к роду Alnus, — однодомное дерево, распространённое по всему северному умеренному поясу; считается, что при срубке она «кровоточит», поскольку её белая древесина может краснеть.$(br2)Это дерево считают и предвестником несчастья, и отпугивающим негатив.$(br2)$(bold)Получение:$()$(br)Мутируется из мелких растений."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "enable_visualize": false,
+      "multiblock": {
+        "mapping": {
+          "0": "enchanted:alder_sapling"
+        },
+        "pattern": [
+          [
+            "0"
+          ],
+          [
+            " "
+          ]
+        ]
+      }
+    }
+  ],
+  "read_by_default": true
+}

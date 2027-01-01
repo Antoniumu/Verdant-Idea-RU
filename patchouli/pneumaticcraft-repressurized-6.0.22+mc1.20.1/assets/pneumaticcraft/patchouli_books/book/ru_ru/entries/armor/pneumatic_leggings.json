@@ -1,0 +1,37 @@
+{
+	"name": "Пневмоштаны",
+	"icon": "pneumaticcraft:pneumatic_leggings",
+	"category": "pneumaticcraft:armor",
+	"advancement": "pneumaticcraft:printed_circuit_board",
+	"pages": [
+		{
+			"type": "text",
+			"text": "$(item)Пневмоштаны/$ — один из четырёх элементов $(thing)Пневмоброни/$."
+		},
+		{
+			"type": "crafting",
+			"recipe": "pneumaticcraft:pneumatic_leggings",
+			"text": "Создание пневмоштанов"
+		},
+		{
+			"type": "spotlight",
+			"item": "pneumaticcraft:speed_upgrade",
+			"text": "Помимо сокращения времени инициализации брони, $(l:base_concepts/upgrades#speed)Улучшения скорости/$ в штанах имеют более важный эффект: они увеличивают вашу $(thing)скорость бега/$ за очень небольшой $(l:base_concepts/pressure)расход воздуха/$. Можно установить до 4 Улучшений скорости."
+		},
+		{
+			"type": "text",
+			"title": "Улучшение скорости (продолжение)",
+			"text": "Интерфейс брони позволяет на ходу уменьшать ускорение, если вы хотите изменить скорость, не меняя улучшения на $(l:machines/charging_station)Станции заправки/$."
+		},
+		{
+			"type": "spotlight",
+			"item": "pneumaticcraft:jumping_upgrade_1",
+			"text": "$(l:base_concepts/upgrades#jumping_1)Улучшение прыгучести/$ даёт вам повышенную способность прыгать за небольшой расход воздуха. Существует 4 уровня Улучшения прыгучести.$(p)Удерживание $(thing)$(k:key.sneak)/$ при прыжке уменьшит высоту прыжка до эквивалентной одному улучшению."
+		},
+		{
+			"type": "text",
+			"title": "Улучшение прыгучести (продолжение)",
+			"text": "Интерфейс брони позволяет на ходу уменьшать силу прыжка, если вы хотите изменить высоту прыжка, не меняя улучшения на $(l:machines/charging_station)Станции заправки/$."
+		}
+	]
+}
